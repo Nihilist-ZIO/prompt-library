@@ -22,3 +22,7 @@ _new_*.py
 mj_history_candidates.md
 *mj_history_candidates*
 *.mj-never-push.*
+
+# ---- 配图不进仓库（版权归原作者，且体积大）----
+images/*
+!images/README.md

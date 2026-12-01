@@ -9,7 +9,8 @@ MASTER = os.path.join(BASE, "PROMPT_MASTER.md")
 
 cat_map = {
     "renwu": "人物", "changjing": "场景", "goutu": "构图",
-    "texiao": "特效", "zhoubian": "周边", "yishu": "艺术", "novelai": "NovelAI", "midjourney": "Midjourney",
+    "zhoubian": "周边", "texiao": "特效", "chahua": "插画",
+    "zhuanyi": "转译", "gongju": "工具",
 }
 fallback = {
     "人物": "角色设定 / 人像精修 / 人物渲染",
@@ -17,9 +18,12 @@ fallback = {
     "构图": "镜头 / 分镜 / 版式 / 信息图",
     "特效": "光效 / 能量 / 法术特技",
     "周边": "商品化 / 纪念品 / 周边",
+    "插画": "文字描述直接生成的平面作品",
+    "转译": "以照片为输入的平面改造",
     "艺术": "插画风 / 艺术字 / 艺术海报",
     "NovelAI": "NovelAI / Danbooru tag 系 · 日系插画逆向",
     "Midjourney": "Midjourney 专用 · --ar / --hd / --raw / --p 参数后缀",
+    "提示词逆向": "看图反推提示词 · 图生提示词",
 }
 
 text = open(MASTER, encoding="utf-8").read()
@@ -67,6 +71,8 @@ while i < N:
             k = j + 1
             buf = []
             while k < N and not re.match(r'<a id="', lines[k].strip()):
+                if lines[k].strip() == "## 跨引用说明" or lines[k].strip().startswith("## 附："):
+                    break          # 章节说明与附录不是条目正文
                 buf.append(lines[k])
                 k += 1
             cur = {"cat": cat, "title": title, "body": "\n".join(buf), "src": src}
@@ -107,7 +113,7 @@ row = 2
 seq = 1
 first_row = {}
 counts = {}
-for cname in ["人物", "场景", "构图", "特效", "周边", "艺术", "NovelAI", "Midjourney"]:
+for cname in ["人物", "场景", "构图", "周边", "特效", "插画", "转译", "工具"]:
     first_row[cname] = row
     cnt = 0
     for (ecat, etitle, eusage, ebody, esrc) in entries:
@@ -130,7 +136,7 @@ for cname in ["人物", "场景", "构图", "特效", "周边", "艺术", "Novel
     ws.auto_filter.ref = f"A1:F{row-1}"
 
 link_font = Font(color="0563C1", underline="single")
-for cname in ["人物", "场景", "构图", "特效", "周边", "艺术", "NovelAI", "Midjourney"]:
+for cname in ["人物", "场景", "构图", "周边", "特效", "插画", "转译", "工具"]:
     r = idx.max_row + 1
     idx.cell(row=r, column=1, value=cname)
     idx.cell(row=r, column=2, value=counts[cname])

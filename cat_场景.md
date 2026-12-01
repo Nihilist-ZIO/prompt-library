@@ -1,6 +1,6 @@
-# 场景类提示词
+# 场景类
 
-> 环境、地点、气氛、场景类视频提示词合集。
+> 主体是一个地方：卧室、全景、景观、巨构、星球；人物只作点缀。
 
 ---
 
@@ -129,96 +129,6 @@
 
 ---
 
-## 汴京一镜到底（原 bianjing_one_shot_video_prompt.md）
-
-# 汴京春晓 剧情穿越一镜到底提示词
-
-> 来源：图片截图（bilibili 黑脸木木AIGC）
-> 组合方式：由「上」「下」两部分截图合并而成，共 30 秒 / 1-10 节点
-
----
-
-## 【核心强制基底】
-
-- **唯一画面基础**：北宋汴京早市大全景俯视图（高密度人群，虹桥，汴河，孙羊正店，漕船，书院，民居）
-- **绝对禁令**：严禁出现任何现代物品，水印，严禁出现红色标注线或节点数字。绝对禁止出现任何红色箭头，红色轨迹线条，节点数字，标注（如），草图标记，最终成品须为纯净无瑕的电影画面
-- **空间锁定**：所有古建筑，桥梁，街道，河流，船只及人物的相对位置，透视关系必须与原图完全一致，不可改变原有构图
-
----
-
-## 【视觉风格与运镜基调】
-
-- **风格定位**：实景拍摄质感（Cinematic Live Action），电影级调色，高动态范围（HDR），浅景深，8K超高清分辨率
-- **光线设定**：日出后柔和的暖金色侧逆光，丁达尔光效穿透晨雾与炊烟，明暗过渡自然，屋何与街道立体感强
-- **镜头设定**：FPV第一人称视角，一镜到底
-- **运镜载体**：镜头由一个微弱的，带有流动感的白金色魔法粒子光点作为视觉引导载体，贴地或贴物飞行，速度感适中，模拟昆虫或小精灵视角的灵动穿梭
-- **氛围基调**：活色生香的北宋烟火气与仙气并存，市井讨价还价的争吵，早餐摊的热气，达官贵人的宴饮，书院的朗朗书声，纤夫的号子等环境音效需在画面中具象化
-
-整体场景为 北宋汴京早市大全景俯视图，镜头运镜轨迹参考为 原图的红色标注（成片禁止带有红色标注）
-
----
-
-## 【详细分镜脚本（30秒 / 1-10节点）】
-
-### [0-3秒] 节点 1 → 节点 2：市井讨价还价
-
-- **画面内容**：镜头从画面右下角（节点1）低空启动，化作白金色光点贴地向前飞行，穿过挂着蓝布棚子的早市摊位，左侧一位穿着粗布短褐的菜农正弯腰整理青菜，右侧一位戴着幞头的顾客指着白菜与其讨价还价
-- **人物细节**：菜农抬起头，眉头微皱，大声说道：
-  > "客官，你看这菜叶上还挂着露水，昨儿个卖你三文，今儿个这价可不能再降了，"
-  > 顾客哈哈一笑，伸手去掏钱袋：
-  > "市价如此，你这菜虽好，若不便宜两文，我便去隔壁买去，"
-- **动作捕捉**：两人手部动作幅度较大，伴随着生动的面部表情（菜农急切，顾客狡黠），镜头微微晃动，模拟光点飞行的轻盈感，不惊扰二人交易
-
-### [3-6秒] 节点 2 → 节点 3：烟火气早餐摊
-
-- **画面内容**：镜头顺着人流向左上方滑行（节点2至节点3），穿过一个冒着热气的早点摊，摊主是一位满脸红光的胖大婶，正熟练地拉扯面团
-- **人物细节**：一位赶路的脚夫端着碗蹲在路边，呼噜噜地吃着热气腾腾的包子，嘴角沾着油渍也顾不上擦，他对面坐着一位书生模样的年轻人，正用筷子夹起一根油条，笑着对摊主说："老板娘，你家这豆浆真是愈发醇厚了，赶考路上全靠它提神，"摊主回头笑道："客气了客气了，愿公子金榜题名，"
-- **环境互动**：镜头穿过升腾的白色蒸汽，光点在蒸汽中若隐若现，增强了"仙气"与"烟火"的交融感
-
-### [6-9秒] 节点 3 → 节点 4：孙羊正店的奢华盛宴
-
-- **画面内容**：镜头猛然拉升，贴着屋顶瓦片向左上方疾驰（节点3至节点4），瞬间穿入"孙羊正店"朱红大门内，店内宽敞明亮，雕梁画栋，光线透过窗棂洒在八仙桌上，
-- **人物细节**：几位穿着锦缎长袍，头戴王冠的达官贵人围坐一桌，一位富商举杯站起，满脸堆笑："李大人，听闻您今日莅临，特备薄酒，祝您仕途顺遂，步步高升，"对面的官员微微颔首，端起酒杯轻抿一口，神情倨傲却又带着客套："王员外客气了，些许薄面，李某记在心里，"
-- **运镜质感**：此处运镜速度稍缓，体现尊贵感，光点在厅堂内优雅盘旋，照亮青铜酒器与精致菜肴，
-
-### [9-12秒] 节点 4 → 节点 5：虹桥上的赶早路人
-
-- **画面内容**：镜头从正店后窗穿出，迅速向右上方攀升（节点4至节点5），来到虹桥桥头，桥面上人头攒动，摩肩接踵，
-- **人物细节**：一位老者牵着一头毛驴，正焦急地对前方挡路的挑夫喊道："借过，借过，小孙子的药还在城里等着救命呢，"挑夫闻言赶紧侧身，憨厚一笑："哎，老哥你快走，莫耽误了事，"旁边几位士子模样的人正并肩而行，高谈阔论："昨夜观星象，似有不祥之兆，"
-- **动态表现**：镜头在密集的人群头顶低空掠过，人物纷纷向两侧避让，表情丰富（焦急，匆忙，闲适），展现了早高峰的拥挤与活力，
-
-### [12-15秒] 节点 5 → 节点 6：书院的朗朗书声
-
-- **画面内容**：镜头越过虹桥，向左上方飞去（节点5至节点6），钻入一片相对清幽的街区，画面左侧出现一座书院，朱红门楣上"明伦堂"三字清晰可见，
-- **人物细节**：院内传来朗朗书声，几名学童正摇头晃脑地诵读论语，一位身着青衫的教书先生手持戒尺，正轻声纠正其中一人的读音："'学而时习之'，这'习'字，要读出鸟儿练习飞翔的勤勉之意，你再读一遍，"学童脸涨得通红，大声跟读，
-- **光影氛围**：此处光线略暗，晨光透过窗纸洒入，营造出静谧，专注的学术氛围，光点在书卷与先生的胡须间轻盈飞舞，
-
-### [15-18秒] 节点 6 → 节点 7：贵族小姐的晨起梳妆
-
-- **画面内容**：镜头贴着书院高墙向上攀升（节点6至节点7），越过墙头，窥见墙内一座精致庭院，一位贵族小姐正临栏梳妆，丫鬟手持铜镜与木梳，
-- **人物细节**：小姐对着铜镜轻抚云鬓，满意地点点头，轻声对丫鬟说："今日上元灯会，这胭脂水粉可得细细涂抹，莫要让那些公子哥儿看低了去，"丫鬟一边递上簪子一边笑道："小姐天生丽质，便是素面朝天也是这汴京城最美的风景，"
-- **镜头语言**：镜头在庭院外围小心翼翼地环绕飞行，透过花枝的间隙向内窥视，展现了闺阁生活的私密与娇贵，
-
-### [18-21秒] 节点 7 → 节点 8：河畔的捣衣声
-
-- **画面内容**：镜头从庭院右上方斜切而出（节点7至节点8），滑向临河的居民区，几名妇人蹲在青石板上捣衣，棒槌起落间水花四溅，
-- **人物细节**：领头的妇人直起腰捶打后背，与旁边洗衣的邻居闲聊："你家相公昨儿个下工回来，可带回什么新鲜物事了，"邻居笑着回道："就带了二两肉回来，晚上熬汤给娃补补，这日子啊，总算有盼头了，"晾衣绳上挂满五颜六色的衣裳，随风轻扬，
-- **环境互动**：镜头贴近水面滑行，水面倒影随着捣衣的震动泛起涟漪，光点在湿漉漉的石板路上跳跃，
-
-### [21-24秒] 节点 8 → 节点 9：漕船上的号子声
-
-- **画面内容**：镜头顺势滑向河边（节点8至节点9），聚焦在一艘满载货物的漕船上，船头老船工赤膊掌舵，对船尾伙计喊着号子，
-- **人物细节**：老船工满脸皱纹，眼神坚毅，大声吼道："稳住橹，前面水深，莫要偏了方向，"船尾伙计应声调整，汗珠顺着脸颊滴落，回应道："晓得，大叔，这船载了这么多货，到了码头定能卖个好价钱，"
-- **运镜质感**：镜头在船舷边低空快速掠过，激起的水花几乎要溅到镜头上，增强了速度感与力量感，
-
-### [24-30秒] 节点 9 → 节点 10：归途与全景收束
-
-- **画面内容**：镜头与漕船并行一段后，猛然拔高（节点9至节点10），穿过层层叠叠的屋檐与炊烟，向起点所在的制高点缓缓飞去，
-- **画面细节**：随着高度上升，画面逐渐展现出汴京城的宏大全景，虹桥横跨汴河，货船穿梭不息，街巷网络清晰可见，
-- **结尾定格**：镜头最终悬停在半空，俯瞰整座汴京城在晨光中苏醒，炊烟袅袅升腾，丁达尔光束穿过云层与炊烟交织，画面定格在繁华壮丽的画卷上，余韵悠长，
-
----
-
 ## 未来景观（原 futuristic_landscape_prompt.md）
 
 # Futuristic Landscape Prompt
@@ -234,160 +144,6 @@
 3. a sci fi digital illustration depicting a massive scale environment. from a rocky ledge in the foreground, a small figure looks out at a distant city of skyscrapers rising above a blanket of clouds. overhead, giant, curving, beige colored structures frame the view. the atmospheric perspective shows a hazy distance under a light colored sky with soft pink hues from the low sun, creating a serene and expansive mood.
 
 4. a distant, high angle shot of a futuristic city rising above a sea of clouds. a small human silhouette stands on a snowy rocky ledge in the foreground. overhead, massive, angular, beige structural beams curve across the sky, framing the view of the city in the distance. the lighting is soft and warm, casting a gentle glow on the clouds and the geometric surfaces of the structures.
-
----
-
-## 猫狗客厅（原 cat_golden_retriever_storyboard.md）
-
-# 猫咪与金毛犬视频分镜脚本
-
-> 来源：图片截图
-
----
-
-## 一、全局规格与氛围
-
-- **画幅规格**：16:9 电影宽画幅
-- **视觉质感**：8K 超高清，写实电影级 CG，2D 插画蒸汽波风格，电影级胶片颗粒质感
-- **运镜方式**：全片一镜到底、匀速运镜、无镜头跳跃
-- **整体氛围**：深夜客厅，冷色月光，忽明忽暗的室内灯光，强明暗对比，低饱和暗调，悬疑、肃杀、权谋压迫感
-- **音效设计**：纯环境原声，猫咪轻踩湿地面细微声响、远处微弱路灯电流声，全程无背景音乐、无字幕、无水印、无多余特效。
-
----
-
-## 二、角色设定
-
-### 四只高冷猫咪
-
-成年猫咪，体态挺拔，气质冷峻，眼神锐利，动作克制，呈现"权力对峙"状态。全员无可爱萌态，姿态高傲、沉稳、腹黑。
-
-### 金毛犬
-
-最后出场。体型高大，毛发金棕色，初登场姿态霸气、步伐稳健、眼神严肃，像突然闯入权谋会议的"重量级新势力"。随后意外滑倒，动作滑稽，气场瞬间崩塌，形成强烈喜剧反差。
-
----
-
-## 三、详细分镜
-
-### 分镜 1｜00:00-00:02 中景起幅 · 弧形左移
-
-**镜头运动**：中景起幅，镜头平稳静止起幅后，匀速顺滑向左侧弧形横移。
-
-**画面内容**：深夜客厅内，猫 1 侧身优雅伫立，头颅微低，身形沉稳，像蛰伏沉思。片刻后，他高傲抬头，直视镜头，眼神疏离不屑，充满城府气场。
-
-**视觉处理**：前景轻微失焦虚化，保留室内朦胧层次，焦点牢牢锁定猫咪主体。冷色灯光侧逆光打亮猫身，明暗切割强烈，暗调冷色氛围统一。
-
----
-
-### 分镜 2｜00:02-00:05 拉焦切镜 · 贴脸特写
-
-**镜头运动**：镜头持续向左弧形横移，同步极速前景拉焦。
-
-**画面内容**：画面盲区中，猫 2 猛然转头直面镜头。低角度仰拍，极致贴脸大特写，瞬间填满前景画面。猫咪眼神冷酷凌厉，蔑视感拉满，死死锁定镜头。
-
-**视觉处理**：后方猫 1 完全虚化退至远景，前后景形成超强空间拉扯张力。焦点精准锁死猫咪面部与眼神细节，背景客厅全盘虚化。冷硬侧光勾勒脸部轮廓，悬疑压迫感爆发。
-
----
-
-### 分镜 3｜00:05-00:08 后拉摇移 · 卡位特写
-
-**镜头运动**：镜头快速向后拉远，同步持续向左顺滑摇移。
-
-**画面内容**：特写的猫 2 随镜头后拉收为中景，沉稳伫立房中。镜头持续拓展画面空间，猫 3 从画面左侧盲区突然卡位出镜，占据绝对前景，形成面部特写。猫 3 昂首抬颅，居高临下俯视镜头，神态张扬凌厉，自带嘲弄高傲的掌权气场。
-
-**视觉处理**：焦点随镜头移动，最终精准定格在猫 3 面部。深夜微光硬光打亮主体，暗调权谋氛围持续拉满。
-
----
-
-### 分镜 4｜00:08-00:11 斜向后撤升起 · 压轴登场
-
-**镜头运动**：镜头不间断执行大范围斜向后撤 + 缓慢升起的摇臂顺滑运动，画面空间层层拓展，视野倍数放大。
-
-**画面内容**：画面正中央，猫 4 压轴亮相，稳居 C 位。他身姿沉稳霸气，伫立客厅中央，体态松弛且极具掌控力，眼神深沉凛冽，呈现俯瞰全局、掌控一切的王者气场。四只猫咪形成明显权力对峙格局，气氛肃杀。
-
-**视觉处理**：焦点随镜头后撤精准对焦，清晰定格 C 位猫咪主体。全景铺开，远处深邃，冷光错落，明暗对比极致，高级暗调电影感拉满。
-
----
-
-### 分镜 5｜00:11-00:13 金毛闯入 · 气场反转
-
-**镜头运动**：镜头继续匀速后撤，保持一镜到底，画面空间进一步打开。
-
-**画面内容**：就在四只猫咪形成权力定格的瞬间，客厅后方一扇门被缓慢推开。一只体型高大的金毛突然闯入画面，金棕色毛发被冷色月光勾出轮廓。
-
-金毛初登场姿态极其霸气，步伐沉重稳健，眼神严肃，像突然介入猫国权谋会议的"外来强援"。四只猫咪同时将目光转向金毛，气氛短暂凝固。
-
-**视觉处理**：金毛先以强势剪影和低角度构图出场，压迫感接近高潮。冷色月光从背后打亮金毛轮廓，客厅内明暗对比进一步增强。
-
----
-
-### 分镜 6｜00:13-00:15 滑倒翻车 · 滑稽破功
-
-**镜头运动**：镜头轻微下沉并保持静止，形成大全景落幅。
-
-**画面内容**：金毛正准备摆出威严姿态，却一脚踩过客厅地面的湿滑区域，身体突然失衡。前爪打滑，后脚翘起，整个身体狼狈地向前扑出，最终重重摔成一个滑稽的趴地姿势。
-
-原本严肃的表情瞬间变成呆萌错愕，金毛的"霸气登场"彻底破功。
-
-**视觉处理**：这一帧保留电影级冷光和暗调环境，但主体动作反差极强，严肃构图被滑稽动作突然打破。
-
----
-
-### 分镜 7｜00:15 大全景落幅 · 猫群黑线定格
-
-**镜头运动**：镜头匀速完全拉远至超大全景，最终定格。
-
-**画面内容**：四只猫咪错落伫立在客厅核心位置，原本两两制衡、气场对峙。此刻，他们全部看向摔倒在地的金毛，表情从冷峻转为无语。四只猫脸上都呈现出明显的黑线式鄙夷反应：皱眉、眯眼、耳朵后压，眼神像在看一场严重破坏气氛的意外事故。金毛趴在地上，试图抬头，表情无辜又尴尬。
-
-**最终画面**：深夜客厅幽暗静谧，冷光从窗外渗入。四只高冷猫咪保持权力站位，但全场焦点已经被一只滑倒的金毛抢走。悬疑权谋气氛被彻底破坏，画面在荒诞又滑稽的反差中静态收镜。
-
----
-
-## 四、音效建议
-
-音效建议在原环境声基础上加入：
-
-金毛爪子踩过湿地面的轻微"啪嗒"声、金毛滑倒时短促的身体摩擦声、金毛摔落后的轻微闷响、四只猫咪沉默无语的安静停顿感。
-
-**注意**：不要加入夸张卡通音效，否则会破坏"严肃氛围被意外打破"的高级喜剧反差。
-
----
-
-## 温泉视频分镜（红发少女）（原 video_onsen_storyboard_prompt.md）
-
-# 视频生成分镜脚本（温泉 / 红发少女）
-
-> 用途：视频生成（图生视频 / 分镜），需提供「图片卡1」「图片卡2」两张参考图。
-> 风格：顶级现代二次元 3D 渲染风过场动画，温馨私密疗愈氛围。
-
----
-
-## 分镜脚本
-
-| 镜号 | 景别 / 角度 | 运镜 | 画面内容 | BGM / 音效 / 旁白 | 时长 |
-|------|-----------|------|----------|------------------|------|
-| 1 | 特写 / 后侧低角度 | 固定 | 镜头从角色背后起始。女性角色正在温泉中，背对镜头。背景是带有古典韵味的室内建筑，墙上有亮起的复古壁灯。池边有岩石和紫色小花，水面散发着浓郁的白色蒸汽，遮挡了部分身体。 | BGM：节奏感轻快的 Chill-hop / Lo-fi 音乐；音效：细微的温泉流水声和蒸汽升腾的白噪音；旁白：无 | 1 |
-| 2 | 中景 / 侧后方 | 环绕 / 左移 | 镜头向左缓缓绕过头，露出半张脸。发丝质感细腻。光影在她的肩膀和背部皮肤上形成柔和的明暗交界。水汽持续缭绕，营造出朦胧感。 | BGM：延续；音效：延续；旁白：无 | 1 |
-| 3 | 特写 / 平视 | 微推 | 角色完全转过身面向镜头。她拥有黑色的瞳孔，眼神温柔且深邃。鼻梁挺拔，嘴唇微闭。水雾在她面前飘过，增加了画面的深度感。然后人物背靠池塘边缓慢进入池水中。 | BGM：延续；音效：延续；旁白：无 | 1 |
-| 4 | 特写 / 平视 | 固定 / 角色动作 | 参考图片卡2 人物微微低头，双手交叉叠放在温泉池边的木质边缘上，身体前倾靠在手臂上。她眨着眼睛露出甜美的微笑，展现出极其放松的状态。 | BGM：节奏重音强化；音效：轻微的衣物与木材摩擦声；旁白：无 | 1 |
-| 5 | 近景 / 平视 | 固定 | 角色睁开眼，近距离直视镜头（打破第四面墙），眼神充满温柔笑意。光影从上方打下来，勾勒出头发的金色高光和脸部的立体感。背景的壁灯产生柔和的虚化光斑。人物的衣服不要做任何改动。 | BGM：节奏持续至结束；音效：氛围环境音淡出；旁白：无 | 1 |
-
-## 总结描述
-
-### 画面整体风格
-该视频呈现了顶级的现代二次元 3D 渲染风格的高级过场动画。
-
-- **色彩与光影**：营造出一种温馨、私密且疗愈的氛围。采用了体积光效果来表现温泉的蒸汽，使光影具有厚度感。
-- **角色设计**：角色细节丰富，材质表现力极强（金属质感、丝织品纹理、皮肤的柔光感）。
-- **构图**：镜头运用了前景（岩石、花朵）、中景（角色）、背景（古典建筑）的层次划分，增加了画面的空间感。
-
-> 人物要严格按照参考图进行生成，不可以更改人物模型。
-
----
-
-## 调用建议
-- 需提供「图片卡1」（温泉背影 / 红发少女）与「图片卡2」（正面角色）两张参考图，且两图人物模型须一致。
-- 可逐镜生成后剪辑，或整体作为分镜脚本输入视频工具。
 
 ---
 
@@ -418,3 +174,96 @@ Chinese dragon, giant white dragon coiling around celestial palace, massive scal
 > 风格：电影级概念设计，低饱和灰蓝与岩土色，孤独、宇宙恐惧、强烈尺度反差。
 
 超现实科幻概念艺术，一个孤独的人类身影坐在荒凉岩石星球上，远处悬浮着一个巨大无比、表面破裂并具有空洞结构的球形天体，占据天空大部分区域。地面是一条干涸蜿蜒的河床，将视线引向巨大球体。天空接近完全黑暗，一处遥远黑洞吞噬破碎行星。人物极小，环境极大，低机位广角，强烈尺度反差，灰蓝、岩土色低饱和调色，压抑、孤独、宇宙恐惧、电影级概念设计
+
+---
+
+## 樱花树下·捧发光玻璃球（negative prompt 版）
+
+> 模型：Stable Diffusion / Illustrious 系（`negative prompt:` 段；**非 NovelAI 语法**）
+> 用途：樱花树下捧发光玻璃球；前景樱枝与风铃虚化、逆光、粉白高调。
+> 来源：2026-11-15 小黑盒 807972cf5ffa 逆向收尾交付。
+
+masterpiece, best quality, 1girl, solo, silver-blue hair, blunt bangs, high ponytail,
+pink ribbon hair ornament, blue eyes, mole under eye, white kimono with red collar,
+sideways/profile view, bust shot, looking down, holding a glowing glass orb in front
+of her chest, wrists covered by wide sleeves, cherry blossom branches and wind chimes
+in blurry foreground, Backlit, High-key lighting, Practical Lighting, bokeh,
+depth of field, refraction only inside the glass orb, tiny light specks only in the
+background air, soft pink and white palette
+negative prompt: lowres, bad anatomy, extra limbs, text, watermark, jpeg artifacts, worst quality
+
+---
+
+## 超真实AIGC-O 黄昏海滩·赤脚回眸（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 9:16 --hd --raw --p`
+> 用途：超真实 AIGC · 日式电影级 3D CG 动画静帧风格竖版壁纸。黄金时刻海岸线涉水回眸，暖橙金高光配冷紫蓝阴影。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG adult woman, long flowing light brown hair and white linen dress hem both blowing dramatically in the sea breeze, wearing a flowing white linen maxi dress with thin straps and barefoot, wide cinematic shot from side-front angle at eye level, walking through shallow water along the shoreline and turning back to look at camera with a soft wistful smile, golden hour sunlight low on the horizon behind her creating strong rim light, sea foam and shallow waves rippling around her ankles, soft daylight global illumination, luminous highlights on hair edges dress fabric wet skin and water surface, creamy Cooke lens rendering, large aperture f/2.2, sparkling circular bokeh background with blurred ocean horizon glowing golden and pastel clouds, soft colorful lens flare with warm orange and cool violet tones, dreamy twilight seaside atmosphere, warm golden-orange color grading with cool magenta-blue shadows, desaturated cinematic palette, --ar 9:16 --hd --raw --p
+
+negative prompt: midday harsh sun, high saturation, still air, no wind, indoor scene, shoes, front-facing pose, clear sharp background
+
+---
+
+## 宋代荷塘｜巨莲汪洋·扁舟一叶（Midjourney · 巨物尺度）
+
+> 模型：Midjourney v8.2（`--ar 9:16 --raw --profile votj2t8 --v 8.2`）
+> 用途：超广角建立镜头；荷花被放大到几十倍人体的巨物尺度，宋代青瓷绿汉服女子于扁舟起舞；高调柔光、真实电影摄影质感。
+> 来源：2026-11-16 用户直接提供，正文原样保留，不翻译不改写。
+
+Extreme wide establishing shot, surreal Song dynasty lotus pond, monumental lotus leaves towering like enormous canopies dozens of times larger than a human, colossal stems rising like pillars. A tiny traditional Chinese wooden sampan drifts through center; a graceful young Chinese woman dances on the boat wearing pale celadon green layered Song inspired hanfu, translucent chiffon sleeves, delicate embroidered neckline, long black hair in simple updo. Bright soft high key luminous daylight, soft even fill light, feather soft shadows. Photorealistic cinematic photography, not illustration. Tiny figure dwarfed by vast celadon sage green lotus leaves and one or two translucent blush pink blossoms. Megalophobia scale. --ar 9:16 --raw --profile votj2t8 --v 8.2
+
+---
+
+## 超现实满月修补｜1960s 复古梦幻夜场（Midjourney · 9:16）
+
+> 模型：Midjourney v8.2（`--ar 9:16 --profile a76x72n 93xl4ib --hd --v 8.2`）
+> 用途：超现实郊区夜场；巨型缺角满月、高空作业平台修补月片、两名地面工人与吊车工具箱等道具；1960s 复古梦幻摄影，奶白 / 浅粉 / 薄荷绿 / 灰紫蓝。
+> 来源：2026-11-16 用户直接提供，正文原样保留，不翻译不改写。
+
+Surreal suburban night, a gigantic full moon occupying 55% of the frame with one curved piece missing from its edge, one female worker on an aerial platform carefully fitting the glowing lunar piece back into the opening, exactly two background workers operating a small crane and preparing luminous adhesive on the lawn, padded fragment tray, adhesive bucket, trowel, ropes, ladder, toolbox, crates and trolley, crane cable creating an upward visual route, repaired seam in sharpest focus, distant houses and workers softened, 1960s retro dreamcore photography, cream white, pale pink, mint green and muted violet-blue --ar 9:16 --profile a76x72n 93xl4ib --hd --v 8.2
+
+---
+
+## MJ349-03 东方仙侠 / 极致尺度反差（@ycx699）
+
+> 模型：Midjourney｜`--chaos 10 --ar 3:4 --raw --stylize 580 --weird 2 --hd --v 8.2` + 1 枚 `--profile` 码
+> 用途：中文长句写景，超广角航拍远景——巨型弧形单檐宫殿横亘云海，迎客松当画框，翘角处一个极小的宋代仙人背影，靠「人物占比极小」做出极致尺度反差。
+> 手法：尺度感不靠形容词，靠「把参照物写小」+ 明确占比；`--weird 2` 只给一点点结构松动，多了会散。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+超广角航拍远景全景，极简东方仙侠天庭场景，巨型弧形单檐悬挑中式宫殿横亘云海之上，下方是汉白玉露台，白玉栏杆，深灰黑色琉璃瓦大屋顶线条平直修长，朱红檐口整齐利落，石质殿身半掩于云雾间，体量宏伟克制。画面左下角是一棵褐色粗壮茎杆覆盖茂密深绿松针的迎客松，苍劲松枝舒展当画框，松枝条上站着一只洁白的仙鹤红冠，黑嘴，屋顶最远端翘角处伫立着一个极其渺小的白色长袍橙色色披风，宋代男仙人背影，衣摆长长拖曳，披风飘逸，人物占比极小，形成极致尺度反差。无边无际的洁白云海翻涌环绕建筑，清冷淡蓝的晴空开阔辽远，柔和清晨侧光勾勒屋顶轮廓，明暗层次干净利落。大面积留白，静谧空灵的东方仙界意境，极简主义构图，电影级氛围感，超写实3D渲染，8K超清，深景深，画面干净无杂物，无黑框， --chaos 10 --ar 3:4 --raw --profile ahcvi36 --stylize 580 --weird 2 --hd --v 8.2
+
+---
+
+## MJ349-15 实景卡通 / 素人童画（@u1254462849）
+
+> 模型：Midjourney｜`--chaos 15 --ar 9:16 --raw --v 8.2`
+> 用途：手绘卡通小孩走在写实摄影的班堡海滩上——人物平涂鲜艳、背景真实虚化，Schulz × Leunig 两种「发抖的线」合流；黄金时刻、内省温柔。
+> 手法：同一画面里「两种媒介」必须写清谁写实谁手绘、谁主谁次（background secondary + shallow depth of field），否则会糊成一种。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+hand-drawn expressive cartoon child, clear focal point, walking thoughtfully along Bamburgh Beach at golden hour, simple delicate linework, flat vivid colours, stylised illustration, strong subject emphasis realistic photographic beach background with Bamburgh Castle, softly blurred, shallow depth of field, bokeh, muted and subdued tones, background secondary, faint seagulls, introspective gentle mood, blend of Charles Schulz and Michael Leunig style, fine art print aesthetic --chaos 15 --ar 9:16 --raw --v 8.2
+
+【中文对照】
+手绘表现力强的卡通小孩，清晰的视觉中心，在黄金时刻沿着班堡海滩沉思着散步，简洁细腻的线条，平面鲜艳的色彩，风格化插画，强烈的主体强调，带班堡城堡的写实摄影海滩背景，柔和虚化，浅景深，散景，低饱和柔和的色调，背景为次要，隐约的海鸥，内省温柔的情绪，查尔斯·舒尔茨与迈克尔·鲁尼格风格的融合，美术印刷品美学。
+
+---
+
+## 晨雾林间·叶影光斑俯视特写（NovelAI · Undesired content）
+
+> 模型：NovelAI（`{word}` / `[word]` 加权，`Undesired content:` 负面段）
+> 用途：日系高精细半写实插画 · 晨雾林间俯视特写；银蓝发少女、逆光叶影、高调青蓝白。
+> 来源：2026-11-15 小黑盒 807972cf5ffa 逆向收尾交付。
+
+masterpiece, best quality, absurdres, 1girl, solo, silver-blue hair, blunt bangs,
+Dynamic hair, blue eyes, white dress, from above, high angle, close-up,
+looking at viewer, {Volumetric lighting}, {Natural lighting}, Backlit,
+motion_blur, bokeh, depth of field, blurry foreground of leaves,
+dawn, light specks only among the leaves, [detailed background],
+pale cyan and white palette
+Undesired content: lowres, bad anatomy, extra limbs, text, watermark, jpeg artifacts, worst quality
+
+---

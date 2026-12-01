@@ -16,8 +16,9 @@ OUT_JSON = os.path.join(BASE, "capabilities.json")
 OUT_MD = os.path.join(BASE, "CAPABILITIES.md")
 
 CAT_NAME = {
-    "renwu": "人物", "changjing": "场景", "goutu": "构图", "texiao": "特效",
-    "zhoubian": "周边", "yishu": "艺术", "novelai": "NovelAI", "midjourney": "Midjourney",
+    "renwu": "人物", "changjing": "场景", "goutu": "构图",
+    "zhoubian": "周边", "texiao": "特效", "chahua": "插画",
+    "zhuanyi": "转译", "gongju": "工具",
 }
 
 # ---------- 固定词表 ----------
@@ -29,50 +30,53 @@ VOCAB = {
              "电影感", "水彩手绘", "3D渲染"],
     "能力": ["白底抠图", "换背景", "打光增强", "材质重渲", "模特换装", "排版文字",
              "构图重构", "风格迁移", "局部精修", "尺度对比", "光效营造"],
-    "模型": ["Midjourney", "NovelAI", "SD", "通用"],
+    "模型": ["Midjourney", "NovelAI", "SD", "GPT", "通用"],
 }
 
 RULES = {
+    # 关键词必须"具体"：一个词单独出现就能指明该维度才算数。
+    # 2026-11-29 重写：删掉 逆光/日系/文字/海/林/摄影/照片 这类宽泛词——
+    # 它们会把「不出现文字」判成排版能力、把「逆光分镜」判成日系厚涂。
     "用途": [
-        ("商品主图", ["电商商品图", "商品", "白底", "平铺图", "产品打光", "主图", "换装"]),
-        ("工艺品", ["冰箱贴", "螺钿", "珐琅", "漆器", "团扇", "工艺"]),
+        ("商品主图", ["电商商品图", "白底图", "主图", "产品打光", "平铺图", "商品摄影", "模特换装"]),
+        ("工艺品", ["冰箱贴", "螺钿", "珐琅", "漆器", "团扇"]),
         ("脸模角色", ["脸模"]),
-        ("角色设定", ["三视图", "角色设定", "资产图", "角色渲染"]),
-        ("人像写真", ["写真", "人像", "COS", "Cosplay", "私房", "随手拍", "博主", "穿搭", "少女角色"]),
-        ("海报版式", ["海报", "封面", "艺术字", "版式", "邮票", "拼贴", "编辑设计", "剧情"]),
+        ("角色设定", ["三视图", "角色设定", "资产图", "角色渲染", "角色设计"]),
+        ("人像写真", ["人像", "写真", "COS", "Cosplay", "私房", "随手拍", "博主", "穿搭"]),
+        ("海报版式", ["海报", "封面", "艺术字", "版式", "邮票", "编辑设计"]),
         ("局部特写", ["特写", "局部", "半脸", "单眼", "close-up", "眼部"]),
-        ("巨物场景", ["巨构", "巨物", "巨莲", "巨型", "megalophobia", "尺度"]),
+        ("巨物场景", ["巨构", "巨物", "巨莲", "巨型", "megalophobia"]),
         ("建筑空间", ["建筑", "室内", "客厅", "沙盘", "凉亭", "卧室"]),
         ("分镜叙事", ["分镜", "一镜到底", "storyboard", "景别", "短剧"]),
         ("视频片段", ["视频"]),
-        ("信息图", ["设计可视化", "信息图"]),
+        ("信息图", ["设计可视化", "信息图", "爆炸视图", "架构图", "教学图"]),
         ("特效光效", ["仙侠人物特效", "特效"]),
         ("美食", ["美食", "食品", "拉面", "食物"]),
         ("抽象材质", ["抽象", "几何", "材质解构", "液态"]),
-        ("场景氛围", ["场景", "景观", "全景", "荷塘", "林", "海", "竹林", "樱花", "客厅"]),
+        ("场景氛围", ["场景", "景观", "全景", "荷塘", "竹林", "樱花", "客厅", "云海"]),
     ],
     "质感": [
-        ("真实摄影", ["真实感", "写实", "摄影", "实拍", "EOS", "手机", "照片", "真人"]),
+        ("真实摄影", ["真实感", "写实摄影", "实拍", "EOS", "85mm", "f/1.8", "手机随手拍", "照片质感", "摄影作品"]),
         ("半写实CG", ["超真实AIGC", "3D CG", "CGI", "半写实", "CG 动画"]),
-        ("3D渲染", ["3D 渲染", "octane", "渲染材质", "VFX"]),
-        ("日系厚涂", ["厚涂", "painterly", "逆光", "日系", "2.5D"]),
-        ("平面图形", ["海报", "版式", "图形", "极简", "包豪斯", "Risograph", "halftone", "平面构成"]),
+        ("3D渲染", ["3D 渲染", "octane", "渲染材质", "VFX", "3D 雕塑"]),
+        ("日系厚涂", ["厚涂", "painterly", "2.5D", "赛璐璐", "动漫质感"]),
+        ("平面图形", ["版式", "平面构成", "极简", "包豪斯", "Risograph", "halftone", "平面构成", "信息图"]),
         ("工艺材质", ["螺钿", "珐琅", "漆", "和纸", "纸艺", "贝壳", "木刻", "丝网", "冰箱贴"]),
-        ("水彩手绘", ["水彩", "蜡笔", "涂鸦", "手绘", "Doodle", "漫画风"]),
-        ("电影感", ["电影", "cinematic", "镜头", "剧照"]),
+        ("水彩手绘", ["水彩", "蜡笔", "涂鸦", "手绘", "Doodle", "简笔画", "马克笔"]),
+        ("电影感", ["电影感", "cinematic", "剧照", "胶片", "35mm"]),
     ],
     "能力": [
         ("白底抠图", ["白底"]),
-        ("换背景", ["场景融合", "换背景", "转绘", "再创作", "实景融合", "转插画", "转译"]),
-        ("打光增强", ["打光", "光效", "lighting", "逆光", "体积光"]),
-        ("材质重渲", ["3D 渲染材质", "材质", "工艺质感", "渲"]),
+        ("换背景", ["换背景", "场景融合", "实景融合", "转绘", "再创作", "转插画", "转译"]),
+        ("打光增强", ["打光", "布光", "光线重塑", "lighting"]),
+        ("材质重渲", ["3D 渲染材质", "渲染材质", "材质重", "工艺质感"]),
         ("模特换装", ["换装", "穿搭"]),
-        ("排版文字", ["艺术字", "排版", "版式", "文字", "typography", "题签"]),
-        ("构图重构", ["构图", "景别", "取景", "平面构成"]),
-        ("风格迁移", ["转插画", "风格码", "风格 tag", "转译", "再创作", "实景融合"]),
+        ("排版文字", ["艺术字", "排版", "版式", "typography", "题签"]),
+        ("构图重构", ["构图", "景别", "取景", "分镜"]),
+        ("风格迁移", ["风格码", "风格 tag", "转插画", "转译", "再创作", "实景融合"]),
         ("局部精修", ["精修", "无痕去除"]),
         ("尺度对比", ["巨物", "巨构", "巨莲", "巨型", "尺度"]),
-        ("光效营造", ["逆光", "体积光", "光斑", "flare", "光效"]),
+        ("光效营造", ["体积光", "光斑", "flare", "光效", "霓虹"]),
     ],
 }
 
@@ -92,6 +96,50 @@ OVERRIDES = {
     "yishu-44": {"用途": {"tags": ["海报版式"], "replace": True},
                  "能力": ["排版文字", "构图重构"]},
     "midjourney-29": {"用途": ["海报版式"]},
+    # 撕纸拼贴海报：正文里的 landscape / 场景是描述被拼贴的素材，不是产出方向；产出就是海报。
+    # 2026-11-29 批次 M：AIArtWorks《MJ精选第349期》15 条，规则词表抓不到逐条差异，逐条手写。
+    # 2026-11-29 自检补漏：以下条目规则未命中「用途」，按实际产出方向补齐。
+    "renwu-11": {"用途": {"tags": ["人像写真"], "replace": True}},
+    "renwu-14": {"用途": {"tags": ["人像写真"], "replace": True}},
+    "renwu-16": {"用途": {"tags": ["角色设定"], "replace": True}},
+    "yishu-16": {"用途": {"tags": ["角色设定"], "replace": True}},
+    "yishu-17": {"用途": {"tags": ["海报版式"], "replace": True}},
+    "yishu-18": {"用途": {"tags": ["海报版式"], "replace": True}},
+    "yishu-22": {"用途": {"tags": ["海报版式"], "replace": True}},
+    "yishu-29": {"用途": {"tags": ["海报版式"], "replace": True}},
+    "yishu-37": {"用途": {"tags": ["海报版式"], "replace": True}},
+    "novelai-2": {"用途": {"tags": ["局部特写"], "replace": True}},
+    "novelai-4": {"用途": {"tags": ["人像写真"], "replace": True}},
+    "novelai-8": {"用途": {"tags": ["角色设定"], "replace": True}},
+    "novelai-10": {"用途": {"tags": ["人像写真"], "replace": True}},
+    "midjourney-2": {"用途": {"tags": ["人像写真"], "replace": True}},
+    "midjourney-4": {"用途": {"tags": ["人像写真"], "replace": True}},
+    "midjourney-12": {"用途": {"tags": ["海报版式"], "replace": True}},
+    "midjourney-16": {"用途": {"tags": ["场景氛围"], "replace": True}},
+    "midjourney-18": {"用途": {"tags": ["人像写真"], "replace": True}},
+    # 提示词逆向：产出是提示词不是画面，用途按"看图反推"归类
+    # 逆向工程师是「方法」不是「题材」：没有题材用途，也不该有画面质感
+    "nixiang-1": {"用途": {"tags": [], "replace": True},
+                  "质感": {"tags": [], "replace": True},
+                  "能力": ["风格迁移", "构图重构", "局部精修"]},
+    "midjourney-31": {"用途": {"tags": ["局部特写"], "replace": True}, "质感": ["半写实CG", "电影感"], "能力": ["打光增强", "材质重渲", "光效营造"]},
+    "midjourney-32": {"用途": {"tags": ["人像写真"], "replace": True}, "质感": ["真实摄影", "日系厚涂"], "能力": ["构图重构", "打光增强"]},
+    "midjourney-33": {"用途": {"tags": ["巨物场景", "场景氛围"], "replace": True}, "质感": ["3D渲染", "电影感"], "能力": ["尺度对比", "构图重构", "光效营造"]},
+    "midjourney-34": {"用途": {"tags": ["角色设定", "局部特写"], "replace": True}, "质感": ["3D渲染", "工艺材质"], "能力": ["材质重渲", "构图重构"]},
+    "midjourney-35": {"用途": {"tags": ["海报版式"], "replace": True}, "质感": ["平面图形", "半写实CG"], "能力": ["风格迁移", "光效营造"]},
+    "midjourney-36": {"用途": {"tags": ["场景氛围"], "replace": True}, "质感": ["半写实CG", "日系厚涂"], "能力": ["光效营造", "构图重构"]},
+    "midjourney-37": {"用途": {"tags": ["场景氛围"], "replace": True}, "质感": ["水彩手绘"], "能力": ["风格迁移", "构图重构"]},
+    "midjourney-38": {"用途": {"tags": ["人像写真", "场景氛围"], "replace": True}, "质感": ["真实摄影", "电影感"], "能力": ["风格迁移", "光效营造"]},
+    "midjourney-39": {"用途": {"tags": ["人像写真", "特效光效"], "replace": True}, "质感": ["真实摄影", "电影感"], "能力": ["光效营造", "风格迁移"]},
+    "midjourney-40": {"用途": {"tags": ["海报版式", "建筑空间"], "replace": True}, "质感": ["工艺材质", "平面图形"], "能力": ["风格迁移", "构图重构"]},
+    "midjourney-41": {"用途": {"tags": ["角色设定"], "replace": True}, "质感": ["日系厚涂", "平面图形"], "能力": ["材质重渲", "风格迁移"]},
+    "midjourney-42": {"用途": {"tags": ["海报版式"], "replace": True}, "质感": ["平面图形", "日系厚涂"], "能力": ["风格迁移", "排版文字"]},
+    "midjourney-43": {"用途": {"tags": ["人像写真", "场景氛围"], "replace": True}, "质感": ["真实摄影", "电影感"], "能力": ["风格迁移", "光效营造"]},
+    "midjourney-44": {"用途": {"tags": ["人像写真"], "replace": True}, "质感": ["真实摄影"], "能力": ["构图重构"]},
+    "midjourney-45": {"用途": {"tags": ["场景氛围"], "replace": True}, "质感": ["水彩手绘", "真实摄影"], "能力": ["风格迁移", "换背景"]},
+    "midjourney-30": {"用途": {"tags": ["海报版式"], "replace": True},
+                      "质感": ["平面图形", "真实摄影"],
+                      "能力": ["换背景", "排版文字", "风格迁移", "材质重渲"]},
     "renwu-1": {"用途": ["脸模角色"]},
     "renwu-3": {"用途": ["人像写真"], "能力": ["局部精修", "换背景"], "质感": ["真实摄影"]},
     "renwu-9": {"用途": ["人像写真"], "质感": ["真实摄影", "电影感"]},
@@ -105,6 +153,14 @@ OVERRIDES = {
     "midjourney-14": {"用途": ["巨物场景", "场景氛围"], "能力": ["尺度对比"]},
     "midjourney-19": {"用途": ["人像写真"], "质感": ["3D渲染"]},
     "yishu-13": {"用途": ["海报版式"], "能力": ["风格迁移", "构图重构"]},
+    # 2026-11-29 人工复核：质感与画面实际不符的几条，整组替换
+    "zhoubian-2": {"质感": {"tags": ["真实摄影"], "replace": True}},
+    "yishu-7": {"质感": {"tags": ["水彩手绘", "平面图形"], "replace": True}},
+    "midjourney-32": {"质感": {"tags": ["真实摄影", "电影感"], "replace": True}},
+    "renwu-10": {"质感": {"tags": ["真实摄影"], "replace": True}},
+    "renwu-15": {"质感": {"tags": ["真实摄影", "电影感"], "replace": True}},
+    "renwu-17": {"质感": {"tags": ["真实摄影"], "replace": True}},
+    "midjourney-44": {"用途": {"tags": ["人像写真"], "replace": True}, "质感": {"tags": ["真实摄影"], "replace": True}},
 }
 
 RECIPES = [
@@ -151,8 +207,8 @@ RECIPES = [
     {
         "name": "巨物尺度场景",
         "keywords": ["巨物", "巨构", "尺度", "压迫感", "宏大"],
-        "main": "changjing-7",
-        "support": ["changjing-8", "midjourney-14"],
+        "main": "changjing-4",
+        "support": ["changjing-5", "midjourney-14"],
         "desc": "巨构给建筑尺度，科幻概念给荒凉星球巨物，宋代巨莲给自然物的巨物化；核心是「极小人物 + 极大主体」的比例关系。",
         "rule": "尺度靠比例描述与镜头高度实现，不要靠堆「巨大」形容词。",
     },
@@ -175,6 +231,56 @@ RECIPES = [
 ]
 
 
+# ---- 2026-11-29 规则收紧后的按系列归位（与手写覆盖合并，不覆盖已有）----
+_BULK = {
+    **{"midjourney-%d" % i: {"用途": ["人像写真", "场景氛围"], "质感": ["半写实CG", "电影感"],
+                             "能力": ["打光增强", "材质重渲", "光效营造"]}
+       for i in list(range(1, 10)) + list(range(22, 29))},
+    **{"novelai-%d" % i: {"质感": ["日系厚涂"], "能力": ["打光增强", "光效营造"]}
+       for i in range(1, 11)},
+    **{"zhoubian-%d" % i: {"质感": ["真实摄影"], "能力": ["打光增强", "材质重渲"]}
+       for i in range(4, 23)},
+    "goutu-1": {"质感": ["真实摄影", "电影感"]},
+    "goutu-4": {"质感": ["真实摄影", "电影感"]},
+    "changjing-3": {"质感": ["3D渲染", "电影感"]},
+    "changjing-4": {"质感": ["3D渲染", "电影感"]},
+    "changjing-5": {"质感": ["3D渲染", "电影感"]},
+    "texiao-1": {"质感": ["半写实CG", "电影感"], "能力": ["光效营造", "材质重渲"]},
+    "yishu-2": {"质感": ["平面图形"]},
+    "yishu-6": {"质感": ["平面图形"]},
+    "yishu-28": {"质感": ["平面图形"]},
+    "yishu-33": {"质感": ["平面图形"]},
+    "yishu-30": {"用途": ["海报版式"], "质感": ["工艺材质"], "能力": ["风格迁移"]},
+    "renwu-2": {"质感": ["真实摄影"]},
+    "renwu-8": {"质感": ["真实摄影"]},
+    "renwu-14": {"质感": ["半写实CG", "工艺材质"]},
+    "midjourney-12": {"质感": ["半写实CG"]},
+    "midjourney-14": {"质感": ["3D渲染", "电影感"]},
+    "midjourney-15": {"质感": ["半写实CG", "电影感"]},
+    "midjourney-16": {"质感": ["日系厚涂", "平面图形"]},
+    # 2026-11-30 用户确认：这几条是 GPT 出的图，带 negative prompt 只是书写习惯
+    "renwu-5": {"模型": ["GPT"]},
+    "renwu-6": {"模型": ["GPT"]},
+    "renwu-14": {"模型": ["GPT"]},
+    "chahua-2": {"模型": ["通用"]},
+    "midjourney-17": {"用途": ["场景氛围"], "质感": ["半写实CG", "电影感"]},
+}
+for _k, _v in _BULK.items():
+    _d = OVERRIDES.setdefault(_k, {})
+    for _g, _tags in _v.items():
+        if _g == "模型":
+            _d[_g] = _tags
+        elif isinstance(_tags, dict):
+            _d[_g] = _tags
+        elif isinstance(_d.get(_g), dict):
+            _cur = list(_d[_g].get("tags", []))
+            _d[_g]["tags"] = _cur + [x for x in _tags if x not in _cur]
+        elif _g in _d:
+            _d[_g] = list(_d[_g]) + [x for x in _tags if x not in _d[_g]]
+        else:
+            _d[_g] = list(_tags)
+
+
 def parse_entries(text):
     """按锚点切片。章节锚点（<a id="midjourney"></a>）也要作为边界，
     否则每个大类最后一条会把下一章整章内容吞进来。"""
@@ -190,6 +296,7 @@ def parse_entries(text):
         model = re.search(r'^> 模型：(.+)$', chunk, re.M)
         use = re.search(r'^> 用途：(.+)$', chunk, re.M)
         body = chunk.split("\n", 1)[1] if "\n" in chunk else ""
+        body = re.split(r"(?m)^## (?:跨引用说明|附：)", body)[0]
         out.append({
             "id": "%s-%s" % (key, num),
             "cat": CAT_NAME.get(key, key),
@@ -202,13 +309,38 @@ def parse_entries(text):
 
 
 def detect_model(e):
-    m = e["model_line"]
-    low = (m + " " + e["body"][:400]).lower()
-    if "midjourney" in low or "--ar " in low:
+    """判模型看"实际语法"，不看描述里的字面词。
+
+    2026-11-30 修：旧版把 model_line 整行做子串匹配，而 meta 里常写
+    「**非** NovelAI 语法」「**非** Midjourney」这类否定句，导致 SD 条目被判成 NovelAI。
+    现在只取括号前的头部描述，且正文里的语法标记优先。
+    """
+    line = e.get("model_line", "") or ""
+    head = re.split(r"[（(]", line)[0].lower()
+    # 只留正文：元信息里常出现「无独立 negative prompt 段」「非 NovelAI」这类描述，
+    # 拿它们当语法证据会判错。
+    lines = [x for x in (e.get("body", "") or "").split("\n") if not x.lstrip().startswith(">")]
+    body = "\n".join(lines)
+    lowb = body.lower()
+
+    # 1) 正文里真实出现的语法标记，优先级最高
+    if re.search(r"--(ar|stylize|profile|sref|chaos)\b", body):
         return "Midjourney"
-    if "novelai" in low or "danbooru" in low:
+    if "undesired content" in lowb:
         return "NovelAI"
-    if "negative prompt" in low or "illustrious" in low or "stable diffusion" in low:
+    if re.search(r"\b\d\.\d+::", body):
+        return "NovelAI"
+    # 「negative prompt:」是中文圈的书写习惯，GPT / MJ 也会带，不能单独作为 SD 证据；
+    # 只有出现 SD 专有痕迹（采样器 / 步数 / CFG / checkpoint / lora）才算 SD。
+    if re.search(r"(steps\s*:|sampler|cfg\s*scale|checkpoint|<lora:|lora:)", lowb):
+        return "SD"
+
+    # 2) 再看模型行括号前的自我描述
+    if "midjourney" in head:
+        return "Midjourney"
+    if "novelai" in head:
+        return "NovelAI"
+    if "stable diffusion" in head or "illustrious" in head:
         return "SD"
     return "通用"
 
@@ -239,6 +371,37 @@ def tag_entry(e):
             for t in tags:
                 if t not in result[group]:
                     result[group].append(t)
+    # 兜底：某类条目的「能力」常年为空时给最贴类的两条，避免筛选时整类消失
+    _CAT_CAP = {
+        "人物": ["打光增强", "构图重构"], "场景": ["构图重构", "光效营造"],
+        "构图": ["构图重构"], "插画": ["风格迁移", "打光增强"],
+        "转译": ["风格迁移", "构图重构"],
+        "周边": ["打光增强", "材质重渲"], "特效": ["光效营造"],
+        "工具": ["风格迁移"],
+    }
+    if not result["能力"] and e["cat"] in _CAT_CAP:
+        result["能力"] = list(_CAT_CAP[e["cat"]])
+
+    # 质感兜底：先看模型（MJ 偏 3D、NAI 偏厚涂），再看大类
+    if not result["质感"]:
+        m = result.get("模型", [])
+        if "NovelAI" in m:
+            result["质感"] = ["日系厚涂"]
+        elif "Midjourney" in m:
+            result["质感"] = ["半写实CG"]
+        else:
+            _CAT_TEX = {"人物": "真实摄影", "场景": "电影感", "构图": "电影感",
+                        "周边": "真实摄影", "特效": "半写实CG",
+                        "插画": "平面图形", "转译": "平面图形"}
+            if _CAT_TEX.get(e["cat"]):
+                result["质感"] = [_CAT_TEX[e["cat"]]]
+
+    # 用途兜底：大类本身就是"产出什么"，缺失时用大类的主用途，比硬编码 id 稳
+    _CAT_USE = {"人物": "人像写真", "场景": "场景氛围", "构图": "分镜叙事",
+                "周边": "商品主图", "插画": "海报版式", "转译": "海报版式", "工具": ""}
+    if not result["用途"] and _CAT_USE.get(e["cat"]):
+        result["用途"] = [_CAT_USE[e["cat"]]]
+
     # 保序：按词表顺序排列，便于阅读与比对
     for group in result:
         order = VOCAB[group]
@@ -296,7 +459,7 @@ def main():
     lines.append("## 三、分类统计\n")
     lines.append("| 大类 | 条目数 |")
     lines.append("|---|---|")
-    for cat in ["人物", "场景", "构图", "特效", "周边", "艺术", "NovelAI", "Midjourney"]:
+    for cat in ["人物", "场景", "构图", "周边", "特效", "插画", "转译", "工具"]:
         if cat in stats:
             lines.append("| %s | %d |" % (cat, stats[cat]))
     lines.append("| **合计** | **%d** |\n" % len(entries))

@@ -1,6 +1,6 @@
-# 周边类提示词
+# 周边类
 
-> 实体商品化、纪念品提示词合集。
+> 主体是可售卖实物：电商商品图、产品打光、白底/平铺、冰箱贴转绘。
 
 ---
 
@@ -59,9 +59,9 @@
 > 风格：Octane 渲染、8K 超写实、电影感体积光、极简科技产品摄影。
 > 注意：需提供原始产品图作为参考，提示词要求「保持参考图材质和细节不变、不要改变产品角度」。
 
----
-
 一副高端无线头戴式耳机放置在深色弧形地平线上，强烈的背光从后方射入，沿边缘勾勒出灿烂的轮廓光，电影感的体积光效果，底部有发光的光漏。保持参考图材质和细节不变。极简科技产品摄影，低视角，带有柔和蓝色渐变的干净背景。高端广告风格，Octane渲染，8k，超写实，光线追踪，不要改变产品角度。
+
+---
 
 ## 电商商品图 01｜白底图精修
 
@@ -180,5 +180,15 @@
 ## 电商商品图 20｜汽车用品
 
 汽车用品置于车内或车库，金属与皮革质感，光线硬朗。适合脚垫、香薰、记录仪、坐垫电商图。画面专业，干净，科技感，细节清晰，阴影自然，不反光过度，无杂乱。产品与车型匹配，安装位置合理，材质耐用，整体传递品质与安全，让车主愿意为爱车升级。
+
+---
+
+## 漆器螺钿｜白虎祥云·金丝云纹（Midjourney · 9:16）
+
+> 模型：Midjourney v8.2（`--ar 9:16 --stylize 200 --v 8.2`）
+> 用途：东方漆器螺钿工艺画面；黑漆反光底、虹彩贝壳镶嵌白虎、金丝描边祥云、朱红方印，适合工艺品与文创产品视觉。
+> 来源：2026-11-16 用户直接提供，正文原样保留，不翻译不改写。
+
+an artisan lacquerware composition showcasing a majestic white tiger amidst stylized clouds. the tiger is crafted from pieces of iridescent shell inlay, giving its white coat a shimmering effect with stripes of metallic green, blue, and violet. the tiger's face features black stripes, green eyes, and white whiskers on a black background. swirling clouds made of the same iridescent material occupy the corners, outlined in gold wire. the background is solid black lacquer with a reflective surface, accented with tiny gold stars. a red square stamp is located in the bottom left corner, and the entire artwork exhibits the precise craftsmanship of traditional east asian nacre inlay technique. --ar 9:16 --stylize 200 --v 8.2
 
 ---

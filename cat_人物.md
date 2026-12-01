@@ -1,6 +1,6 @@
-# 人物类提示词
+# 人物类
 
-> 角色设定、脸型、人像精修、人物渲染类提示词合集。
+> 主体是一个人或一个角色：脸模、写真、Cosplay、角色设定、三视图、Q 版角色。
 
 ---
 
@@ -171,33 +171,6 @@
 
 ---
 
-## 二次元动画海报 黑川茜（原 anime_poster_blackchuan_prompt.md）
-
-# 日系二次元动画电影海报提示词（黑川茜）
-
-> 用途：AI 图像生成，生成 anime key visual 风格的官方动画主视觉海报。
-> 标签：二次元、动画主视觉、双重曝光、舞台戏剧氛围。
-
----
-
-生成日系二次元动画电影海报，anime key visual 官方动画主视觉专属风格，高级双重曝光氛围感构图，低饱和雾感柔化渐变浅底色洁净背景。
-
-- **黑川茜**为画面绝对核心主体角色，超大占比精致正脸 / 氛围感侧脸双可选构图，贴合原作正统日常舞台双向适配精致穿搭，柔顺黑长直发自然发丝灵动飘动，原生通透水润双瞳神态特写完整清晰无遮挡，面部神情清冷共情力拉满，藏隐忍偏执极致认真感，自带内敛破碎氛围感。
-- 主体人物剪影内层无缝深度融合剧场聚光灯璀璨舞台幕布、live 演出星光灯海手写剧本稿、剧场幕帘追光光影、聚光灯射线细碎荧白舞台星光、剧本台词纹路沉浸式戏剧氛围感专属意象，全程紧扣表演演绎人性共情戏剧演绎专属核心视觉主题。
-- **星野爱、星野露比、星野阿库亚**本作核心人气配角全员正统原作画风标准二次元精致立绘自然分层融入远景背景与剪影空余内层，人物比例和谐自然全员画风全程高度统一无违和割裂感。
-- 整体主色调沉稳柔雾冷黑、哑光柔白、柔暖酒红、低饱和豆沙粉专属适配色系，点缀柔光舞台鎏金暖光、清冷冰蓝高光特效，日系动画正统干净赛璐璐平涂上色明暗分区利落通透，全片光影重心全部聚焦舞台追光、发丝柔光与人物神态面部氛围感塑造。
-- 全域添加柔润漫感发光轮廓描边、漫天细碎悬浮星光粒子、浅柔朦胧漫感柔光雾面光晕全幅烘托氛围，全程规避真人写实肌理、厚重噪点颗粒、复古胶片粗糙质感。
-- 整体画面氛围感极致拉扯共情隐忍倔强、双向奔赴暗藏执念、温柔破碎宿命拉扯感拉满，自带漫改剧场版专属浓强戏剧叙事张力，克制氛围感适配、无过度浮夸夸张中二堆砌设计。
-- 全局构图极简高级克制、留白充足、排版规整规整合规、全适配官方正版动画剧场版宣发主海报规格，竖版画幅完整输出。
-
----
-
-## 调用建议
-- 直接使用即可；如需换核心角色，把「黑川茜」及相关配角名替换掉。
-- 可追加：`anime key visual, cinematic lighting, double exposure, cel shading, official poster` 强化风格。
-
----
-
 ## 红发少女角色渲染（温泉）（原 character_onsen_prompts.md）
 
 # 红发少女角色渲染提示词（温泉场景）
@@ -226,6 +199,7 @@
 ---
 
 ## 夜黛系 · 艺术私房（暧昧氛围）真实女性
+
 > 用途：艺术私房 / 暧昧氛围写真，靠光影与材质营造性感张力，属可商用写真/时尚摄影范畴。
 > 风格：真实摄影、伦勃朗单灯、真丝面料、低照度高氛围。
 > 脸型基底：狐系脸（上挑眼尾、若有似无微笑、媚感）自创「夜黛系」。
@@ -248,31 +222,10 @@ negative prompt: 棚拍冷光, 过度磨皮, 塑料皮肤, 蜡像, HDR, 高对�
 
 ---
 
-## 夜黛系 · 艺术私房（暧昧写真）
-> 风格：艺术私房 / 暧昧氛围，成人女性；脸型基底为自创「夜黛系」（狐系脸衍生）。
-> 用途：可商用写真 / 时尚摄影，靠光影与材质营造性感张力。
-
-```
-真实感女性摄影，艺术私房风格，电影级人像。主体：一位 20 岁出头的年轻东亚女性，身材匀称、肩颈与锁骨线条优美，姿态松弛而自带慵懒的妩媚。面部为自创"夜黛系"：脸型小巧偏鹅蛋，下颌线清晰收束至微尖；鼻梁精致挺拔、鼻头圆润；眼睛继承狐系——眼型细长、眼尾明显上挑、内双略深，瞳仁清亮带湿润反光，眉眼距离偏近、眉峰微挑；唇形清晰饱满、嘴角噙一抹若有似无的浅笑，下唇略丰；整体气质介于狡黠与慵懒之间，暧昧而不轻浮。皮肤：真实摄影级质感，冷白皮透出自然血色，锁骨与肩头有细腻光泽，可见极淡毛孔与肌肤纹理，无蜡像感、无过度磨皮。发型：深棕微卷中长发，蓬松有空气感，半边掖于耳后、半边垂落遮住一侧颧骨，几缕碎发贴颈。表情：眼神半阖、目光似看非看地落向镜头外，唇角微扬，神色慵懒私密，像独处时被偶然撞见的瞬间。
-
-服饰与姿态：身穿一件本白色真丝吊带睡裙，细肩带滑落至大臂上缘、露出整片肩颈与锁骨，裙身垂坠贴出身体自然曲线但不透不露；外搭同色真丝睡袍松垮披挂、未系带，布料随姿态滑落堆叠在腰侧，呈现真实丝绸光泽与褶皱。人物半倚于床头，后背靠枕、单膝立起、手臂自然横搭膝头，身体微微侧转面向光源，姿态放松而亲密，无刻意摆拍的性感。
-
-场景：暖光卧室，床头一盏低亮度暖黄壁灯为唯一主光源，墙面与床品为雾灰与米白，背景虚化的木质床头与垂落的真丝衣角入景；空气中有轻微暖雾感，环境安静私密。
-
-光线：单一暖黄点光源从人物右上方斜打，形成戏剧化的伦勃朗式三角光，受光面（半边脸、锁骨、肩）呈现柔和高光，背光面沉入柔和阴影，明暗交界顺滑无硬边；真丝面料反射出温润光泽，阴影区保留细节不过死。整体色温偏暖、低照度、高氛围。
-
-摄影参数：等效 50mm 标准人像焦段、自然透视，f/1.6 大光圈极浅景深，焦点锁在眼睛、肩颈与面料渐次虚化；横构图、中近景（胸像至腰），相机略低于眼平、微仰拍拉长颈部线条；低 ISO 保留细腻质感，轻微暗角集中视线。
-
-色彩与质感：低饱和暖调，雾灰、米白、暖黄、肌肤色为主，真丝高光作点睛；轻微胶片颗粒与柔光晕，保留真实摄影细节，不过度锐化、不商业精修。强调"私密、暧昧、高级"的氛围而非直白的性感。
-
-negative prompt: 棚拍冷光, 过度磨皮, 塑料皮肤, 蜡像, HDR, 高对比, 动漫大眼, 二次元, 夸张滤镜, 浓妆艳抹, 商业时尚大片, 杂乱背景, 畸变, 多人, 文字, 水印, 低分辨率, 肢体畸形, 手指变形。
-```
-
----
-
 ## 超幼态瓷娃娃系 · 随手拍（幼态脸成人）
+
+> 用途：成年幼态脸女性真实感写真，强化幼态特征但锁定成年。
 > 风格：手机随手拍 / 日常记录，强化幼态脸（短圆脸、大眼占比、短鼻短人中、高圆眉），明确成年、着衣、非性化。
-> 用途：成年幼态脸女性真实感写真。
 
 ```
 真实感女性摄影，手机随手拍风格，日常记录式人像。主体：一位 24 岁的成年东亚女性，明确成年——身高约 160cm，成人女性匀称偏娇小身材、肩颈与腰线有自然女性曲线，无任何儿童化体态；此刻穿着奶白色宽松连帽卫衣与浅卡其居家短裤，赤脚盘腿，居家松弛状态。面部为强化版自创"超幼态瓷娃娃系"：脸型极短圆、长宽比偏小、双颊饱满婴儿肥明显、下颌线极圆润无下颌角折角、下巴短圆无尖；额头高而圆润、发际线低且自然；鼻梁极短小精致、鼻根低、鼻头圆润带明显肉感、鼻翼窄；眼睛占比极大、睑裂高而圆、明显平行双眼皮、黑瞳大而清亮带湿润反光、眼白少显幼态、眉眼距离很宽、眉毛高挑呈圆弧形、毛流细软；嘴唇极小巧、唇峰浅平、上唇薄下唇微丰、唇色淡粉，人中极短；整体五官集中、中庭偏短，气质纯净甜软、灵动无害，是"成年幼态脸"而非幼童。皮肤：真实摄影级、冷白皮透亮带自然血色，鼻头与脸颊轻微泛红、眼下极淡青影、可见细毛孔与肤质起伏，无蜡像感、无过度磨皮。发型：深棕齐肩内扣微卷、厚空气刘海几乎齐眉、两鬓碎发蓬松遮颧，发丝空气感强。表情：眼神明亮略带好奇直视镜头、像被突然叫到名字回头，唇角自然浅笑、神态毫无修饰。
@@ -293,6 +246,7 @@ negative prompt: 儿童, 未成年人, 幼童, 棚拍布光, 硬阴影, 过度�
 ---
 
 ## 潮流少女穿搭 · 手机写实写真
+
 > 用途：AI 图像生成，20 岁东亚少女的潮流穿搭（露脐短 T + 高腰毛边牛仔热裤 + 单腿过膝袜）手机写实写真。
 > 风格：手机后置主摄 / 低机位仰拍 / 黄昏室内自然窗光 / 随手镜面自拍感，非商业棚拍。
 > 备注：此段在原始素材中重复出现两次，内容一致，已去重仅归档一次。
@@ -310,26 +264,6 @@ negative prompt: 儿童, 未成年人, 幼童, 棚拍布光, 硬阴影, 过度�
 光线：黄昏时分的室内自然窗光，主光来自人物左前方约45度，并带轻微侧逆光效果。面部、胸腹与腰线形成柔和而自然的明暗渐变，阴影柔软、没有生硬边缘。墙面获得均匀的灰褐色漫反射光，环境整体亮度偏低但保留丰富暗部细节。光线呈微弱灰调暖色倾向，避免过度橙黄；皮肤高光自然柔和，保留真实皮肤纹理与细微阴影，使腹部线条通过真实光影自然呈现，而不是依靠夸张锐化。
 
 摄影风格：室内低照度环境，自然自动曝光，轻微数字噪声，细微JPEG压缩感，轻微运动模糊，低饱和暖灰色调，柔和室内暖白光，人物亮度略高于背景，深色家具与木色镜框位于背景，真实生活化卧室环境，随手镜面自拍感，非商业棚拍，真实手机摄影质感，高度自然，高真实度。
-
----
-
-## 佳能 EOS R6 · 真实人像摄影（非 AI 插画）
-
-> 用途：AI 图像生成，佳能 EOS R6 + 85mm f1.8 拍摄感的真实素人人像摄影，强调非 AI 插画、非影楼风。
-
-用佳能EOS R6配85mm f1.8镜头拍的一张人像摄影作品，不是AI插画。
-一位二十多岁的中国女生，侧脸对着画面左前方，眼睛没有看镜头，像是被人叫了名字
-正要走神中。她长得不算标准漂亮：眼睛不大，内双，右眼比左眼略小一点，鼻梁不算高，
-鼻头有点圆，嘴唇偏厚，左边眼睛下方有一颗很淡的小痣。皮肤是真实的黄二白肤色，
-鼻翼两侧微微泛红，脸颊有细小绒毛和一点点出油的光，没有磨皮，能看到淡淡的痘印。
-只化了很淡的妆，眼线只画了后半段，口红是有点褪色的砖红，唇纹清晰。
-头发是深棕色，中分，被风吹乱，几缕碎发贴在脸上和嘴角，发尾很干。耳垂上一枚
-很小的深色耳钉。
-光是傍晚从西边斜进来的自然日光，从画面左侧照过来，把她的额头、鼻梁、颧骨
-照亮，另一侧脸落在阴影里，阴影带一点傍晚的冷青色，光比自然不夸张。
-背景是虚化的城市傍晚，灰蓝色调，没有明显光斑。整张照片有轻微的胶片颗粒，
-色调偏teal and orange但不重，暗部没有死黑，高光略微过曝。
-构图偏右，人物脸部占据画面大部分，头顶略微出框，像抓拍时来不及构图。注意：不要影楼风，不要过度磨皮，不要网红脸，不要眼神光，不要假笑，不要HDR。
 
 ---
 
@@ -440,30 +374,6 @@ a small red seal stamp is visible in the lower left corner.
 
 ---
 
-## Q 版蜡笔涂鸦角色插画（角色名驱动）
-
-用户会提供一个角色名。请根据角色的标志性外形和性格，直接生成一张 Q 版半身涂鸦插画，统一采用以下画风。
-
-画面为方形，纯白背景。人物大头小身，头部微歪，身体下缘裁出画面，周围保留适量空白。帽子、发饰等标志性部件应完整呈现。
-
-采用潦草、简省的粗蜡笔与油画棒画法，像随手快速画出的可爱小涂鸦。轮廓用粗重、不规则的黑色笔触勾出，局部加入深蓝色描线。线条允许抖动、断笔、轻微错位和重复描画，收笔随意，保留干擦和颗粒感。
-
-用少量大块形状概括头发、衣服和配饰。头发只保留几束明显的刘海与外轮廓，衣服只画必要的领口、袖口和少数褶皱。色块用几笔宽而随意的笔触薄涂，保留明显漏白，少量颜色可以轻微超出轮廓。黑色头发、帽子和衣服也应保留未涂满的空隙。
-
-脸部、头发和衣服内部保留大片白色，只添加极少量浅灰、蓝灰阴影。省略鼻子，眼睛和嘴巴用几笔概括，腮红用两三道粉色短线表示。
-
-潦草感主要通过减笔、形状概括和不规则轮廓体现。
-
-根据角色性格选择合适的表情和一个简单、生动的小动作。例如慵懒角色可以半眯眼、垂肩；活泼角色可以咧嘴笑、挥手；自信角色可以挑眉、叉腰；神秘角色可以歪头、露出含蓄的笑。不同角色应有不同的神态与姿势，同时保留最容易辨认的发型、配色和服装特征。
-
-整体扁平、简洁、可爱，带有随性而鲜活的手绘感。配饰以角色本身的标志性特征为主。
-
-避免精细发丝、复杂虹膜、密集排线、繁琐衣饰、均匀铺满的纹理、光滑矢量线条、精细赛璐璐、复杂渐变、强烈立体光影、3D 渲染、复杂背景、文字和水印。
-
-收到角色名后直接出图。角色名存在歧义时，只询问所属作品。
-
----
-
 ## 水汽镜面窄窗艺术人像（9:10）
 
 以一位成年女性为主题，创作一张具有高级作品集封面秩序感的艺术人像，画幅比例 9:10。
@@ -483,18 +393,6 @@ a small red seal stamp is visible in the lower left corner.
 整体呈现高级艺术人像摄影、极简编辑设计、静谧电影氛围、朦胧诗意与现代美学作品集封面感。
 
 严格约束：成年女性；不使用高饱和装饰、夸张特效、杂乱背景、错误文字、水印或拼图。
-
----
-
-## 《明日方舟》Q 版涂鸦插画（铅笔水彩）
-
-根据原图全部要素，画一张《明日方舟》某某角色的 Q 版动漫插画，角色样子参考游戏原本的角色形象。
-
-画风采用粗黑线条、凌乱的手绘笔触、铅笔涂鸦质感和轻微水彩阴影。
-
-采用近距离构图，头大身小，人物微微侧身并回头看向镜头。
-
-整体简洁、自然、有手绘感，避免过度精致的数码质感和复杂背景。
 
 ---
 
@@ -519,33 +417,561 @@ negative prompt: 动漫脸, 二次元, 游戏 CG 感, 3D 渲染, 塑料皮肤, �
 
 ---
 
-## 动漫角色三视图提取·重绘模板（中文结构化 · 16:9 版式规范）
+## 2.5D 实景融合（现实照片 + 二维动漫角色）
 
-> 模型：通用文生图模板（中文结构化指令，未绑定具体模型；无负面段）
-> 用途：从参考图提取角色并重绘；16:9 横版左侧 2/3 放正面 / 侧面 / 背面三视图，右侧 1/3 放上半身特写（右上）与 3–4 个关键细节（右下），含 FRONT / SIDE / BACK / PORTRAIT / DETAILS 英文标注规范与一致性检查项。
-> ✅ 入库状态：2026-11-18 用户提供并确认归档，正文原样保留。
-> ⚠ 用法边界：模板第 7 节的【】为待填空位，需填入角色名与身份注释；直接照搬会输出空占位。
-> 来源：2026-11-18 用户提供，正文原样保留，不翻译不改写。
+以用户提供的现实照片作为严格固定的基础场景进行图像编辑。目标：在尽可能完整保留原始现实照片的前提下，将指定的二维动漫角色、动漫物体、车辆或其他元素自然地融入真实环境中，形成「现实摄影背景 + 原作二维动漫角色」的 2.5D 融合效果。
 
-## 1. 核心任务｜角色提取与三视图重绘
-提取参考图1中的目标人物，综合分析全部截图与分镜，绘制角色全身正面、侧面、背面三视图，以及上半身正面特写（完整头部与肩部，自然中性表情），并展示3–4个关键局部细节，如眼睛、发型、鞋袜、服装结构或标志性装饰。
-## 2. 角色还原｜设计特征与风格一致性
-准确提取并保留角色原有的视觉特征与艺术风格。学习参考图的绘画风格、色彩体系、线条粗细、笔触质感与光影处理，保持面部特征、发型、妆容、服饰、眼睛和整体气质的一致性。
-综合不同角度与场景的信息，区分角色设计与临时姿势、透视。对未展示的部分进行合理、协调且不过度复杂的补全，不擅自改变原有设计。
-## 3. 画面质量｜线条、细节与背景
-线条清晰、连贯，细节细腻而不过度刻画，保留必要的轮廓、服装层次和关键设计特征。 对于漫画中的网点、扫描颗粒，以及重复线条和草稿痕迹，适当清理与简化，避免噪点、杂乱排线、随机笔触及光斑。清理画面时仍须保留原作风格与角色特征。 使用纯白背景，保持高清晰度与整洁的画面效果。
-## 4. 版式布局｜三视图、特写与细节
-采用16:9横向构图。左侧约**三分之二**画幅展示全身正面、侧面、背面三视图；右侧约**三分之一**展示上半身正面特写（右上）与3–4个关键细节（右下）。 细节图在空白处灵活、紧凑地排列，以清晰展示重要特征为优先。根据角色实际设计选择展示项目，避免重复内容，并确保各视图与局部细节之间具有清晰的视觉层级。
- ## 5. 视图标注｜简洁、清晰、对应准确
-为主要视图和关键细节添加简短、清晰的英文标签： - 三视图：FRONT、SIDE、BACK - 上半身特写：PORTRAIT - 局部细节区域：DETAILS，并根据实际内容使用简短标签，如 EYE、HAIRSTYLE、FOOTWEAR、ORNAMENT 标签应靠近对应区域，不遮挡人物或细节，保持清晰整齐。可添加简短的角色姓名或必要标题，但避免冗长的说明文字。
-## 6. 最终检查｜一致性与成图完整度
-禁止直接复制参考图中的原始画面、姿势或构图，应提取角色特征后重新绘制。上半身特写采用不同于参考图的姿势与神态。 检查人物头身比例及人体结构是否自然合理，三视图之间的造型是否一致，服装与配件结构是否协调，关键细节是否清晰可辨。
-默认不添加表情差分、人物介绍或格言。最终结果应完整、协调、清晰，适合作为后续图像与视频生成的角色参考素材。
-## 7. 其他提示：该角色为【】（仅为身份注释，角色具体特征和气质参考图片，不影响其他输出）
-标注角色姓名【】
-注意【】
+## 最高优先级规则
+
+### 1. 严格保留原照片
+- 不重新设计原始场景。
+- 不修改建筑结构、道路、楼梯、栏杆、墙面、窗户、树木、山体、地面、天空及其他原有环境。
+- 不随意移动、删除或重建背景元素。
+- 保持原照片的构图、拍摄机位、焦距感、透视关系和画面裁切。
+- 除非用户明确要求，否则不要改变天气、时间、光线方向和整体色调。
+
+### 2. 动漫角色必须保持二维画风
+- 保持角色原作中的二维动画造型、脸型、五官、发型、服装和色彩。
+- 不要把角色真人化。
+- 不要生成真人 cosplay 风格。
+- 不要使用写实皮肤、真实毛孔或真人面部结构。
+- 角色应看起来像真正的二维动画角色被放入现实照片中。
+- 可以根据现实环境加入非常轻微的环境光、阴影和色温影响，但不能破坏原本的二维动漫质感。
+
+### 3. 严格匹配真实场景透视
+所有新增角色、车辆和物体必须根据现实照片中的：地平线、消失点、镜头高度、地面坡度、楼梯角度、建筑线条、前后景关系，重新计算正确的位置、大小、方向、旋转角度、透视压缩、遮挡关系。不得出现「贴纸感」或明显漂浮感。
+
+### 4. 严格控制比例
+根据场景中的门、栏杆、楼梯、成年人、车辆、道路宽度等现实参照物估算实际尺寸。角色必须符合正常人体比例，车辆必须符合真实车辆尺寸。禁止：人物过大、人物过小、车辆尺寸错误、前后景比例关系异常、越远的角色反而越大、角色头部比例失真。如果存在多人，所有人物之间必须处于统一空间尺度体系中。
+
+### 5. 接触关系必须真实
+人物脚底必须准确接触地面、台阶或其他承重表面。车辆轮胎必须真正压在地面上，履带必须贴合地面，不得悬空、不得陷入地面、不得穿模。坐姿角色必须真正坐在座椅、栏杆、台阶或指定物体表面上，而不是悬浮。手部如果扶墙、扶栏杆、握住车把或接触其他物体，手的位置和角度必须准确对应接触点。
+
+### 6. 光照融合
+分析原照片真实光源方向。新增元素必须匹配：主光方向、阴影方向、阴影长度、阴影软硬程度、环境光强度、色温、曝光、逆光或顺光状态。角色本身依旧保持二维动画渲染，但可以加入非常轻微的现实环境光影响。阴影应自然落在现实地面或建筑表面上。禁止出现与原场景相反的打光方向。
+
+### 7. 遮挡关系
+严格按照真实空间深度建立前后关系。例如：角色站在栏杆后方时，栏杆必须遮住角色对应部分；角色经过柱子后面时，柱子必须正确遮挡角色；车辆进入建筑或树木后方时，也必须出现正确遮挡。不得把新增角色简单覆盖在所有现实物体最上层。
+
+### 8. 景深和清晰度
+根据原照片镜头效果处理新增内容。如果背景本身略有虚化，同一焦平面的动漫角色保持对应清晰度，远处角色可轻微降低细节。如果照片使用广角镜头，边缘人物和物体必须产生对应的透视变化。
+
+### 9. 车辆与机械物体
+如果加入真实历史车辆、动漫车辆或机械设备，必须首先保证结构和朝向正确。特别检查：车头方向、前轮方向、车轮轴线、履带方向、车身长宽高比例、驾驶座方向、车辆与道路/楼梯的夹角。如果车辆正在转弯，前轮转向角度必须与运动方向一致。如果车辆位于弯曲楼梯、坡道或道路上，车辆朝向必须顺应场景真实曲线，而不是简单水平摆放。
+
+### 10. 原图保护原则
+编辑完成后，原现实照片应该仍然能够清晰辨认。新增内容只是融入原场景，而不是重新生成整个环境。除明确要求修改的区域外，其余区域尽量保持像素级接近原图。
+
+## 视觉目标
+最终效果应该像：「有人在现实世界中拍摄了一张照片，而二维动漫角色真的站在这个现实环境中。」
+而不是：真人 cosplay / 全画面动漫化 / AI 重新绘制现实场景 / 简单贴图 / 插画背景 / 3D 动漫人物 / 塑料感角色。
+
+## 负面约束
+不要：realistic anime face, live-action cosplay, 3D anime character, photorealistic anime skin, realistic human skin, CG character, plastic skin, incorrect perspective, wrong scale, oversized character, undersized character, floating feet, floating vehicle, incorrect contact shadow, wrong shadow direction, wrong lighting direction, incorrect vanishing point, distorted anatomy, extra fingers, extra limbs, incorrect vehicle orientation, wrong wheel direction, warped architecture, modified building, changed background, redesigned scenery, different camera angle, different focal length, background replacement, unnecessary environmental changes, incorrect occlusion, sticker-like character, flat pasted-on appearance。
+
+## 最终检查
+生成前逐项确认：原建筑有没有被改变？相机机位有没有改变？角色是不是仍然保持二维原作画风？人物比例是否与现实场景一致？车辆尺寸是否正确？脚底/车轮是否真正接触地面？阴影方向是否与原图一致？遮挡关系是否正确？车头和车轮方向是否合理？是否存在明显「贴上去」的感觉？
+如任意一项不正确，优先修正空间关系和比例，而不是增加更多细节。
 
 ---
 
-## 跨引用说明
-- ↳ `video_onsen_storyboard_prompt.md`（温泉视频分镜脚本）中的「人物」相关设定，已归入「场景」类：见 `cat_场景.md` 中「温泉视频分镜（红发少女）」一节。本文件不再重复全文。
+## 暖橙红舞狮·迎光特写（negative prompt 版）
+
+> 模型：Stable Diffusion / Illustrious 系（`negative prompt:` 段；**非 NovelAI 语法**）
+> 用途：暖橙红异角色反例 · 迎光特写；同一画风下的暖色盘变体。
+> 来源：2026-11-15 小黑盒 807972cf5ffa 逆向收尾交付。
+
+masterpiece, best quality, 1girl, solo, brown hair, straw hat, amber eyes,
+red festive outfit, close-up, looking at viewer, Warm lighting, Hard light,
+red theme, Practical Lighting, golden sparks only in the background, bokeh,
+depth of field, warm orange and crimson palette
+negative prompt: lowres, bad anatomy, extra limbs, text, watermark, jpeg artifacts, worst quality
+
+---
+
+## 青蓝水折射·草帽窗边仰视（negative prompt 版）
+
+> 模型：Stable Diffusion / Illustrious 系（`negative prompt:` 段；**非 NovelAI 语法**）
+> 用途：青蓝水折射 · 草帽窗边；玻璃与水面折射、气泡、体积光、高调青蓝白。
+> 来源：2026-11-15 小黑盒 807972cf5ffa 逆向收尾交付。
+
+masterpiece, best quality, 1girl, solo, silver-blue hair, blunt bangs, straw hat,
+blue eyes, white summer dress, three-quarter view, medium shot, sitting by a window,
+Backlit, Volumetric lighting, Colorful lighting, Reflection, refraction only inside
+the glass and water surface, transparent bubbles in blurry foreground, bokeh,
+depth of field, high-key cyan and white palette, tiny light specks only in the air
+negative prompt: lowres, bad anatomy, extra limbs, text, watermark, jpeg artifacts, worst quality
+
+---
+
+## 半脸枝叶遮挡·单眼特写（NovelAI · 局部人脸）
+
+> 模型：通用 Danbooru tag 串（无负面段；`{}` 为 NAI 加权）
+> 用途：局部人脸特写；前景枝叶横切画面、半张脸被遮挡、只露一只眼，逆光穿叶形成额头叶影与发缘轮廓光；青白高调、前景虚化。
+> ✅ 入库状态：2026-11-16 用户确认入库；与 `novelai-6`（风格母版）同源，是其在「局部人脸」场景下的完整成图写法。
+> ⚠ 用法边界：`glossy hair` / `individual hair strands` 为裸材质词，人物全身或手部入画时易致塑料发与崩手；本条目把人脸裁到局部，风险低。
+> 来源：2026-11-16 用户提供，正文原样保留，不翻译不改写。
+
+masterpiece, best quality, ultra-detailed, extremely detailed, absurdres, highres, delicate face, highly detailed eyes, intricate iris, multiple eye highlights, glossy hair, individual hair strands, fine lineart, soft painterly gradients, 1girl, close-up, half of the face hidden by leaves, foreground branch crossing the frame, one eye visible, partial face, cropped face, hair over one eye, {backlighting}, {volumetric lighting}, dappled sunlight filtering through leaves, leaf shadows across the forehead, rim light along the hair edge, lens flare, rainbow flare, sparkling particles, floating light dots, high-key lighting, cyan and white color grading, pastel accents, soft contrast, foreground foliage out of focus, depth of field, bokeh, cinematic composition
+Undesired content: lowres, bad anatomy, extra limbs, text, watermark, jpeg artifacts, worst quality
+
+---
+
+## Arcane 修女装·庭院石阶侧坐抽烟（NovelAI · 多画师加权）
+
+> 模型：NovelAI（`0.4::artist:q_azieru::` 多画师加权语法，正面 + 负面两段）
+> 用途：日系半写实厚涂；《明日方舟》Arcane 修女装，废弃欧式庭院石阶侧坐、叼烟、午后斜光透过树影；低饱和鼠尾草绿 / 风化灰 / 象牙白 / 纯黑四色。
+> ✅ 入库状态：2026-11-18 用户提供并确认归档，正文原样保留。
+> ⚠ 用法边界：多画师加权对底模敏感，换底模需重新配比；`very aesthetic` 为 NAI v4 质量词，混入 Illustrious / Pony 会污染画面。
+> 来源：2026-11-18 用户提供，正文原样保留，不翻译不改写。
+
+正面：
+0.4::artist:q_azieru::, 0.5::artist:monicanc::, 1::artist:yoneyama_mai::, 1.5::artist:quuni::, 0.9::artist:moritan::, 0.6::artist:asortofcolorfag::, 1.2::girl_focus::, very aesthetic, masterpiece, no text,  best quality, very aesthetic, absurdres
+
+girl, solo, Arcane (Arknights), nun, black and white nun habit, white wimple, black veil, side-slit outfit, high heels, garter straps, white thighhighs, knee up, holding cigarette, smoking, thin wisps of smoke drifting upward, calm aloof expression, half-lidded eyes, relaxed posture,
+sitting sideways on an old weathered stone step outside an aged European building, one knee raised and bent, the other leg extended diagonally downward into the grass, elegant relaxed pose, one hand holding a cigarette near her lips, the other hand casually supporting her body against the stone step, black habit draped naturally over her hips and legs, subtle fabric folds,
+a tall weathered wooden doorway behind her, faded gray wooden door panels, aged off-white plaster walls, peeling paint, cracked and chipped plaster, exposed stone near the base of the wall, old architectural columns and doorframe, uneven stone steps, wild grass and small weeds growing between cracks in the foreground, overgrown greenery surrounding the steps,
+a quiet abandoned courtyard, rustic European architecture, natural outdoor setting, late afternoon sunlight filtering through nearby trees, dappled shadows cast across the wall and ground, soft directional sunlight illuminating her pale stockings and blonde hair, gentle highlights on the black fabric, muted earthy colors, desaturated sage green, weathered gray, ivory white and deep black palette,
+full-body composition, vertical portrait, eye-level to slightly low camera angle, subject positioned in the center-right, architectural background filling the upper frame, lush grass filling the lower foreground, natural perspective, candid editorial photography composition, cinematic stillness, vintage film atmosphere, realistic textures, subtle film grain, soft natural lighting, highly detailed environment, atmospheric realism, no text, no watermark
+
+负面：
+blurry, lowres, error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, logo, dated, signature, multiple views, gigantic breasts, nsfw, lowres, bad, error, fewer, extra, nsfw, lowres, bad, error, fewer, extra, missing, worst quality, jpeg artifacts, bad quality, watermark, unfinished, displeasing, chromatic aberration, signature, extra digits, artistic error, username, scan, abstract
+
+---
+
+## 超真实AIGC-A 室内窗边捧杯·午后树影（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 9:16 --hd --raw --p`
+> 用途：超真实 AIGC · 日式电影级 3D CG 动画静帧风格竖版壁纸。人物双手捧杯、低头不看镜头，密集叶影光斑覆盖全身，冷调低饱和。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG adult woman, short wavy black hair with wispy flyaways, wearing a soft gray-blue oversized knit cardigan over white shirt, medium cinematic shot from slightly elevated angle, sitting by cafe window holding a ceramic mug with both hands close to chest, looking down at the mug with serene peaceful expression, gentle afternoon sunlight streaming through window, dense dappled leaf shadows casting intricate patterns across face shoulders clothing and table surface, soft daylight global illumination, luminous highlights on hair strands ceramic surface and knit texture, creamy Cooke lens rendering, large aperture f/2.2, soft bokeh background with blurred indoor furniture and overexposed window, subtle golden lens flare from window light, dreamy quiet cafe atmosphere, cool-toned color grading with heavily desaturated palette, subtle cyan-green shadows, soft contrast, --ar 9:16 --hd --raw --p
+
+negative prompt: warm tone, warm yellow, high saturation, bright cheerful mood, clean even lighting, minimal shadows, long hair, bangs, brown hair, looking at camera, standing pose, outdoor scene, clear sharp background
+
+---
+
+## 超真实AIGC-B 蓝紫绣球花丛·俯视捧花（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 9:16 --hd --raw --p`
+> 用途：超真实 AIGC · 日式电影级 3D CG 动画静帧风格竖版壁纸。高位俯视 30°、蹲姿捧绣球、蓝闪蝶停落，冷蓝紫配暖肤色。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG adult woman, long flowing dark hair with numerous wispy strands blowing across face, wearing a deep blue spaghetti-strap floral dress with translucent sheer sleeve details and silver jewelry, high-angle cinematic shot from 30 degrees above looking down, crouching low in dense blooming hydrangea garden holding a large cluster of blue-purple gradient hydrangeas close to chest, tilting head up looking directly into camera with gentle smile, bright summer sunlight from behind and above, dappled leaf shadows casting patterns on shoulders arms dress and flowers, soft daylight global illumination, luminous highlights on hair edges flower petals butterfly wings and silver accessories, 3-4 blue morpho butterflies landing on hair shoulder and flower cluster, creamy Cooke lens rendering, large aperture f/2.8, sparkling circular bokeh background with blurred hydrangeas and overexposed pale blue sky, soft colorful lens flare, dreamy garden atmosphere, cool blue-purple color grading with warm skin contrast, desaturated palette, --ar 9:16 --hd --raw --p
+
+negative prompt: warm tone, high saturation, even lighting, minimal shadows, short hair, bangs, standing pose, eye-level shot, clear sharp background, sparse flowers, no butterflies
+
+---
+
+## 超真实AIGC-C 秋日白桦林·转身回眸（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 9:16 --hd --raw --p`
+> 用途：超真实 AIGC · 日式电影级 3D CG 动画静帧风格竖版壁纸。白桦林转身回眸、发辫与裙摆被风带起，暖琥珀金配冷蓝天空。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG adult woman, long light brown hair styled in loose side braids with pink ribbon ties and red flower accessory, green eyes, wearing a soft pink buttoned midi dress with brown cropped leather jacket, medium cinematic shot from eye level, standing in autumn birch forest turning body back to look over shoulder at camera, dress hem and hair braids flowing in wind, afternoon low-angle sunlight filtering through golden leaves, dappled leaf-shadow patterns casting across dress arms face and forest floor, soft daylight global illumination, luminous highlights on hair edges ribbons dress fabric and leather jacket, creamy Cooke lens rendering, large aperture f/2.5, sparkling circular bokeh background with blurred golden leaves white birch trunks and falling leaves, soft golden lens flare, dreamy autumn forest atmosphere, warm amber-gold color grading with cool blue sky contrast, desaturated warm tones, --ar 9:16 --hd --raw --p
+
+negative prompt: warm yellow, high saturation, even lighting, dark hair, short hair, bangs, front-facing pose, no wind movement, clear sharp background, summer scene, green leaves
+
+---
+
+## 超真实AIGC-D 花圃天使·白羽翼光环（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 9:16 --hd --raw --p`
+> 用途：超真实 AIGC · 日式电影级 3D CG 动画静帧风格竖版壁纸。白羽翼＋金色光环＋花圃，逆光穿透羽毛呈半透明发亮。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG adult woman, long light brown hair in loose braid with pink ribbon and red flower accents, green eyes, wearing wine-red backless dress or white lace sheer dress with thin straps and pearl necklace, large white feathered wings spreading from back with detailed layered feathers, delicate golden halo floating above head with soft glow, medium cinematic shot from slightly low angle, standing in dense blooming flower garden holding orange-yellow roses or resting hand on lace neckline, turning to look back at camera or eyes gently closed, 2-3 pink butterflies landing on straw hat hair and shoulders, bright sunlight from behind illuminating wing feathers making them translucent and glowing, soft daylight global illumination, luminous highlights on wing edges hair strands flower petals and lace details, creamy Cooke lens rendering, large aperture f/2.2, sparkling circular bokeh background with blurred orange roses white daisies blue hydrangeas, soft golden-white lens flare, dreamy ethereal garden atmosphere, warm golden-white color grading with soft pink-blue accents, desaturated warm palette, --ar 9:16 --hd --raw --p
+
+negative prompt: warm yellow, high saturation, even lighting, dark hair, short hair, front-facing pose, symmetrical composition, clear sharp background, minimal flowers, wings look flat
+
+---
+
+## 超真实AIGC-F 樱花树下·仰望花瓣（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 9:16 --hd --raw --p`
+> 用途：超真实 AIGC · 日式电影级 3D CG 动画静帧风格竖版壁纸。低机位仰拍、抬手接落樱，粉白配冷影。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG adult woman, long flowing black hair with pink ribbon tied at side and numerous flyaway strands, wearing a soft white lace blouse with pale pink cardigan, medium-low cinematic shot looking up from below, standing under blooming cherry blossom tree reaching one hand up toward falling petals, tilting head back looking up at petals with serene smile, bright spring sunlight filtering through pink blossoms, dappled petal shadows and light spots casting patterns on face clothing and ground, soft daylight global illumination, luminous highlights on hair edges falling petals and white fabric, dozens of pink petals floating in air around her, creamy Cooke lens rendering, large aperture f/2.5, sparkling circular bokeh background with blurred pink blossoms and pale blue sky, soft pink lens flare, dreamy spring atmosphere, soft pink-white color grading with cool shadows, desaturated warm palette, --ar 9:16 --hd --raw --p
+
+negative prompt: warm yellow, high saturation, even lighting, short hair, bangs, indoor scene, still air, no petals, clear sharp background
+
+---
+
+## 超真实AIGC-H 海边栏杆·逆风回眸（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 9:16 --hd --raw --p`
+> 用途：超真实 AIGC · 日式电影级 3D CG 动画静帧风格竖版壁纸。海边木栏杆、逆风回眸、发丝与白丝带扬起，冷青白配暖肤色。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG adult woman, long flowing light brown hair in loose ponytail with white ribbon, hair and ribbon blowing dramatically in sea breeze, wearing a soft mint green sundress with thin straps and white cardigan draped over shoulders, medium cinematic shot from side-front angle, standing at seaside wooden railing holding the rail with one hand, turning back to look at camera with playful gentle smile, bright afternoon sunlight from behind and side, soft rim lighting on hair edges and dress fabric, soft daylight global illumination, luminous highlights on flowing hair white ribbon dress fabric and wooden railing, sea spray mist in air, creamy Cooke lens rendering, large aperture f/2.2, sparkling circular bokeh background with blurred ocean horizon and clouds, soft colorful lens flare with blue-white tones, dreamy seaside atmosphere, cool cyan-white color grading with warm skin contrast, desaturated cool palette, --ar 9:16 --hd --raw --p
+
+negative prompt: warm yellow tone, high saturation, still air, no wind, indoor scene, short hair, front-facing pose, clear sharp background
+
+---
+
+## 超真实AIGC-M 夏日向日葵花田·仰头遮阳（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 9:16 --hd --raw --p`
+> 用途：超真实 AIGC · 日式电影级 3D CG 动画静帧风格竖版壁纸。向日葵花海、抬手遮阳仰头笑，暖金黄配艳蓝天。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG adult woman, long black hair tied in a loose high bun with numerous wispy strands and sunlit flyaways, wearing a white cotton slip dress with thin straps and holding a woven straw hat in one hand, medium cinematic shot from slightly low angle, standing deep in a blooming sunflower field with one hand raised to shade her eyes, tilting head up toward the sun with a bright carefree smile, blazing midsummer sunlight from above and behind, dense sunflower leaf shadows casting dappled patterns across her face shoulders dress and the flowers, soft daylight global illumination, luminous highlights on hair strands straw hat edges dress fabric and sunflower petals, creamy Cooke lens rendering, large aperture f/2.2, sparkling circular bokeh background with blurred sunflowers and vivid blue sky, warm golden lens flare with soft sun rays, dreamy summer field atmosphere, warm golden-yellow color grading with vivid blue sky contrast, desaturated warm palette, soft glowing highlights, --ar 9:16 --hd --raw --p
+
+negative prompt: warm yellow filter, high saturation, even lighting, cold tone, short hair, indoor scene, no flowers, clear sharp background
+
+---
+
+## 超真实AIGC-P 竹林小径·撑伞侧行（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 9:16 --hd --raw --p`
+> 用途：超真实 AIGC · 日式电影级 3D CG 动画静帧风格竖版壁纸。雨雾竹林、撑纸伞侧行回头，青玉绿配暖光斑。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG adult woman, long black hair in a low ponytail with a pale jade ribbon and loose strands framing her face, wearing a pale celadon green modern hanfu-inspired dress with sheer layered sleeves and subtle embroidery, medium cinematic shot from side angle at eye level, walking slowly along a narrow mossy stone path through a dense bamboo grove holding a translucent paper umbrella over her shoulder, turning her head to look at camera with a calm gentle expression, soft diffused light after rain filtering through tall bamboo stalks, dappled light spots and fine mist drifting between the bamboo, soft daylight global illumination, luminous highlights on hair strands umbrella paper wet bamboo leaves and dress embroidery, creamy Cooke lens rendering, large aperture f/2.5, sparkling circular bokeh background with blurred bamboo trunks and glowing mist, soft green lens flare, dreamy misty bamboo forest atmosphere, cool jade-green color grading with warm light spots, desaturated cool palette, --ar 9:16 --hd --raw --p
+
+negative prompt: warm yellow, high saturation, harsh sunlight, dry ground, short hair, modern western clothing, clear sharp background, no mist
+
+---
+
+## 2.5D厚涂角色三视图设定·橙红卫衣熊耳（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 1:1 --hd --raw --p`
+> 用途：2.5D 厚涂（impasto）角色三视图设定：左全身 3/4、中背面、右半身特写。核心比例为大头＋超长细腿，暖橙受光＋蓝紫阴影。
+
+2.5D anime digital painting, painterly impasto, visible thick brush marks, blocky color planes, minimal smooth gradients, semi-realistic stylized illustration, not photorealistic, not 3D render, not flat cel-shading, character reference sheet with three equal vertical panels side by side, clean studio layout.
+
+[Character lock — identical across all three panels] petite young woman, oversized head with a chubby doll-like face, very long slender legs, short silver-white bob hair with soft wispy strands, large teal-green eyes with bright catchlights, pale skin with soft coral blush across both cheeks and the nose bridge, calm neutral expression with a small pout. Wearing an oversized coral-orange hoodie with a bunched bear-ear hood, one white circular paw patch on each side of the hood, white drawstrings, black line-art tiger-head graphic print on the chest, wide drooping sleeves, white shorts barely visible under the hem, white scrunched slouch socks, chunky white platform sneakers.
+
+[Panel 1 | left, full-body front three-quarter] standing straight with both hands tucked into the hoodie pockets, body turned about 30 degrees, head slightly tilted, eyes looking off-camera to the side, oversized hoodie swallowing the torso and hips, bare slender legs, relaxed idle posture.
+
+[Panel 2 | middle, full-body back view] the same girl seen from behind, hands still in the pockets, hood bunched at the back of the neck with both white circular patches visible, boxy oversized silhouette, loose hem, same thin legs, socks and sneakers.
+
+[Panel 3 | right, close-up half-body portrait] hood pulled up over the head forming two pointed bear-like ears with white circular patches, silver-white hair framing the face, large teal eyes looking directly into the camera, calm neutral expression, warm light on one side of the face and cool violet shadow on the other.
+
+[Lighting and color] strong warm side light from the upper left, intense coral-orange highlights on the hoodie, cool blue-violet shadows and bounce light in the folds and on the skin, complementary orange-versus-blue-violet palette, high color contrast with clean color separation, soft ambient bounce filling the face, painterly rim light along the hair edges.
+
+[Background] flat solid warm gray-beige for the left and middle panels, flat cool blue-gray for the right panel, completely empty, no environment, no props.
+
+[Brushwork] thick confident impasto strokes, visible paint texture and canvas grain, simplified blocky shapes, deliberate color blocking instead of airbrushed gradients, slightly unfinished edges with subtle color bleeding, small signature watermark in the bottom right corner.
+
+--ar 1:1 --hd --raw --p
+
+---
+
+## 游戏风CG人物资产图｜三视图角色参考（Midjourney · 中文提示词 16:9）
+
+> 模型：Midjourney v8.2（含 `--profile` 风格码、`--stylize 200 --hd`）
+> 用途：多角度角色参考图 / 角色资产图；正面全身 + 背面全身 + 头肩特写三联，3D转2D 卡通渲染 CG。
+> 来源：小黑盒「Midjourney关键词|游戏风CG人物资产图」 https://www.xiaoheihe.cn/app/bbs/link/0ef672d24450
+> 备注：帖内其余图片为成品效果图与 Miku AI 画廊截图，不含可复制的提示词文字；正文原样保留。
+
+人物资产图提示词：
+多角度角色参考图：三张并排的摄影棚风格图像，置于无缝的中性灰色背景上，采用均匀柔和的照明。左侧：全身正面视角。中央：全身背面视角。右侧：头部和肩膀特写。所有视角保持一致的角色、特征和服装。风格：“3D转2D”卡通渲染CG，融合《蜘蛛侠：平行宇宙》和《守望先锋》动画短片。手绘纹理，明亮温暖的日光，柔和辉光，次表面散射，充满活力的画家式色彩调色板，从柔和到高度饱和的色调。角色：动漫风格女性，温暖发光的皮肤，穿着性感，携带武器。背光日光品质，丰富的画家式纹理，电影般的广角构图。无文字。--ar 16:9 --raw --profile rltlvol gq831zn --stylize 200 --hd --v 8.2
+
+Midjourney风格码 --profile gq831zn rltlvol
+
+更多提示词分享放在最后图中啦~
+
+---
+
+## 林中男孩与浅蓝巨熊｜童话写实（Midjourney · 俄语原文）
+
+> 模型：Midjourney v8.2（`--ar 9:16 --sref <两条短链> --profile 21mxn2g tpmh4bm --v 8.2`）
+> 用途：俄语原文提示词；森林中男孩遇见两倍身高的浅蓝色巨熊、伸手轻触鼻尖；真实电影美学、童话写实、强调可触摸的毛发质感。
+> 来源：2026-11-16 用户直接提供，正文原样保留，不翻译不改写。
+
+Мальчик встречает в лесу огромно в 2 раза больше него нежно синего медведя, осторожно касается его носа рукой . Эстетика настоящего кино, сказочный реализм Выраженная фактура шерсти , хочется потрогать --ar 9:16 --sref https://s.mj.run/0vQjjCcfmHk https://s.mj.run/KTBJspWPiJg --profile 21mxn2g tpmh4bm --v 8.2
+
+---
+
+## 宋代宫装女帝｜湖心亭听政·极致留白（Midjourney · 中文长提示词）
+
+> 模型：Midjourney v8.2（`--no 水印、文字、杂乱道具 --chaos 20 --ar 9:16 --raw --profile z4yrncu f8mdws1 --stylize 750 --hd --v 8.2`）
+> 用途：仿 5mm 复古电视剧慢镜头，变焦推近；宋代鹅黄暗纹宫装女帝坐湖心亭木榻，对面老臣背对镜头完全虚焦；f/1.4 极浅景深，只对焦面部与捏扇之手，人物 60% 偏左，宋式极致留白。
+> 来源：2026-11-16 用户直接提供，正文原样保留，不翻译不改写。
+
+二十岁左右绝美的宋代年青宫装女帝，身穿鹅黄暗纹宋宫装，头戴素银垂珠小冠，耳坠， 坐在湖心皇家凉亭的木榻上，手边只摆一只影青茶盏和一把素纱团扇。对面仅坐一名穿青衫的老臣，背对镜头完全虚焦脱焦，四周湖面铺满碧色荷叶，风卷着一两片荷叶轻轻晃过水面。柔白天光漫反射，风轻轻吹动女帝的衣摆，她指尖捏着团扇边缘，微微侧头听对面说话，眼睫轻眨，表情认真但不紧绷。5毫米复古电视剧慢镜头，变焦镜头从荷叶侧面向女帝推近，f/1.4大光圈，景深极浅，画面只精确对焦女帝的面部和捏扇的手，人物占比60%偏左构图，四周湖面大面积留空，宋代美学极致留白。暖绿柔调，空气通透，胶片颗粒细腻。 --no 水印、文字、杂乱道具 --chaos 20 --ar 9:16 --raw --profile z4yrncu f8mdws1 --stylize 750 --hd --v 8.2
+
+---
+
+## 电影级 3D CGI 半身像｜象牙白丝衬衫·侧逆光（Midjourney · 9:16）
+
+> 模型：Midjourney v8.2（`--chaos 5 --ar 9:16 --raw --profile h9ajbv4 7imd4r5 mr5wjr3 --v 8.2`）
+> 用途：写实女性半身像；象牙白宽松真丝衬衫、侧逆光暖金轮廓光、体积光、次表面散射皮肤、浅景深暗棚背景；Octane 渲染与 VFX 级质感。
+> 来源：2026-11-16 用户直接提供，正文原样保留，不翻译不改写。
+
+cinematic 3D CGI portrait of a beautiful young woman, busty, photorealistic detailed face, natural symmetrical facial features, soft skin texture with subtle pores and fine fuzz, dark long hair falling over one shoulder, wearing a loose ivory silk blouse, soft side-back lighting, warm golden rim light outlining hair, volumetric atmospheric light, delicate soft shadows on face, subsurface scattering for skin, shallow depth of field, blurred dark studio background, movie-level cinematography, ultra realistic skin material, octane render, VFX grade, 8k, ultra detailed --chaos 5 --ar 9:16 --raw --profile h9ajbv4 7imd4r5 mr5wjr3 --v 8.2
+
+---
+
+## 超真实AIGC 21:9-A 晨露少女·湿园珠镜（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 21:9 --hd --raw --p`
+> 系列：超真实AIGC 21:9 材质母题（A–G）——同一套骨架换母题、换色盘、换站位，单条可用，也可整组出同系列横幅壁纸。
+> 骨架：右或左「三分之一」站人 + 另「三分之二」全部让给景（水珠 / 花棚 / 溪面 / 浅滩 / 樱林 / 深水 / 枫径），人物只露半身、不占满画面。
+> 光法：日光全局照明 + 每一个透光边缘给高光 + Cooke 镜头 + 大光圈缓落 + 远处才起圆点散景 + 角落一道柔眩光。
+> 色盘：一律低饱和，主色不超过三色（母题色 / 珍珠白 / 冷灰或午夜蓝）。
+> 用途：黎明湿园，几十颗悬空水珠各当一枚透镜、各含一枚朝阳亮点；薄纱吸水贴身、发丝带虹彩。
+> 要点：水珠必须「有焦点、有高光、有体积」，不是白点；左侧三分之二全部给湿叶与水线蛛网。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG, ultra-wide 21:9 composition, a dew-themed girl standing on the right third at dawn in a wet garden, dozens of small water droplets suspended in the air around her, each one a tiny lens holding a bright point of the rising sun, her sheer dress damp and clinging with fine droplets beaded on the surface, long wet dark hair with iridescent strands, pale grey-green eyes with layered reflections, cool blush on the cheeks, quiet expression. Layered translucent chiffon in pale mint and pearl white. The left two thirds open across a wet garden with dew-covered leaves and spider threads holding water, low sun near the horizon creating long shafts through the morning mist. Soft daylight global illumination through moisture, luminous highlights on every droplet, creamy Cooke lens rendering, large aperture with gentle falloff, sparkling bokeh in the mist, soft cool lens flare, subsurface scattering on skin, palette of pale mint, pearl and soft grey, fresh and quiet --ar 21:9 --hd --raw --p
+
+---
+
+## 超真实AIGC 21:9-B 紫藤少女·花棚垂帘（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 21:9 --hd --raw --p`
+> 系列：超真实AIGC 21:9 材质母题（A–G）——同一套骨架换母题、换色盘、换站位，单条可用，也可整组出同系列横幅壁纸。
+> 骨架：右或左「三分之一」站人 + 另「三分之二」全部让给景（水珠 / 花棚 / 溪面 / 浅滩 / 樱林 / 深水 / 枫径），人物只露半身、不占满画面。
+> 光法：日光全局照明 + 每一个透光边缘给高光 + Cooke 镜头 + 大光圈缓落 + 远处才起圆点散景 + 角落一道柔眩光。
+> 色盘：一律低饱和，主色不超过三色（母题色 / 珍珠白 / 冷灰或午夜蓝）。
+> 用途：紫藤花棚下，垂落花串当帘幕，人物站左三分之一；右侧三分之二让花串一路虚化、留一条下午光带。
+> 要点：花瓣「尖端透光」是这张的命门，写清 tip 近乎透明才不糊成紫团；落瓣要飘过空白区，别堆在人身上。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG, ultra-wide 21:9 composition, a wisteria-themed girl standing on the left third beneath a wisteria trellis, long cascading clusters of translucent violet blossoms hanging around her like a curtain, individual petals catching light and turning almost transparent at the tips, long pale lilac hair with iridescent strands, violet eyes with layered reflections, soft blush across the cheeks, quiet upward gaze. Layered sheer fabric in lilac and pearl white, small blossoms caught in the folds. The right two thirds open along the trellis, clusters receding into soft focus with a wide band of afternoon light falling through them, petals drifting down across the empty space. Soft daylight global illumination filtered through blossoms, luminous highlights along every petal edge, creamy Cooke lens rendering, large aperture with gentle falloff, sparkling bokeh deep in the trellis, soft violet lens flare, subsurface scattering on skin, palette of lilac, pearl and pale green, languid and fragrant --ar 21:9 --hd --raw --p
+
+---
+
+## 超真实AIGC 21:9-C 萤火少女·夏夜溪园（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 21:9 --hd --raw --p`
+> 系列：超真实AIGC 21:9 材质母题（A–G）——同一套骨架换母题、换色盘、换站位，单条可用，也可整组出同系列横幅壁纸。
+> 骨架：右或左「三分之一」站人 + 另「三分之二」全部让给景（水珠 / 花棚 / 溪面 / 浅滩 / 樱林 / 深水 / 枫径），人物只露半身、不占满画面。
+> 光法：日光全局照明 + 每一个透光边缘给高光 + Cooke 镜头 + 大光圈缓落 + 远处才起圆点散景 + 角落一道柔眩光。
+> 色盘：一律低饱和，主色不超过三色（母题色 / 珍珠白 / 冷灰或午夜蓝）。
+> 用途：夏夜庭园，萤火落在薄纱上、把布料从里面点亮；左侧三分之二给一条溪水的长倒影与远树入蓝夜。
+> 要点：夜戏靠「冷月光全局 + 暖点光源」两层光，萤火要带 bloom 光晕，不是贴图亮点；流水必须留长条反射。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG, ultra-wide 21:9 composition, a firefly-themed girl standing on the right third in a summer night garden, dozens of warm glowing points drifting slowly around her, some settling on the sheer fabric of her dress and lighting it from within, long dark hair with iridescent strands, warm amber eyes with layered reflections, soft blush on the cheeks, gentle expression. Layered translucent chiffon in deep teal and pale gold, faint glowing speckles caught in the cloth. The left two thirds open into a dark garden with a single stream holding long soft reflections, distant trees fading into blue night, fireflies scattered across the empty width. Soft moonlight global illumination with warm point glows, luminous highlights blooming around each firefly, creamy Cooke lens rendering, large aperture with gentle falloff, sparkling bokeh across the water, soft warm lens flare, subsurface scattering on skin, palette of deep teal, warm amber and midnight blue, still summer night --ar 21:9 --hd --raw --p
+
+---
+
+## 超真实AIGC 21:9-D 贝壳少女·浅滩珠光（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 21:9 --hd --raw --p`
+> 系列：超真实AIGC 21:9 材质母题（A–G）——同一套骨架换母题、换色盘、换站位，单条可用，也可整组出同系列横幅壁纸。
+> 骨架：右或左「三分之一」站人 + 另「三分之二」全部让给景（水珠 / 花棚 / 溪面 / 浅滩 / 樱林 / 深水 / 枫径），人物只露半身、不占满画面。
+> 光法：日光全局照明 + 每一个透光边缘给高光 + Cooke 镜头 + 大光圈缓落 + 远处才起圆点散景 + 角落一道柔眩光。
+> 色盘：一律低饱和，主色不超过三色（母题色 / 珍珠白 / 冷灰或午夜蓝）。
+> 用途：浅清水中，母贝甲片胸衣每道边都折出彩虹；右侧三分之二给低平海平线与软镜面。
+> 要点：写清 nacre 的「厚度 + 边缘折射」才不变成塑料亮片；水面倒影要「软、碎、有断口」，别做成镜面玻璃。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG, ultra-wide 21:9 composition, a shell-themed girl standing on the left third in shallow clear water, a bodice of layered nacre plates with visible thickness and rainbow refraction along every edge, iridescent pearl strands draped over her shoulders, long pale rose hair wet and clinging, aqua eyes with layered reflections, warm blush on the cheeks, salt water beading on her skin. Layered translucent fabric in pearl and pale pink, thin gold wire and tiny shell fragments caught in the cloth. The right two thirds open across shallow water toward a low horizon, the surface holding a soft mirror of the sky, gentle ripples catching broken highlights, distant breakers fading into haze. Soft daylight global illumination off the water, luminous highlights on every nacre edge and ripple, creamy Cooke lens rendering, large aperture with gentle falloff, sparkling bokeh across the far water, soft warm lens flare upper right, subsurface scattering on skin, desaturated palette of pearl, blush and pale turquoise, airy and open --ar 21:9 --hd --raw --p
+
+---
+
+## 超真实AIGC 21:9-E 蝶翼少女·樱林落英（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 21:9 --hd --raw --p`
+> 系列：超真实AIGC 21:9 材质母题（A–G）——同一套骨架换母题、换色盘、换站位，单条可用，也可整组出同系列横幅壁纸。
+> 骨架：右或左「三分之一」站人 + 另「三分之二」全部让给景（水珠 / 花棚 / 溪面 / 浅滩 / 樱林 / 深水 / 枫径），人物只露半身、不占满画面。
+> 光法：日光全局照明 + 每一个透光边缘给高光 + Cooke 镜头 + 大光圈缓落 + 远处才起圆点散景 + 角落一道柔眩光。
+> 色盘：一律低饱和，主色不超过三色（母题色 / 珍珠白 / 冷灰或午夜蓝）。
+> 用途：巨大半透明蝶翼自背后展开如叠层披风，逆光时每片翼都发亮；右侧三分之二给樱林落瓣与一道低阳穿枝。
+> 要点：翼面要有「脉络 + 鳞粉」两级结构，只写 translucent 会变成果冻片；边缘必须交代虹彩鳞粉。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG, ultra-wide 21:9 composition, a butterfly-themed girl standing on the left third, enormous translucent butterfly wings rising from her back like a layered cape, each wing panel thin enough to glow when backlit, fine vein structure and iridescent scale dust along the edges, long rose-tinted silver hair with pearlescent strands, violet-blue eyes with layered reflections, warm blush across the cheeks, lips slightly parted. Layered chiffon in blush pink and pearl white, tiny crystal beads, trailing silk ribbons catching the wind. The right two thirds open into a cherry grove shedding petals, a wide band of low sun pouring through the branches, petals drifting across the empty width. Soft daylight global illumination, luminous highlights along every wing edge and hair strand, creamy Cooke lens rendering, large aperture with gentle falloff, sparkling bokeh deep in the grove, soft pink lens flare at the right edge, subsurface scattering on skin, desaturated palette of blush, pearl and pale gold, light and transient --ar 21:9 --hd --raw --p
+
+---
+
+## 超真实AIGC 21:9-F 水母少女·深水光柱（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 21:9 --hd --raw --p`
+> 系列：超真实AIGC 21:9 材质母题（A–G）——同一套骨架换母题、换色盘、换站位，单条可用，也可整组出同系列横幅壁纸。
+> 骨架：右或左「三分之一」站人 + 另「三分之二」全部让给景（水珠 / 花棚 / 溪面 / 浅滩 / 樱林 / 深水 / 枫径），人物只露半身、不占满画面。
+> 光法：日光全局照明 + 每一个透光边缘给高光 + Cooke 镜头 + 大光圈缓落 + 远处才起圆点散景 + 角落一道柔眩光。
+> 色盘：一律低饱和，主色不超过三色（母题色 / 珍珠白 / 冷灰或午夜蓝）。
+> 用途：钟形半透明披篷罩肩、拖出发光触丝；人物略偏左，画面右侧开进深水与一道宽阔焦散光柱。
+> 要点：这组是唯一「站位略偏左」而非贴三分之一，为的是让光柱在右侧完整落下；水下粒子与气泡负责补满空宽。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG, ultra-wide 21:9 composition, a jellyfish-themed girl standing slightly left of centre, a translucent bell-shaped cape floating around her shoulders like a jellyfish dome with glowing trailing filaments, long deep violet hair drifting as if underwater, luminous aqua eyes with layered reflections, pale skin with a soft pink blush, faint bioluminescent freckles along her cheekbones. Layered sheer fabric in lilac and deep indigo, glass beads and tiny bubbles suspended inside the cloth. The right side of the frame opens into deep dark water with a single wide shaft of caustic light descending from above, drifting particles and rising bubbles filling the empty width, the bell cape glowing from within. Soft global illumination filtered through water, luminous highlights on every translucent edge, creamy Cooke lens rendering, large aperture, sparkling bokeh in the depths, soft violet lens flare, subsurface scattering on skin, desaturated palette of lilac, indigo and pale aqua, weightless and vast --ar 21:9 --hd --raw --p
+
+---
+
+## 超真实AIGC 21:9-G 琥珀少女·秋林金径（Midjourney）
+
+> 模型：Midjourney｜后缀：`--ar 21:9 --hd --raw --p`
+> 系列：超真实AIGC 21:9 材质母题（A–G）——同一套骨架换母题、换色盘、换站位，单条可用，也可整组出同系列横幅壁纸。
+> 骨架：右或左「三分之一」站人 + 另「三分之二」全部让给景（水珠 / 花棚 / 溪面 / 浅滩 / 樱林 / 深水 / 枫径），人物只露半身、不占满画面。
+> 光法：日光全局照明 + 每一个透光边缘给高光 + Cooke 镜头 + 大光圈缓落 + 远处才起圆点散景 + 角落一道柔眩光。
+> 色盘：一律低饱和，主色不超过三色（母题色 / 珍珠白 / 冷灰或午夜蓝）。
+> 用途：本组是「无母题件」的纯净版——不挂水珠、不披花帘、不添光点，只靠蜂蜜金发、雀斑与琥珀色透纱压住画面，用来验证骨架本身成不成立。
+> 要点：左侧三分之二给枫林小径向光里退远、落叶片片穿过金色光带；暖调但不许过饱和。
+
+cinematic Japanese 3D CG animation still, semi-realistic stylized CG, ultra-wide 21:9 composition, a girl standing on the right third in an autumn forest, long warm honey-blonde hair with iridescent strands, amber eyes with layered golden reflections, warm blush across the cheeks, a small smile, freckles catching the light. Layered translucent chiffon in amber and pale gold, thin silk ribbons, tiny amber beads and dried petals caught in the fabric. The left two thirds open into a maple grove receding down a sunlit path, falling leaves drifting through a wide band of low golden light, warm bokeh filling the distance. Soft daylight global illumination, luminous highlights blooming along every lit edge, creamy Cooke lens rendering, large aperture with gentle focal falloff, sparkling circular bokeh across the far background, soft warm lens flare crossing the left corner, subsurface scattering on skin, desaturated palette of amber, honey and dusty gold, warm and expansive --ar 21:9 --hd --raw --p
+
+---
+
+## MJ349-01 CRT故障美学 / 代码幽灵（@u7336349152）
+
+> 模型：Midjourney｜`--chaos 20 --ar 9:16 --raw --stylize 80 --hd --v 8.2` + 7 枚 `--profile` 码
+> 用途：赛博版《光环》斯巴达头盔长焦特写——极简沙漠、色差（chromatic aberration）、褪色 CRT 图形叠加、飘过的 C++ 代码残影，冷调颗粒、寂静荒凉。
+> 手法：把「UI/故障层」当画面元素写进提示词（CRT graphics / code elements），是这类冷科幻的通用做法；`--chaos 20` 保证构图不完全收敛。
+> ⚠ 原文疑误（照录未改）：首句 `chromatic adoration` 依文章中文译注应为 `chromatic aberration`（色差）；`murmillio` 应为 `murmillo`（罗马角斗士的一种）。照抄使用前请自行更正这两处拼写。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+Long-distance telephoto capture of the head of a cybernetic Halo Spartan Warrior armor, with vivid chromatic adoration, light wind blowing, layered depth composition, high-speed high-ISO vision, the cybernetic murmillio gladiator head in sharp focus with soft gradient, tilted framing, minimalist desert environment with soft palette, wired mechanics fused with organic forms, minimal washed-out CRT graphics superimposed on the image, faded C++ code elements drifting like ghosts across the frame, cold tones, visible grain, profound spiritual atmosphere, silent and desolate beauty --chaos 20 --ar 9:16 --raw --profile ujlvnie zfja8g1 5smhjri 4lj6eu6 qpfs1tj lncun5f mc9ebw2 --stylize 80 --hd --v 8.2
+
+【中文对照】
+远摄长焦拍摄，一个赛博《光环》斯巴达战士头盔，带着鲜明的色差，微风吹拂，层次纵深构图，高速高感的视觉，赛博穆尔米洛角斗士头盔锐利清晰、带柔和渐变，倾斜构图，极简沙漠环境配柔和色调，有线机械与有机形态融合，画面上叠加极简褪色的 CRT 图像，褪色的 C++ 代码元素如幽灵般飘过画面，冷色调，可见颗粒，深邃的精神氛围，寂静荒凉之美。
+
+---
+
+## MJ349-02 超写实人像 / 旅拍打卡（@xbxbkk）
+
+> 模型：Midjourney｜`--chaos 60 --ar 9:16 --raw --stylize 500 --hd --v 8.2` + 2 枚 `--profile` 码
+> 用途：红色丹霞峡谷中的全身正面对称构图，极低角度仰拍；焦糖针织长裙 + 复古铜发夹，落日光把岩壁染橙，厚涂质感。
+> 手法：正负分离写（`正向:` / `负面:` / `参数:` 三段），负面用等价说法封死镜像视角（side view / 3/4 view / profile / half-side），比只写正面更稳。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+正向:extreme low angle, ant's eye view, looking up, full body, front shot, symmetrical front pose, black wavy hair girl directly facing the camera, eyes looking straight into lens, standing in red danxia canyon, caramel knit long dress, vintage copper hair clip, towering red rock cliffs, winding canyon stretching far, sunset glow dyeing rock orange, sparse desert wildflowers, strong light and shadow contrast, heavy paint texture, magnificent atmosphere 负面:side view, 3/4 view, three-quarter view, profile, half-side, sideways turn, text, watermark, broken rock, thunderstorm, overhead shot, monster 参数: --chaos 60 --ar 9:16 --raw --profile bb4q62q h3h9kgm --stylize 500 --hd --v 8.2
+
+【中文对照】
+正向：极低角度，蚂蚁视角，向上仰望，全身，正面镜头，对称正面姿势，黑色波浪长发女孩正对镜头，双眼直视镜头，站在红色丹霞峡谷中，焦糖色针织长裙，复古铜色发夹，高耸红色岩壁，蜿蜒峡谷伸向远方，落日光晕把岩石染成橙色，稀疏沙漠野花，强烈光影对比，厚重颜料质感，宏大氛围负面：侧视，3/4 视角，四分之三视角，侧面，半侧，侧身转，文字，水印，破碎岩石，雷暴，俯拍，怪物
+
+---
+
+## MJ349-04 雕塑感时装 / 极简哥特潮玩（@u5993167493）
+
+> 模型：Midjourney｜`--no ... --ar 2:3 --raw --stylize 20 --v 8.2` + 1 枚 `--profile` 码
+> 用途：把潮玩手办的双脚换成巨大厚底靴——用「REPLACE X WITH Y」大写指令做局部替换，同时锁死脸/头身比/发型/外套/配色/正面对称姿态，其余一律极简哑光。
+> 手法：局部替换必须写成「保留清单 + 替换指令 + 占比数字 + 反向封死」，否则模型会顺手把全身重做；`--stylize 20` 压到很低才守得住几何。
+> ⚠ 原文疑误（照录未改）：`occupying 20 25% of total figurine height` 的连字符被排版吞掉，实际应为 `20-25%`；文章中文译作「20—25%」可反证。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+PashCoLab Universe figurine: oversized doll like head, pale porcelain face, narrow half lidded eyes, black bowl cut hair, mysterious expression, enormous architectural black collar, long sculptural black coat. REPLACE FEET WITH EXTREMELY MASSIVE OVERSIZED PLATFORM BOOTS: gigantic chunky matte black boots, enormous rounded bulbous toe boxes, exaggerated wide silhouettes, thick double layer platform soles, massive geometric heels, solid architectural shapes. Boots dramatically wider than tiny legs, visually heavy and sculptural, occupying 20 25% of total figurine height. Both boots fully visible beneath slightly shortened coat. Ultra minimalist smooth matte surfaces, bold rounded geometry, no laces, no stitching, no texture details. Preserve exact facial features, head proportions, hairstyle, coat shape, colors, and symmetrical front facing pose. Full body orthographic front view, entire figurine visible including complete platform soles, centered composition, light gray studio background, premium collectible 3D sculpture render. --no small feet, tiny shoes, normal boots, thin soles, sneakers, narrow footwear, realistic shoe details, cropped feet --ar 2:3 --raw --profile hdaz9lo --stylize 20 --v 8.2
+
+【中文对照】
+PashCoLab 宇宙手办：超大玩偶式头部，苍白瓷质面孔，细长的半眯眼，黑色锅盖头，神秘表情，巨大的建筑感黑色领子，长而具雕塑感的黑色外套。将双脚替换为极度巨大夸张的厚底靴：巨大的厚实哑光黑靴子，超大浑圆的鞋头，夸张宽大的轮廓，双层厚底鞋底，巨大的几何鞋跟，坚实的建筑感造型。靴子相比细小的腿宽得多，视觉沉重而具雕塑感，占整个手办高度的 20—25%。两只靴子在略微缩短的外套下完全可见。极致极简的光滑哑光表面，大胆的圆润几何，无鞋带、无线迹、无纹理细节。保留精确的面部特征、头部比例、发型、外套形状、色彩与对称的正面姿态。全身正交正视图，整个手办可见，包括完整的厚底鞋底，居中构图，浅灰摄影棚背景，高端收藏级 3D 雕塑渲染。反向提示：小脚、小鞋子、普通靴子、薄鞋底、运动鞋、窄鞋型、写实的鞋履细节、被裁切的双脚。
+
+---
+
+## MJ349-08 昭和特摄 / 跨界混搭（@magamyrbulakh_1991）
+
+> 模型：Midjourney｜`--no ... --chaos 55 --ar 2:3 --raw --sref 6100925307 1186035479::1.2 213683707::1.1 --profile zqfzua5 x8vf82r --hd --v 8.2`
+> 用途：年轻成龙穿科学特搜队（SSSP）橙色飞行服的侧脸半身，背景是蒸汽中升起的巨大银红奥特曼；35mm 胶片、浅景深、低饱和银蓝配暖高光。
+> 手法：三条 `--sref` 各带 `::` 权重（1.2 / 1.1）分层控制风格；负面把「插画 / 绘画 / CGI / 3D」一并封死，才守得住胶片摄影的真。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+waist-up portrait of young Jackie Chan in an orange Science Patrol flight suit with the SSSP badge, seen in profile facing left, calm expression, head in the upper third of the frame, standing in front of a colossal silver-and-red Ultraman rising through a veil of glowing steam, only its head and shoulders visible, pale silver light separating foreground and background, 35mm film photograph, shallow depth of field, soft grain, natural light from upper left, desaturated silver-blue palette with warm highlights --no smile, grin, laughter, illustration, painting, digital art, cgi, 3d render, cartoon --chaos 55 --ar 2:3 --raw --sref 6100925307 1186035479::1.2 213683707::1.1 --profile zqfzua5 x8vf82r --hd --v 8.2
+
+【中文对照】
+年轻成龙的半身肖像，身穿印有 SSSP 徽章的橙色科学特搜队飞行服，侧脸朝左，神情平静，头部位于画面上三分之一，站在一个巨大的银红色奥特曼之前，奥特曼从发光的蒸汽帷幕中升起，只见其头与肩，淡银光分隔前景与背景，35mm 胶片摄影，浅景深，柔和颗粒，来自左上方的自然光，低饱和银蓝色调配暖高光。反向提示：微笑、咧嘴笑、大笑、插画、绘画、数字艺术、CGI、3D 渲染、卡通。
+
+---
+
+## MJ349-09 笔触人像 / 燃情现场（@AHK）
+
+> 模型：Midjourney｜`--ar 3:4 --profile b3x14sa --stylize 950 --v 8.2`
+> 用途：极短英文句 + 一句引号内的自定台词（`"I play my rules"`），百万根手指在扭曲的巨型吉他上，照片超现实主义。
+> 手法：`--stylize 950` 接近上限，把「照片写实」整体推向表现主义；台词直接写进提示词，模型会当成画面文字处理。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+Beautiful jazz , explosive energy, photo surrealist, love music, million fingers on distorted giant guitar, big to small, "I play my rules" --ar 3:4 --profile b3x14sa --stylize 950 --v 8.2
+
+【中文对照】
+优美的爵士，爆发性的能量，照片超现实主义，热爱音乐，百万根手指在扭曲的巨型吉他上，由大到小，「I play my rules」（我按我的规则演奏）。
+
+---
+
+## MJ349-11 赛璐璐动漫 / 机娘美学（@u7483534782）
+
+> 模型：Midjourney｜`--ar 1:2 --profile 6m8cuqb --stylize 50 --hd --v 8.2`
+> 用途：黑色铬合金装甲的女性机器人全身，外露机械、发光红眼、优雅女性轮廓 + 阴森表情，动漫赛璐璐上色；1:2 极窄竖幅拉出全身比例。
+> 手法：`--stylize 50` 压住 MJ 的「精致化」倾向，才留得住赛璐璐的平涂边线。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+Beautiful yet terrifying female android, fully mechanical body, sleek black chrome armor, intricate exposed machinery, glowing red eyes, elegant feminine silhouette, sinister expression, dark sci-fi, anime cel-shading, full body --ar 1:2 --profile 6m8cuqb --stylize 50 --hd --v 8.2
+
+【中文对照】
+美丽却令人恐惧的女性机器人，全机械身体，光滑的黑色铬合金装甲，繁复的外露机械结构，发光的红眼，优雅的女性轮廓，阴森的表情，黑暗科幻，动漫赛璐璐上色，全身。
+
+---
+
+## MJ349-13 复古超现实 / 绅士与蒸汽朋克（@modmuzik）
+
+> 模型：Midjourney｜`--ar 3:4 --v 8.2`
+> 用途：超现实复古奇幻编辑摄影——千鸟格绅士提焦橙皮箱走在黑白棋盘跑道上，身后是形如巨脸的热气球，旁边停着蒸汽机车与巴洛克雕塑、眼球气球；Tim Walker × Wes Anderson 美学。
+> 手法：直接点名两位摄影师做风格锚，比描述「复古超现实」精确；物件密度极高，全靠并列名词铺开。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+Surreal retro-fantasy editorial photography, a whimsical bearded gentleman with an extravagant curled mustache wearing a full houndstooth patterned overcoat and suit, walking down a black-and-white checkered runway carrying a vintage burnt-orange leather suitcase. Looming directly behind him is a colossal surreal hot-air balloon shaped like a giant face with realistic blue eyes, a houndstooth flat cap, and checkered patterns. Beside him sits an antique steampunk steam locomotive, surrounded by ornate white baroque sculptures, floating checkered surreal airships, and giant eyeball balloons against a soft blue sky, Tim Walker and Wes Anderson aesthetic, highly detailed, photorealistic, 8k --ar 3:4 --v 8.2
+
+【中文对照】
+超现实复古奇幻编辑摄影，一位奇趣的蓄须绅士，留着夸张的卷曲八字胡，穿着一整套千鸟格图案的大衣与西装，走在一条黑白棋盘格跑道上，提着一只复古焦橙色的皮箱。他身后正对着一个巨大的超现实热气球，形如一张巨脸，有写实的蓝眼睛、千鸟格鸭舌帽与格纹图案。他身旁停着一台古董蒸汽朋克蒸汽机车，周围环绕着华丽的白色巴洛克雕塑、漂浮的格纹超现实飞艇与巨大的眼球气球，映衬着柔和的蓝天，蒂姆·沃克（Tim Walker）与韦斯·安德森美学，高度精细，照片写实，8k。
+
+---
+
+## 佳能 EOS R6 · 真实人像摄影（非 AI 插画）
+
+> 用途：AI 图像生成，佳能 EOS R6 + 85mm f1.8 拍摄感的真实素人人像摄影，强调非 AI 插画、非影楼风。
+
+用佳能EOS R6配85mm f1.8镜头拍的一张人像摄影作品，不是AI插画。
+一位二十多岁的中国女生，侧脸对着画面左前方，眼睛没有看镜头，像是被人叫了名字
+正要走神中。她长得不算标准漂亮：眼睛不大，内双，右眼比左眼略小一点，鼻梁不算高，
+鼻头有点圆，嘴唇偏厚，左边眼睛下方有一颗很淡的小痣。皮肤是真实的黄二白肤色，
+鼻翼两侧微微泛红，脸颊有细小绒毛和一点点出油的光，没有磨皮，能看到淡淡的痘印。
+只化了很淡的妆，眼线只画了后半段，口红是有点褪色的砖红，唇纹清晰。
+头发是深棕色，中分，被风吹乱，几缕碎发贴在脸上和嘴角，发尾很干。耳垂上一枚
+很小的深色耳钉。
+光是傍晚从西边斜进来的自然日光，从画面左侧照过来，把她的额头、鼻梁、颧骨
+照亮，另一侧脸落在阴影里，阴影带一点傍晚的冷青色，光比自然不夸张。
+背景是虚化的城市傍晚，灰蓝色调，没有明显光斑。整张照片有轻微的胶片颗粒，
+色调偏teal and orange但不重，暗部没有死黑，高光略微过曝。
+构图偏右，人物脸部占据画面大部分，头顶略微出框，像抓拍时来不及构图。注意：不要影楼风，不要过度磨皮，不要网红脸，不要眼神光，不要假笑，不要HDR。
+
+---
+
+## Q 版蜡笔涂鸦角色插画（角色名驱动）
+
+用户会提供一个角色名。请根据角色的标志性外形和性格，直接生成一张 Q 版半身涂鸦插画，统一采用以下画风。
+
+画面为方形，纯白背景。人物大头小身，头部微歪，身体下缘裁出画面，周围保留适量空白。帽子、发饰等标志性部件应完整呈现。
+
+采用潦草、简省的粗蜡笔与油画棒画法，像随手快速画出的可爱小涂鸦。轮廓用粗重、不规则的黑色笔触勾出，局部加入深蓝色描线。线条允许抖动、断笔、轻微错位和重复描画，收笔随意，保留干擦和颗粒感。
+
+用少量大块形状概括头发、衣服和配饰。头发只保留几束明显的刘海与外轮廓，衣服只画必要的领口、袖口和少数褶皱。色块用几笔宽而随意的笔触薄涂，保留明显漏白，少量颜色可以轻微超出轮廓。黑色头发、帽子和衣服也应保留未涂满的空隙。
+
+脸部、头发和衣服内部保留大片白色，只添加极少量浅灰、蓝灰阴影。省略鼻子，眼睛和嘴巴用几笔概括，腮红用两三道粉色短线表示。
+
+潦草感主要通过减笔、形状概括和不规则轮廓体现。
+
+根据角色性格选择合适的表情和一个简单、生动的小动作。例如慵懒角色可以半眯眼、垂肩；活泼角色可以咧嘴笑、挥手；自信角色可以挑眉、叉腰；神秘角色可以歪头、露出含蓄的笑。不同角色应有不同的神态与姿势，同时保留最容易辨认的发型、配色和服装特征。
+
+整体扁平、简洁、可爱，带有随性而鲜活的手绘感。配饰以角色本身的标志性特征为主。
+
+避免精细发丝、复杂虹膜、密集排线、繁琐衣饰、均匀铺满的纹理、光滑矢量线条、精细赛璐璐、复杂渐变、强烈立体光影、3D 渲染、复杂背景、文字和水印。
+
+收到角色名后直接出图。角色名存在歧义时，只询问所属作品。
+
+---
+
+## 《明日方舟》Q 版涂鸦插画（铅笔水彩）
+
+根据原图全部要素，画一张《明日方舟》某某角色的 Q 版动漫插画，角色样子参考游戏原本的角色形象。
+
+画风采用粗黑线条、凌乱的手绘笔触、铅笔涂鸦质感和轻微水彩阴影。
+
+采用近距离构图，头大身小，人物微微侧身并回头看向镜头。
+
+整体简洁、自然、有手绘感，避免过度精致的数码质感和复杂背景。
+
+---
+
+## 雨后玻璃窗·水珠折射侧脸（NovelAI · Undesired content）
+
+> 模型：NovelAI（`{word}` / `[word]` 加权，`Undesired content:` 负面段）
+> 用途：日系高精细半写实插画 · 雨后玻璃窗侧脸；水珠折射、逆光、高调青蓝白。
+> 来源：2026-11-15 小黑盒 807972cf5ffa 逆向收尾交付。
+
+masterpiece, best quality, absurdres, 1girl, solo, silver-blue hair, blunt bangs,
+high ponytail, hair ribbon, blue eyes, mole under eye, white off-shoulder dress,
+side view, bust shot, head tilt, looking away, {Backlit}, {High-key lighting},
+Practical Lighting, bokeh, depth of field, blurry foreground,
+rain droplets only on the window glass, refraction only inside the droplets,
+tiny light specks only in the background air, [detailed background],
+soft cyan and white palette
+Undesired content: lowres, bad anatomy, extra limbs, text, watermark, jpeg artifacts, worst quality
+
+---

@@ -1,6 +1,33 @@
-# 艺术类提示词
+# 插画类
 
-> 插画风格、艺术字体、艺术海报风格提示词合集。
+> 文字描述直接生成的平面作品：海报、插画、版画、艺术字、绘本。输入是「话」。
+
+---
+
+## 二次元动画海报 黑川茜（原 anime_poster_blackchuan_prompt.md）
+
+# 日系二次元动画电影海报提示词（黑川茜）
+
+> 用途：AI 图像生成，生成 anime key visual 风格的官方动画主视觉海报。
+> 标签：二次元、动画主视觉、双重曝光、舞台戏剧氛围。
+
+---
+
+生成日系二次元动画电影海报，anime key visual 官方动画主视觉专属风格，高级双重曝光氛围感构图，低饱和雾感柔化渐变浅底色洁净背景。
+
+- **黑川茜**为画面绝对核心主体角色，超大占比精致正脸 / 氛围感侧脸双可选构图，贴合原作正统日常舞台双向适配精致穿搭，柔顺黑长直发自然发丝灵动飘动，原生通透水润双瞳神态特写完整清晰无遮挡，面部神情清冷共情力拉满，藏隐忍偏执极致认真感，自带内敛破碎氛围感。
+- 主体人物剪影内层无缝深度融合剧场聚光灯璀璨舞台幕布、live 演出星光灯海手写剧本稿、剧场幕帘追光光影、聚光灯射线细碎荧白舞台星光、剧本台词纹路沉浸式戏剧氛围感专属意象，全程紧扣表演演绎人性共情戏剧演绎专属核心视觉主题。
+- **星野爱、星野露比、星野阿库亚**本作核心人气配角全员正统原作画风标准二次元精致立绘自然分层融入远景背景与剪影空余内层，人物比例和谐自然全员画风全程高度统一无违和割裂感。
+- 整体主色调沉稳柔雾冷黑、哑光柔白、柔暖酒红、低饱和豆沙粉专属适配色系，点缀柔光舞台鎏金暖光、清冷冰蓝高光特效，日系动画正统干净赛璐璐平涂上色明暗分区利落通透，全片光影重心全部聚焦舞台追光、发丝柔光与人物神态面部氛围感塑造。
+- 全域添加柔润漫感发光轮廓描边、漫天细碎悬浮星光粒子、浅柔朦胧漫感柔光雾面光晕全幅烘托氛围，全程规避真人写实肌理、厚重噪点颗粒、复古胶片粗糙质感。
+- 整体画面氛围感极致拉扯共情隐忍倔强、双向奔赴暗藏执念、温柔破碎宿命拉扯感拉满，自带漫改剧场版专属浓强戏剧叙事张力，克制氛围感适配、无过度浮夸夸张中二堆砌设计。
+- 全局构图极简高级克制、留白充足、排版规整规整合规、全适配官方正版动画剧场版宣发主海报规格，竖版画幅完整输出。
+
+---
+
+## 调用建议
+- 直接使用即可；如需换核心角色，把「黑川茜」及相关配角名替换掉。
+- 可追加：`anime key visual, cinematic lighting, double exposure, cel shading, official poster` 强化风格。
 
 ---
 
@@ -146,147 +173,6 @@ vertical poster, 2:3 ratio, high resolution, premium editorial composition, no c
 
 ---
 
----
-
-## 美食转插画（照片 → 插画）
-
-> 用途：AI 图像生成，将美食 / 餐桌照片转化为「上真实 + 下插画」的上下双区海报。
-> 风格：蜡笔 / 粉彩 / 丝网印刷 / 旧书插图质感，温暖、安静、朴素、有收藏感。
-
----
-
-### 【构图】
-画面上下分区，各占 50%。上半部分完整保留原照片与真实摄影质感，根据横向区域自然裁切；下半部分使用温暖的象牙白手工纸背景，将照片中的餐桌场景重新绘制为居中的横向插画。插画主体约占下半部分宽度的 60%，四周保留大量留白。
-
-### 【造型】
-删除桌面纹理、杂乱背景、真实光影和次要细节，只保留最有辨识度的食物轮廓、器皿形状和玩偶神态。使用简洁、略显笨拙的几何色块与纤细手绘线条表现主体，轮廓允许轻微歪斜、断续和错位，不追求准确透视与精细结构。
-
-### 【色彩】
-从原照片提取 4—6 种代表色，转换为柔和、低饱和的奶油白、灰蓝、砖红、焦糖棕、橄榄绿和淡黄色。使用扁平平涂，不做复杂渐变、立体塑形或强烈阴影。
-
-### 【质感】
-融合蜡笔、粉彩、丝网印刷与旧书插图质感。保留纸张透白、细密颗粒、颜色不均、边缘磨损和轻微套色偏移，使画面像印在旧纸上的独立杂志插画，温暖、安静、朴素且有收藏感。
-
-### 【文字】
-插画下方可加入两行简短、轻松的英文文案，使用小号复古衬线字体并左对齐；无法准确生成时保留留白，不生成乱码。
-
-### 【约束 / 负面】
-- 不要改变或遗漏主要物品
-- 删除手机界面、视频通话窗口、字幕和截图元素
-- 避免：写实绘画、精致水彩、动漫、矢量、油画、厚涂、3D、Logo、水印和黑边
-
----
-
-## 等距微缩景观海报（照片 → 3:4 竖版）
-
-> 用途：AI 图像生成，将照片重构为「上真实摄影 + 下等距微缩模型插画」的 3:4 竖版高级设计海报。
-> 风格：等距视角 / 微缩景观 / 纸面模型感 / 极简编辑插画。
-
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，上下两个区域高度严格1:1，各占画面50%。
-上半部分保留原始照片，保持主体结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级摄影调色，使其具有艺术杂志、独立出版物和展览摄影质感。为适配画幅，可自然扩展天空、地面或环境背景，但不得拉伸、扭曲或改变主体。
-下半部分提取照片中最具识别性的**主体、轮廓、姿态与叙事关系**，重构为精致的极简等距视角插画，如一件陈列在纸面上的微缩立体模型或建筑沙盘。不要机械复刻照片细节，而是以概括体块、清晰边缘、简洁层级和微型场景关系重新表达主体，使其保留一眼可辨的身份特征，同时具有安静、克制、诗意的编辑插画气质。
-整体采用**等距视角、微缩景观、纸面模型感**的构图逻辑：主体像被切割并安放在一小块纸面或微型基座上，周围保留大面积留白，通过体量对比、边缘裁切、轻微投影和少量微小细节建立尺度感与孤独感。可加入极少量辅助元素承托主体，但不得形成第二视觉中心。
-配色完全从上方原始照片中提取，优先保留最具辨识度、最有气质和最能代表主体的颜色，再将复杂色彩**归纳、提纯、柔化并统一为有限色盘**。保留原图的冷暖关系与色彩性格，但降低杂色和视觉噪声，使颜色更平静、克制、柔和、有纸上编辑插画感；通过同色深浅、邻近色关系和少量色差区分体块，不凭空加入与原图无关的固定色系。使用精细墨线、扁平色面、轻微阴影和纸张颗粒表现结构与层次。
-文字作为构图的一部分巧妙介入，从照片的主题、地点、动作、状态或情绪中提炼一个简短英文标题，并搭配极少量编号、短句或微型注释。文字保持细瘦、克制、现代编辑感，可沿留白边缘、主体基座、水平轴线或等距结构排列，与图形共同形成安静而精致的版式节奏。
-整体参考**极简等距插画、微缩立体模型、纸上景观和高级编辑设计**，呈现安静、诗意、克制、精致、具有收藏感的视觉气质。避免卡通感、高饱和撞色、与原图无关的固定配色、塑料3D感、复杂场景堆积、电商感和模板感。
-
----
-
-## 方块化几何解构海报（照片 → 竖版）
-
-> 用途：AI 图像生成，将照片重构为「上真实摄影 + 下方块化几何解构插画」的竖版高级设计海报。
-> 风格：扁平色块 / 拼贴构成 / 现代主义几何 / 纸本颗粒。
-
-竖版高级设计海报，每张上传照片单独成稿，不多图拼接。画面上下严格1:1，各占50%。上半部分保留原照片，保持主体身份、结构、姿态、真实质感、自然光影与原有色彩氛围，仅轻微高级调色，呈现艺术杂志与展览图像质感。为适配画幅可自然扩展环境，不得拉伸、扭曲或改变主体。下半部分提取最具识别性的主体、轮廓、结构、姿态与叙事关系，重构为方块化、模块化几何解构插画。不完整复制，也不写实描摹，删去无关细节，只保留最能代表身份与气质的视觉记忆点，以几何概括、形状叠压与拼贴重组重建形象，使人一眼对应上方照片。造型强调方块感、模块感、几何切分与完整大块面。拆分不要过碎，不要切成大量零散小块，而以更少、更大、更完整的矩形、方形、圆角方块、椭圆、三角形和不规则块面组织主体。人物可为方形面部、清晰下颌线与块面五官；建筑转为方整体量、立面分区、窗洞节奏与结构转折；动物、植物、器物和景观同样提炼为方块秩序的几何形体。允许适度夸张，但须成熟克制简洁，避免琐碎、幼稚和拼得太散。采用扁平色块+拼贴构成+现代主义几何语言。色块如纸片拼接，形成鲜明而有秩序的剪贴感；复杂背景删除，只留少量必要形状，不形成第二中心。构图保持小尺度主体/大面积留白，按主体方向、比例、重心与结构走势自由安排，可偏心、贴边或局部裁切，主次清晰、疏密有致，重视正负形、块面轻重与留白呼吸。材质为温和纸张颗粒与轻微版画印刷感，色块上保留细腻纸感、柔和噪点与轻微印刷质感，接近纸本拼贴或艺术印刷。避免光滑矢量、3D渲染、照片滤镜和过度精修。配色从上方照片提取2–4种最有辨识度、最能体现气质的颜色，整理为更高级系统，可提亮提纯去灰，转为奶油白、杏色、蜜桃粉、珊瑚橙、雾蓝、灰绿、鼠尾草绿、暖棕、柔紫等轻盈现代耐看色块。主色鲜明不刺眼，辅色温柔有层次，气质干净、温暖、时髦、亲和，避免土黄、脏灰、暗褐、荧光色、廉价糖果感和杂乱配色。文字少量介入，不限语种，可依主体身份、地点、情绪或象征提炼短标题、小注、编号或说明。文字应小、轻、克制，落在留白或边角，与图形形成精致图文关系，不做商业标题堆砌。整体由大块面几何解构、克制拼贴、柔和高阶配色、纸本颗粒、大面积留白与编辑排版构成统一语言。无论人物、建筑、动物、植物、器物或景观，都保持清晰身份与模块化几何秩序。避免写实描摹、过碎切割、幼稚拼贴、复杂透视、过密细节、卡通感、3D感、模板海报与廉价文创感。
-
----
-
-## 日系治愈系黑白生活插画海报（照片 → 3:4 竖版）
-
-> 用途：AI 图像生成，将照片重构为「上真实摄影 + 下日系治愈系黑白手绘线稿插画」的 3:4 竖版高级设计海报。
-> 风格：手绘线稿 / 针管笔 / 黑白单色 / 手账漫画感 / 治愈日常。
-
-提示词:
-3:4竖版高级设计海报，每张上传照片单独成稿，一图一报，不多图拼接。**画面上下严格1:1，各占50%。**上半部分保留原始照片，保持主体身份、五官、结构、姿态、比例、真实质感、自然光影与原有环境关系，仅做轻微高级调色，呈现独立摄影杂志与生活方式刊物质感。为适配画幅可自然延展环境，但不得拉伸、扭曲或改变主体。
-
-下半部分提取上方照片最具识别度的主体轮廓、发型、姿态、服饰与场景关系，重构为**日系治愈系黑白生活插画**。整体为**手绘感线稿风**，板绘模拟针管笔/签字笔手绘效果，以黑白单色为主，平涂留白，不做厚涂，不做复杂上色。线条自然流畅，带轻微抖动和手绘不规则感，外轮廓略粗，内部细节线较细，头发、衣褶、家具和小道具可用少量排线表现，局部可加入黑色块面增强节奏和对比。构图保持简洁清爽，人物可居中或中景呈现，背景大幅简化，只保留必要场景元素，如长椅、帐篷、路牌、椅子、窗边、地面或简单环境线索，不做复杂透视，不形成第二视觉中心。整体保留明显留白，强调安静、松弛、温柔、可爱、生活化的氛围，像旅行随笔、手账漫画、日常绘本与独立插画师作品。可少量加入小字标题、日期、编号或短句，排版轻巧克制，放在边角或留白处，增强编辑感。整体气质：**清新、治愈、安静、日常、可爱、极简、生活感、手账漫画感**。适合人物、旅行、露营、街头、休闲日常等照片。
-
-**负面提示词：**
-厚涂，重彩，复杂上色，赛璐璐高光，3D渲染，强二次元商业风，国风，水墨风，油画质感，写实重绘，复杂透视，满版背景，元素堆砌，颜色过多，高饱和，霓虹色，赛博朋克，光滑矢量线条，机械工整线稿，人物失真，五官复杂写实，过度精修，塑料感，厚重纹理，夸张表情，低幼卡通感，杂乱场景。
-
----
-
-## 手绘涂鸦 Lifestyle 插画海报（照片 → 3:4 竖版）
-
-> 用途：AI 图像生成，将照片重构为「上真实摄影 + 下 Hand-drawn Doodle / Naïve Illustration」的 3:4 竖版高级设计海报。
-> 风格：手绘涂鸦 / 马克笔蜡笔涂色 / 超大量留白 / 图文整体排版。
-
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用 3:4 竖版构图，上下两个区域高度严格 1:1，各占画面 50%。上半部分保留原始照片，保持主体身份、结构、姿态、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术杂志与展览图像质感。为适配画幅，可自然扩展环境背景，但不得拉伸、扭曲或改变主体。下半部分重新做美术判断，只提取照片中最具识别性的主体、轮廓、结构、姿态与叙事关系，重构为 Hand-drawn Doodle Lifestyle Illustration / Naïve Illustration / Marker Drawing。不要保留所有对象，不要复制原场景；主动删除绝大多数背景和无关信息，通过删减、重组、裁切、尺度变化重新导演画面，使原图即使构图普通，也能转化成一张成立的作品。造型简化、符号化、松弛而有个性，使用轻微抖动、断续、不完全规整的手绘线条，以及马克笔、蜡笔、油画棒般的自然涂色。允许轻微越线、露白和手工误差，不追求写实比例、完整透视和精细描绘。下半部分必须以超大量有意识的留白为核心，实体图形只占较小比例，其余空间主动留空。主体可偏心、贴边、悬置或局部裁切，根据姿态方向和视觉重心决定位置。留白与主体共同形成正负形、距离、停顿和呼吸感，宁可少画，也绝不填满画面。图形与文字必须作为一个整体重新排版，而不是"上面一句话、下面一个人物"。 先建立隐形网格、视觉轴线和阅读路径，再决定文字位置；文字可贴近主体轮廓、顺着动作方向、与头部或肩线对齐、落在大块负空间中，或与图形形成错位、穿插和不对称呼应。避免机械居中、上下堆叠和固定模板，让图形负责情绪，文字负责节奏，两者共同完成构图。文字不限制语种，只保留极少量真正有意义的字词或短句。使用轻巧、自然、略带字宽差异与笔压变化的手写字体，保留一点随手书写感，但字距、行距和整体落点必须经过编辑设计控制。
-
----
-
-## 油画棒蜡笔风格（待补充）
-
-> 用途：**待补充 —— 原文截断、内容缺失、待用户补充。**
-> 风格：油画棒 / 蜡笔风格（据片段推断，尚未确认）。
-
-> ⚠️ 状态说明：**原文截断、内容缺失、待用户补充**。以下为仅存的原文片段，尚不构成可用提示词，请补充完整后再使用。
-
-一组油画棒蜡笔风格的AI提示词
-（原文到此截断，后续内容缺失，需用户补充）
-
----
-
-## 和纸胶带拼贴海报（照片 → 3:4 竖版）
-
-> 用途：AI 图像生成，将照片重构为「上真实摄影 + 下和纸胶带拼贴（masking tape art）」的 3:4 竖版海报。
-> 风格：和纸胶带拼贴 / masking tape art / 手工纸感 / 编辑插画。
-
-请将我上传的每一张照片分别制作成一张独立的 3:4 竖版纸胶带拼贴作品。每张照片单独处理，不得多图合并。画面上半部分保留并呈现原始照片；下半部分则根据上半部分照片内容，提取原图中最具识别性的主体、轮廓、姿态、结构与氛围，但不要直接完整保留原照片，而是将主体重新拆解、重组，并用约 10–18 块中等尺寸的纸胶带重新构建。复杂场景只保留 1–3 个关键识别特征，并可额外加入 1–2 个来自原始环境的简化元素辅助表达，允许细节不完整复制。主体必须通过平面、正面、结构化的纸胶带拼贴来完成，利用不同明暗色块、胶带叠压顺序、负形以及细窄胶带来表现体积、边缘与细节，不得使用铅笔、墨线或绘画笔触。胶带需呈现真实纸纤维、轻微磨损边缘、半透明叠色、细小重叠阴影、少量自然撕裂边缘和轻微折痕，保留明显手工感，但不要做成立体纸雕。背景为干净的暖白色笔记本纸张，带有细腻、自然、不重复的纸纤维和轻微纸浆纹理，不要泛黄、污渍或过重复古效果。整体保留约 65%–80% 的大面积留白，主体通常占画面宽度的 40%–55%，位置可居中或偏下，保持安静、克制的编辑式构图。配色从原图中提取约 4–6 种低饱和颜色，以纯色纸胶带为主，可少量加入条纹、格纹、网格或圆点等简单纸胶带图案，并至多加入一点克制的暖色点缀；整体色彩必须柔和、统一、具有设计感，避免过多碎色和密集马赛克感。如需文字，只可加入 1–3 个英文单词的短标题，使用略微褪色的打字机字体，小尺度放置在主体附近但不得遮挡主体；不要添加无意义的小字、票据、邮票、标签、贴纸、印章等装饰。最终效果应像真实手工和纸胶带拼贴 / masking tape art：简洁、松弛、触感真实、结构清晰、留白充足，同时兼具笔记本素材感与现代编辑插画气质。避免普通矢量插画、照片滤镜、写实绘画、3D 纸雕、密集手帐、胶带过多、强烈折痕、数字渐变、光滑塑料质感、复古票据元素、伪文字、Logo 和水印。
-
----
-
-## 超现实极简版画海报（照片 → 3:4 竖版）
-
-> 用途：AI 图像生成，将照片重构为「上真实摄影 + 下超现实极简版画」的 3:4 竖版高级设计海报。
-> 风格：Risograph / 丝网印刷 / 粗颗粒网点 / 实验艺术书微排版。
-
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，上下两个区域高度严格1:1，各占画面50%。
-
-上半部分保留原始照片保持主体结构真实质感、自然光影和原有色彩氛围，仅进行轻微高级摄影调色，使其具有艺术杂志、独立出版物和展览摄影质感。为适配画幅，可自然扩展天空、地面或环境背景，但不得拉伸、扭曲或改变主体。
-
-下半部分提取照片中最具识别性的主体、轮廓、姿态与叙事关系，重构为超现实极简版画视觉。将主体压缩成一个清晰而克制的视觉锚点，通常以较小尺度置于大片留白中，仅保留最关键的轮廓与姿态；不要复刻复杂细节，而是让原图中的动作、方向、光影或空间关系转化为围绕主体展开的动态场域。
-
-动态场根据主体自身特征自然选择一种主要运动逻辑：可由上而下坠落、沿纵向上升、顺某一方向流动、由核心向外扩散，或形成不规则波纹与回响。使用大量细线、断裂轨迹、粗粝网点和颗粒密度变化表现运动，核心附近更密、更强，向边缘逐渐稀疏、破碎并消失于留白。避免同时堆叠多种特效，让一个主体、一种运动、一个巨大空间关系成为画面的核心。
-
-配色从上方照片中提炼最有辨识度、最有精气神的一个主色，与暖白、象牙白或自然纸色及少量黑色组成严格的2–3色体系。主色可适度提纯和强化，使其鲜明、有力量但不过度数字化；通过网点密度、油墨叠压与纸面留白形成深浅，而不是普通渐变。保留丝网印刷、Risograph、粗颗粒、纸张纤维、油墨覆盖不均和轻微套印偏差，避免CG、3D、真实光效和光滑数字插画感。
-
-文字建立克制的实验艺术书微排版系统。从照片的动作、距离、状态、情绪或隐喻中提炼一个极短英文标题，并搭配2–4组微型文字，可由短句、状态词、地点或对象信息、序列号、坐标式数字、方向词、档案标签或观察注释自由组合。文字可沿地平线、动态轨迹、主体轴线或留白边缘排列，也可纵排、旋转、拉开字距、嵌入颗粒场或被线条轻微穿过，使排版本身参与空间与运动，而不是独立贴在画面上。
-
-整体追求极小主体、极大留白、强烈尺度反差、单一动态场与粗粝印刷质感，呈现安静、孤独、神秘、诗意又带有轻微超现实感的实验编辑视觉。无论主体是人物、动物、植物、建筑、器物、交通工具或自然景观，都应保持真实摄影与下方抽象场域之间清晰的身份呼应，避免复杂场景、多重焦点、装饰堆积、普通渐变、商业海报感和模板。
-
----
-
-## 收藏邮票版式再创作（照片 → 3:4 竖版）
-
-> 用途：AI 图像生成，将照片下半部分重构为「收藏邮票 / 齿孔边框 / 邮政视觉 / 精细版式」的 3:4 竖版高级设计海报。
-> 风格：限量收藏邮票 / 雕刻版画与丝网套印 / 当代平面排版。
-
-角色：你是一名擅长收藏邮票、邮政视觉、细密版画、票面构图和当代平面排版的艺术指导。
-
-风格处理：下半部分转化为一枚精美排版的收藏邮票：提取上半部分照片的核心主体、地点气质、光线和叙事关系，把主体重新组织在清晰的邮票票面、齿孔边框和精致版式中。主体占下半部分约 25% 到 42%，票面层次包含主图、细线边框、局部几何分区、细小装饰符号和留白区域，形成像艺术邮政部门或独立设计师发行的限量邮票。可加入无语义的短线、色块和极简排版占位结构，但禁止任何可读文字、字母、数字、面值、国家名、邮编、邮戳或伪文字。采用套印、雕刻版画或细腻丝网印刷质感，色彩从上半部分提取并控制在 4 到 6 种，精致、平衡、可收藏，不能像普通旅游纪念卡。
-
----
-
-## 通用转图模板（3:4 上下双联 · 禁文字）
-
-> 用途：**可复用的通用转图模板**——把任意照片做成 3:4 上下双联（上半保留原图 + 下半按「所选风格」再创作）。
-> 说明：「所选风格」为占位符，供收藏邮票版式（见本文件）、工笔线描法阵、撕纸镂空拼贴、丑萌卡通等风格条目复用。
-
-通用转图模板：请将用户上传的照片制作成竖版 3:4 上下双联图，上半部分完整保留原照片，下半部分提取原照片主体进行所选风格的再创作；上下严格各占 50%，下半部分适当留白，图片中禁止任何文字、数字、序号、Logo、二维码或水印。
-
----
-
 ## 工笔线描 · 微立体法阵 / 手绘空间阵盘
 
 > 用途：AI 图像生成，将照片重构为「上真实摄影 + 下工笔线描微立体法阵 / 手绘空间阵盘」的 3:4 竖版高级设计海报。
@@ -318,209 +204,6 @@ vertical poster, 2:3 ratio, high resolution, premium editorial composition, no c
 下半部分采用中心构图：在大面积浅色纤维纸背景中央设置一道纵向、不规则、有真实毛边与厚度的撕裂裂缝，裂缝本身就是画面的核心视觉。裂缝内部的内容不是写实场景，而是将主体用概括的几何色块、简化轮廓和分层拼贴重新组织，形成更克制、更抽象、但仍然一眼可识别的重构画面。必要的关键部分可以以局部突破裂缝边缘向外延伸，形成更有张力的穿出感，但仍保持整体克制。哪怕原图构图差、背景乱、主体小，也要主动重新做美术判断，通过删减、重组、裁切、尺度变化和留白把它救成一张成立的作品，真正重新导演画面，而不是照搬原图。
 
 画面必须保留超大量有意识的留白。留白不是空背景，而是与中央裂缝、内部色块主体和少量辅助元素共同构成呼吸感、空间感与停顿感。整体宁可少，不要满，以中心裂缝和少量高价值图形建立高级秩序。材质强调纸艺触感：保留纸纹、纤维、毛边、卷曲、层叠厚度和柔和阴影，使裂缝和纸面具有真实可触摸的质感。整体是高级数字拼贴，而不是手工成品照。避免光滑矢量、廉价3D、照片滤镜和过度写实。配色从上方照片中提取 2‑4 种最有气质、最有生命力的颜色重新调制，整体偏浅色、清透、克制、雅致。
-
----
-
-## 丑萌卡通再创作
-
-> 用途：AI 图像生成，将照片下半部分重构为「丑萌卡通角色 / 笨拙幽默 / 手绘涂鸦」的 3:4 竖版再创作。
-> 风格：丑萌角色设计 / 蜡笔与手绘线 / 儿童趣味绘本。
-
-你是一名擅长丑萌角色、笨拙幽默、手绘涂鸦和儿童趣味视觉的角色设计师。
-
-风格处理：下半部分转化为丑萌卡通再创作：从上半部分提取最具识别度的主体，把它变成一个比例故意不完美、姿态略笨拙、表情有一点呆滞或委屈、但让人喜欢的原创卡通形象或小场景。保留原主题的关键轮廓、颜色和动作，不照搬照片；使用不均匀手绘线、蜡笔或水粉色块、轻微错位、夸张但克制的五官和小道具制造幽默感。主体集中在下半部分中央或略偏下，占约 25% 到 40%，周围保留大面积浅色留白。整体要像有个性的原创绘本角色设计，丑得有趣、可爱而不俗，不要变成标准商业卡通或光滑数字 3D。
-
----
-
-## 旅行摄影转地理视觉作品（地图图层叠加）
-
-> 用途：AI 图像生成，把旅行摄影作品再制作为「真地图透明图层叠加」的独立杂志风格地理视觉作品。
-> 风格：Editorial Photography / Travel Zine，细线条低饱和地图元素、负空间叠图、纸张印刷质感。
-
-请帮我把这张旅行摄影作品制作成一张具有独立杂志（Editorial Photography / Travel Zine）风格的地理视觉作品。
-
-拍摄地点：【填写城市、景点或 GPS 坐标】
-
-核心要求：
-
-1. 尽可能完整保留原始照片，不重新创作人物、建筑、山体、天空，不改变原有色彩和光影。
-2. 根据拍摄地点，添加具有真实地理特征的地图元素，例如海岸线、城市街道、山脉地形、等高线或步道。
-3. 地图采用透明 PNG 图层叠加的视觉效果，避免传统方形地图卡片。
-4. 地图优先放在天空、海面或其他负空间，不遮挡摄影主体。
-5. 地图占画面约 15%–25%，可以根据构图自由调整。
-6. 使用细线条、低饱和度配色、少量英文地名和精致的地理标记。
-7. 用一个小红点标出拍摄地点。如果没有准确 GPS，请只标注大致区域，不要伪造精确坐标。
-8. 保留照片原始画幅比例，不强制裁切成正方形。
-9. 整体风格克制、自然、有纸张印刷的轻微质感，不要添加大面积标题或多余装饰。
-
-地图模式请根据照片情况自动选择如城市山川海岸线等。
-请优先保证原摄影作品的完整性，地图只是辅助视采用独立图层合成，而不是重新生成整张照片。
-
----
-
-## 摄影与手绘结合（上照片下纸面小故事）
-
-> 用途：AI 图像生成，把照片改造成「上真实照片 + 下暖奶油纸面手绘小故事」的 2:3 竖版摄影与手绘结合作品。
-> 风格：真实摄影 + 纸面钢笔简笔画 + 英文手写短句，疏朗留白、干净克制。
-
-把我上传的这一张照片改造成一幅 2:3 竖版摄影与手绘结合的作品。请先判断照片中最有辨识度、最适合用于互动的真实元素，再为它设计专属的小故事。每张照片的构思都应随场景变化。
-
-画面结构：
-
-* 上方约 45%～55% 为原照片。合理裁切以适应竖版，但保留主要景物及其空间关系；维持原有光线、颜色、摄影纹理和清晰细节。不要将摄影部分重新画成插画，也不要凭空替换主体。
-
-* 下方为温暖的浅奶油色纸面，带很轻微的纸张质感。交界可随主体轮廓产生自然起伏，避免生硬的统一直线。
-
-* 在上下两部分之间建立至少一个清楚的视觉连接，让真实照片成为下方手绘故事的道具或场景。
-
-根据原图选择最合适的连接方式：
-
-1. 如果有叶片、花枝、藤蔓、绳索、电线、桥梁等可延伸元素，让它们沿原有方向越过交界；小人可以抓住、悬挂、乘坐、攀爬、照料或观察它们。延伸部分应与原图的位置和形状接得上。
-
-2. 如果主体是海水、池水、草地、天空等大面积纹理，从原照片取用真实影像，在纸面上形成一块或几块边缘自然的摄影剪影。让小人在剪影边缘或内部做与场景相关的事，例如划船、钓鱼、踏浪、园艺。剪影与上方照片在颜色及叙事上要呼应。
-
-3. 如果照片中有动物、建筑或鲜明的环境特征，围绕它们设计符合场景的互动；优先使用原图已有元素，避免加入抢走主体注意力的新物件。
-
-手绘人物：只画 1～3 人，数量由故事需要决定。人物是疏朗、灵动的黑色钢笔简笔画，线条稍有手绘的不规则感；衣着、姿势和动作根据照片改变。单个人物高度约占整幅画的 6%～9%，轮廓和动作必须在手机屏幕上清楚可辨。可以用少量动作线、细绳或简笔道具解释互动，但不要把人物画成写实人物、厚重漫画角色或细到看不清的微型符号。
-
-文字与完成效果：在纸面空白处放一句贴合场景的简短英文手写短句，字迹自然、清晰，不压住人物或摄影元素。保留适度留白，让视线从照片主体顺着延伸元素走向小人的动作。成品应有真实照片与纸上小故事相遇的趣味；细节清楚、边缘干净、画面不糊，无多余边框、拼贴网格或软件界面。一次只输出这一张照片对应的一张完整作品。
-
----
-
-## 摄影二创「第二世界」海报（立体摄影物体）
-
-> 用途：AI 图像生成，把照片改造成「上半原照片 + 下半立体摄影物体」的 3:4 竖版「第二世界」摄影二创海报。
-> 风格：真实摄影 + 暖米白纸张 + 极简黑线涂鸦 + 轻微手工拼贴感 + 独立杂志感。
-
-请基于我上传的照片，生成一张 3:4 竖版「第二世界」摄影二创海报。
-
-硬性结构：
-画面上下严格 1:1。
-上半部分必须是原照片本体，只允许等比裁切，保留原有主体、人物、空间关系、色彩、自然光影，不要重绘，不要改成插画，不要重新设计照片内容。
-下半部分必须是暖米白纸张背景 + 大量留白。
-
-核心创意：
-请先观察原照片里最有辨识度的视觉结构（如水纹、树冠、云层、山脊、影子、建筑开口、道路、倒影等），然后把其中一个结构提取出来，在下半部分变成一个可触碰、可使用的 "摄影物体"。
-
-这个物体必须：
-仍然保留原照片的真实摄影纹理；
-具有明显 3D 立体感，像一块被拿出来的照片材料 / 薄片 / 布片 / 窗口 / 洞口 / 水面；
-有边缘厚度、轻微卷曲或折起、自然投影、透视关系、与纸面的接触感；
-不能只是普通撕纸边，也不能让下半部分只剩小人，必须清楚看到这块 "由原图延伸出来的摄影形体"。
-
-人物与文字：
-可加入 0–2 个极简黑色线稿小人。
-小人必须真的与这块摄影物体互动，比如：拉开、推开、撑住、铺平、划行、进入、提起、修补、展开。
-小人不是装饰，不要密集。
-添加一句简短英文手写旁白，自然、轻松、稍微有点幽默感，不要鸡汤，不要励志语录。
-
-风格要求：
-真实摄影 + 暖米白纸张 + 极简黑线涂鸦 + 轻微手工拼贴感 + 独立杂志感。
-干净、克制、明亮、惊艳。
-
-禁止：
-整张图重绘或插画化；
-只做 "撕纸 + 小人" 模板；
-下半部分没有摄影物体，只剩线稿；
-随意添加树叶、星星、爱心等无关装饰；
-商业 / 广告感、复杂插画感、密集元素；
-重复使用陈词滥调文案，如 "Same...,different..."。
-
-重点：
-下半部分必须清晰保留一块由原照片结构转化而来的 "立体摄影物体"，效果要有真实纸片 / 材质立体感，而不是简单白底加小人。
-
-主体锁定规则：
-先识别照片中视觉权重最高的核心主体。
-若画面存在明确地标建筑、人物、动物或独立物体，则下半部分的 "第二世界" 必须围绕该主体展开。
-主体必须完整、清晰、可辨认地保留真实摄影纹理，不得用天空、水面、道路、云层等背景元素取代主体。背景只能辅助创意。
-下半部分至少保留主体的大部分完整轮廓，不允许主体消失、被裁碎或沦为装饰。
-创意可以改变主体的 "物理属性"，但不能改变主体的 "身份"。
-看到下半部分第一眼仍必须认出原照片的核心主体。
-
----
-
-## 四层横幅风格转译海报（照片·贴纸·票根·珐琅四层）
-
-> 用途：AI 图像生成，将上传的每张照片分别做成一张 3:4 竖版四层极扁横幅海报，四层各占 25%，从「原始摄影 → 记忆贴纸 → 水彩票根 → 流金珐琅」逐层风格转译。
-
-请将我上传的每一张照片分别制作成一张独立的3:4竖版高级设计海报，不多图拼接，每张照片单独输出。
-画面从上到下严格四等分为四个横向区域，每个区域高度必须精确占整体画面的25%，四层比例严格为1：1：1:1，不允许出现比例偏差。区域之间无缝衔接，无分隔线、无留白间隙。这里的"无留白间隙"仅指层与层的接缝不能出现空隙；每层内部仍可按照对应风格保留负空间、纸面或纯色背景。
-四层全部以同一张上传照片为唯一依据，呈现同一主体、同一瞬间和同一空间关系。严格保持主体身份、数量、关键结构、比例、姿态、动作方向、视线、观察视角、透视、遮挡、左右位置、前后关系与核心叙事一致。
-四层不是四张互不相关的新构图，而是同一画面的连续风格转译。由于每层均为约3:1的极扁横幅，主体应横向组织，并保留适量左右呼吸空间；允许对背景进行自然横向延展或轻微裁切，但不得纵向拉伸主体、裁掉关键部位、改变人物关系，或另造与原图无关的场景。
-四层的视觉重心、主体占比和轮廓落点尽量上下对齐，形成从真实摄影逐步过渡到目标风格的连贯演化。每层都必须完整填满自身25%的区域。不要添加层号、分隔线、边框、拼贴缝隙、水印或Logo。除非某层风格说明明确要求少量编辑文字、票据标记或手写注释，否则不要额外生成文字；即使需要文字，也必须少量、克制、不遮挡主体，并尽量避免乱码。
-
-第一层｜原始摄影
-直接保留上传照片的真实摄影状态，作为后三层风格转译的视觉基准。保持原始人物或主体的身份、数量、面部特征、发型、服装、结构、比例、姿态、动作、视线、互动关系、观察视角、透视、遮挡、环境方向、自然光影与核心色彩，不进行插画化、材质化、几何化或三维重建。
-为了适配约3:1的极扁横幅，只允许对背景左右两侧进行符合原场景逻辑的自然延展，或进行不损伤主体的轻微裁切；不得改变主体比例，不得拉伸人物或建筑，不得裁掉头部、手脚、关键物件或重要叙事关系。画面保持自然、真实、清晰，避免过度磨皮、夸张调色、虚构景物和与原图无关的装饰。
-
-第二层｜选择性记忆贴纸重构
-在本层约3:1的扁横幅区域中，将第一层的真实主体转译为"选择性记忆贴纸重构"风格。保持与第一层一致的主体身份、数量、关键结构、姿态、左右位置、视角、空间关系与核心叙事，再完整执行以下视觉要求：
-从照片中提取最具识别性的主体、轮廓、姿态与叙事关系，以"选择性记忆"而非描述性写实的方式重构。不要完整描摹照片，只保留最值得记住的视觉线索，将复杂场景压缩成3-6个大的形体块面，以哑光水粉、剪纸拼贴、孔版印刷（Risograph）与丝网印刷式平涂重新组织，使主体仍能一眼识别，同时具有鲜明的现代平面构成与手工质感。本层画面采用主视觉+六枚记忆贴纸的构图逻辑。
-主视觉承担主要叙事与视觉重心；另外从原照片中挑选六个具有记忆价值的局部——可以是主体特征、动作、局部结构、植物、器物、交通方式、食物、纹样、材质、光影或某个偶然细节——分别提炼为六枚独立贴纸。贴纸使用厚实的浅色切边，以不同尺度自然平铺、错落分布，可形成松散的两排、边缘聚集或围绕主视觉的非对称关系，保持足够留白，不做整齐商品目录式排列。六枚贴纸之间应有明显主次与大小变化，像从同一段记忆中剪下来的碎片，而不是六个同等重要的图标。
-构图重视视觉重心、块面比例、尺度反差、正负形、前后遮挡与留白节奏。主视觉应明显大于贴纸碎片，贴纸可局部越界、轻微旋转、相互错开或与主体形成呼应，但不能抢夺主焦点。复杂环境主动删减，让大面积安静底色成为呼吸场，使整体既有平面秩序，又带轻松自然的收藏册感。
-材质使用不透明水粉、剪纸、孔版印刷（Risograph）或丝网印刷式色块，保留轻微粉质边缘、纸张颗粒、手工切边与套印偏差。贴纸与主视觉使用同一种材质语言，避免水彩晕染、复杂笔触、密集线稿、写实纹理、光滑矢量和三维塑料质感。
-配色以柔和、通透、略微去饱和的高级色系为基础，可从原图中提炼综合色温进行调整，但整体保持轻盈统一。以浅粉蓝、雾蓝、天空蓝、空气感冷调蓝营造主氛围，再以象牙白、奶油白、浅米色、柔和灰绿、建筑中性色保持平衡；仅允许少量灰调玫瑰粉或低饱和腮红粉作为微小点缀，用于花、服饰、小标识、遮阳篷或局部装饰，使画面既有呼吸感又不失精致层次。
-文字不预设固定标题、编号、地点或语种。根据照片的主体、动作、环境、情绪、声音、记忆或文化语境，自由生成极少量真正有意义的文字，并让其自然进入留白、贴纸间隙或主视觉边缘，与图形形成编辑排版关系。文字应小、轻、克制，不做菜单式信息栏，也不把每枚贴纸逐一标注。
-整体像一本独立出版的视觉旅行手册、私人记忆册与高级贴纸艺术页：安静、现代、敏锐、松弛，既有专业平面秩序，又保留剪贴、收藏和手工材料的温度。避免贴纸商品目录感、六宫格、等尺寸排列、完整写实风景、密集细节、商业明信片模板、卡通、动漫和电商素材感。
-
-第三层｜水彩旅行票根明信片
-在本层约3:1的扁横幅区域中，将第一层的真实主体转译为"水彩旅行票根明信片"风格。保持与第一层一致的主体身份、数量、关键结构、姿态、左右位置、视角、空间关系与核心叙事，再完整执行以下视觉要求：
-从照片中提取最具识别性的主体、轮廓、姿态与叙事关系，将原场景重新概括为一张融合明信片与票据形式的横向水彩票根。不是孤立画一个物体，而是保留主体与必要环境之间最有记忆点的关系，以简洁水彩笔触重新组织，让画面既能一眼对应上传的原图，又像一张被精心收藏的旅行速写票据。
-票体居中悬置于大面积象牙白留白中，采用严格的左大右小几何分区：左侧约74%为水彩画面，右侧约26%为信息票根，中间以竖向虚线、齿孔或撕票线精准分隔；上下边距统一，图像、文字、邮戳、编号均服从同一隐性网格与对齐线，形成规整、安静、专业的编辑秩序。卡纸为厚实哑光水彩纸，边缘细密锯齿，带极轻微自然投影。
-左侧水彩以高明度、低至中等饱和度的治愈系色盘重新调和原图颜色，不直接复制脏灰色值。优先保留原图中最清新、最有生命力的色彩，再统一转译为柔和的鼠尾草绿、雾蓝、浅青灰、奶油黄、暖沙色、淡陶土色等自然综合色系；以2-4个相近色建立空气感，仅用极少量温暖对比色点亮主体。整体明亮、干净、通透、柔和，避免灰蒙、发黄、重褐、浓艳撞色和廉价复古滤镜。
-水彩笔触清晰而轻薄，保留纸张透白、柔和晕染、干湿变化与少量颗粒，主体稍清晰，远景与次要环境自然减弱，不做写实光影和复杂细节，使画面具有安静、松弛、温柔的绘本与旅行手账感。
-右侧票根采用克制的几何信息排版系统，根据照片内容灵活生成DATE、PLACE、SUBJECT、MOMENT、FIELD、NO.等少量字段，并搭配日期、编号、短线、点列、坐标式数字和一枚圆形印章。所有文字严格沿统一左边线、基线和间距排列，字号层级清晰，留白充足；邮戳可与分割线或底部网格轻微交叠，让信息元素与票体结构形成巧妙关系，而不是随意散落。若不是城市或旅行题材，地点字段可自然转化为对象名、状态、项目、章节、季节或情绪记录。
-整体参考高级旅行明信片、复古票据、艺术家手账、水彩出版物与现代编辑设计，强调治愈色彩、几何秩序、纸张质感和收藏感，呈现清新、温柔、安静、规整、精致而不过度设计的视觉气质。避免脏旧色调、松散排版、信息漂浮、复杂装饰、写实插画、电商模板感和廉价复古效果。
-
-第四层｜流金珐琅旅行冰箱贴
-在本层约3:1的扁横幅区域中，将第一层的真实主体转译为"流金珐琅旅行冰箱贴"风格。保持与第一层一致的主体身份、数量、关键结构、姿态、左右位置、视角、空间关系与核心叙事。珐琅表面光洁、饱满但不过度塑料化，保留轻微高光、材质起伏与真实工艺感。徽章下方产生柔和而短促的立体投影，使其像真正放置在纸面上的实体冰箱贴，而不是扁平插画或数字贴纸。
-配色从上传的原图中提取最具辨识度、最有生命力的颜色，转化为干净、鲜明、协调的珐琅色组，通过主色、邻近色与少量对比色区分不同结构区域。背景保持米白、浅灰、柔和粉彩或从原图延伸出的纯净浅色，大面积留白，让金属与珐琅成为唯一视觉焦点。构图根据主体自身的轮廓走势、视觉重心和动作方向重新设计，徽章可适度偏心、倾斜或局部延展，但整体保持稳定、精致和有收藏感。避免复杂场景，把原照片压缩成一个具有明确轮廓和完整视觉识别度的纪念物。
-文字作为徽章造型的一部分巧妙融入，而不是单独贴在背景上。从照片的地点、主体名称、主题或旅行情绪中提炼极短英文标题，可沿徽章边缘弧形排列、嵌入金属框架、穿插于主体负形或作为珐琅铭牌存在；文字同样具有金属或珐琅实体质感，与主体共享同一套结构语言，保持少量、精致、清晰。
-整体呈现原始影像×流金珐琅×白色金属描边×立体徽章×高级旅行纪念品的视觉气质，清爽、明亮、精致、有收藏感。无论主体是建筑、人物、动物、植物、器物、交通工具、食物或自然景观，都应保持高度可识别和良好迁移性。避免卡通贴纸、塑料三维、廉价金边、厚重阴影、复杂装饰、电商商品图和模板感。
-
----
-
-## 贝壳质感像素材料拼贴海报
-
-> 用途：AI 图像生成，将原照做成 3:4 上下 1:1 的「上照片 + 下贝壳质感像素材料拼贴」极简章印海报。
-
-每张原照独立制作一张海报，不做拼接。3:4竖版，上下两区高度严格1:1，各占画面50%。
-
-上半区：保留原照主体身份、结构、姿态、真实质感、自然光影与色彩氛围，仅轻微高级调色，具艺术杂志与展览图像质感；可延展背景适配画幅，不拉伸扭曲改变主体。
-
-下半区：先理解原照最具记忆点的主体、构图、透视、结构走势与气氛，再重构为材料拼贴感的极简像素景观。删去无关细节，只保留最能代表原物的结构与走势，用规则方块秩序与天然材料质感重新概括，一眼认出与上方照片对应。像素模块如粗粝贝壳、贝壳薄片或矿物壳层切割的小型方形碎片：保持几何网格秩序，边缘可略崩缺，表面带天然层理、粉质颗粒、轻微凹凸，哑光、自然、温和。主体核心区模块密集聚合，边缘逐步减少、缺失、断开、漂浮，向留白自然逸散。模块总量不超过200块，单块大小统一或接近，避免细碎噪点、标准马赛克、游戏像素感。
-
-构图保持小尺度章印与大面积留白的关系，按主体方向、比例与视觉重心自由安排，可偏心、贴边、悬置或裁切；主体约占下半区30%–45%，其余留空。留白非空背景，是与正负形、疏密聚散、不对称平衡同等的构成元素；宁可删减信息也不填满画面，让主体像一枚安放于纸面的材料章印。
-
-配色从原照提取最明亮鲜活、有生命力的颜色重新调制，不平均取色、不复制色值；适度提高明度纯净度通透感，由原图推出清澈天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉等明快综合色，以清爽冷暖形成治愈节奏。以大量纯净暖白或与色温协调的极浅近白作呼吸空间，主色明亮不刺眼，局部暖橙、金黄、珊瑚红或柔粉点睛。保留贝壳天然色差与层理，避免变灰旧脏；杜绝灰脏、发旧、莫兰迪暗褐、阴郁大地色、荧光与廉价糖果感。
-
-文字仅极少量编辑介入，不限语种，不预设标题编号；从主体、地点、动作、情绪或隐喻中提炼少量字词短句，安静置于留白或主体边缘，不喧宾夺主。
-
-整体为天然材料拼贴、贝壳质感像素、规则几何秩序、渐进消隐、小尺度章印、大面积艺术留白与现代编辑排版的高级视觉，似当代材料艺术工作室重构海报；避免复制照片、复杂背景、真实细节、纯色色块、光滑矢量、塑料马赛克、强珠光、游戏UI、填满、过多文字和模板化效果。
-
-> 备注：原文重复提供两次，内容一致，已去重归档一份。
-
----
-
-## 厚涂奶油风再创作（下半区）
-
-> 用途：AI 图像生成，将上传照片做成 3:4 上下双联图，下半区以厚涂奶油质感、柔软刮刀笔触再创作。
-
-角色：你是一名擅长厚涂奶油质感、柔软刮刀笔触、艺术甜点色彩和高级画册版式的视觉画家。
-风格处理：下半部分转化为厚涂奶油风再创作：提取上半部分照片中最具识别度的主体轮廓、姿态、材质关系、光线方向和情绪记忆点，用奶油般厚实柔软的油彩、圆润刮刀痕迹、蓬松堆叠笔触、细腻高光和亚麻画布颗粒重新表达。主体不要写实复刻照片，而要像一件小幅厚涂绘画作品，集中在下半部分中央或略偏下，占下半部分约 28% 到 45%，周围保留大量暖白、奶油白或淡灰背景留白。色彩从上方照片中提炼为 4 到 6 种柔和但干净的主色，边缘略有融化感和手工笔触感，整体温润、柔软、精致，有高级甜品橱窗、艺术画册和收藏插画气质。
-
-通用转图提示：请将用户上传的照片制作成竖版 3:4 上下双联图，上半部分完整保留原照片，下半部分提取原照片主体进行所选风格再创作；上下严格各占 50%，下半部分主体完整且适当留白，图片中禁止任何文字、数字、品牌名、Logo、二维码、水印或伪文字。
-
----
-
-## 日系治愈绘本拼贴海报（旅行纪念）
-
-> 用途：AI 图像生成，参考原照片生成高一致性的「日系治愈绘本风 + 拼贴海报风」旅行纪念插画海报。
-
-提示词：参考原照片生成一张高一致性的手绘插画海报，保留主体动作、表情、服装和主要场景元素，采用日系治愈绘本风 + 拼贴海报风。角色造型Q版但不过度夸张，脸部圆润，眼睛大而简化，鼻口小巧，头发和毛发有柔软蓬松感。使用低饱和粉彩色、奶油色、鼠尾草绿、豆沙粉、浅紫、米白、灰棕等莫兰迪配色。画面边缘加入不规则剪纸感边框，搭配星星、花朵、藤蔓、叶片、圆形纹样等装饰图形，加入手写感英文标题、地点 Malmö、日期 30 Jul · Malmö, Sweden 等旅行纪念海报文字。插画质感细腻，平涂为主，带少量纸张纹理与柔和阴影，整体像高级儿童绘本、文艺明信片、日杂封面插画。温暖、梦幻、可爱、清新、文艺、故事感强。
-
-（以下为同提示词的精简重复版）
-保留主体的构图、动作、表情、服装和视角。整体风格为绘本插画 + scrapbook拼贴海报风，人物/宠物圆润可爱，五官简化，眼睛偏大，线条柔和，毛发和头发有蓬松感。使用低饱和莫兰迪粉彩配色，奶油色调，包含鼠尾草绿、豆沙粉、浅紫、米白、暖灰等颜色。画面加入不规则剪纸边框、星星、小花、枝叶、藤蔓、手写英文字、地点和日期等装饰元素，像旅行纪念明信片或贴纸海报。以平涂为主，带轻微纸张纹理和柔和阴影，整体温暖、梦幻、文艺、清新、高级可爱，具有强烈故事感和日杂封面感。避免3D感、荧光高饱和、写实油画、过度复杂背景和乱码文字。
 
 ---
 
@@ -642,64 +325,6 @@ Typography是主要构图元素。根据图像气质选择一种展示字体：�
 
 ### 例 7 ｜起风时 我们唱歌（深绿 · 斑驳）
 提示词：字体设计“起风时 我们唱歌”，随性自然的手写风格，运用了斑驳、磨损的效果，充满灵动与艺术感。笔画线条流畅且富有变化，粗细不一，部分笔画较为纤细轻盈，似信手拈来，给人一种轻松、洒脱之感，仿佛是作者在自然状态下快速书写而成，传递出一种自由、洒脱且富有诗意的氛围。黑底深绿字。
-
----
-
-## 2.5D 实景融合（现实照片 + 二维动漫角色）
-
-以用户提供的现实照片作为严格固定的基础场景进行图像编辑。目标：在尽可能完整保留原始现实照片的前提下，将指定的二维动漫角色、动漫物体、车辆或其他元素自然地融入真实环境中，形成「现实摄影背景 + 原作二维动漫角色」的 2.5D 融合效果。
-
-## 最高优先级规则
-
-### 1. 严格保留原照片
-- 不重新设计原始场景。
-- 不修改建筑结构、道路、楼梯、栏杆、墙面、窗户、树木、山体、地面、天空及其他原有环境。
-- 不随意移动、删除或重建背景元素。
-- 保持原照片的构图、拍摄机位、焦距感、透视关系和画面裁切。
-- 除非用户明确要求，否则不要改变天气、时间、光线方向和整体色调。
-
-### 2. 动漫角色必须保持二维画风
-- 保持角色原作中的二维动画造型、脸型、五官、发型、服装和色彩。
-- 不要把角色真人化。
-- 不要生成真人 cosplay 风格。
-- 不要使用写实皮肤、真实毛孔或真人面部结构。
-- 角色应看起来像真正的二维动画角色被放入现实照片中。
-- 可以根据现实环境加入非常轻微的环境光、阴影和色温影响，但不能破坏原本的二维动漫质感。
-
-### 3. 严格匹配真实场景透视
-所有新增角色、车辆和物体必须根据现实照片中的：地平线、消失点、镜头高度、地面坡度、楼梯角度、建筑线条、前后景关系，重新计算正确的位置、大小、方向、旋转角度、透视压缩、遮挡关系。不得出现「贴纸感」或明显漂浮感。
-
-### 4. 严格控制比例
-根据场景中的门、栏杆、楼梯、成年人、车辆、道路宽度等现实参照物估算实际尺寸。角色必须符合正常人体比例，车辆必须符合真实车辆尺寸。禁止：人物过大、人物过小、车辆尺寸错误、前后景比例关系异常、越远的角色反而越大、角色头部比例失真。如果存在多人，所有人物之间必须处于统一空间尺度体系中。
-
-### 5. 接触关系必须真实
-人物脚底必须准确接触地面、台阶或其他承重表面。车辆轮胎必须真正压在地面上，履带必须贴合地面，不得悬空、不得陷入地面、不得穿模。坐姿角色必须真正坐在座椅、栏杆、台阶或指定物体表面上，而不是悬浮。手部如果扶墙、扶栏杆、握住车把或接触其他物体，手的位置和角度必须准确对应接触点。
-
-### 6. 光照融合
-分析原照片真实光源方向。新增元素必须匹配：主光方向、阴影方向、阴影长度、阴影软硬程度、环境光强度、色温、曝光、逆光或顺光状态。角色本身依旧保持二维动画渲染，但可以加入非常轻微的现实环境光影响。阴影应自然落在现实地面或建筑表面上。禁止出现与原场景相反的打光方向。
-
-### 7. 遮挡关系
-严格按照真实空间深度建立前后关系。例如：角色站在栏杆后方时，栏杆必须遮住角色对应部分；角色经过柱子后面时，柱子必须正确遮挡角色；车辆进入建筑或树木后方时，也必须出现正确遮挡。不得把新增角色简单覆盖在所有现实物体最上层。
-
-### 8. 景深和清晰度
-根据原照片镜头效果处理新增内容。如果背景本身略有虚化，同一焦平面的动漫角色保持对应清晰度，远处角色可轻微降低细节。如果照片使用广角镜头，边缘人物和物体必须产生对应的透视变化。
-
-### 9. 车辆与机械物体
-如果加入真实历史车辆、动漫车辆或机械设备，必须首先保证结构和朝向正确。特别检查：车头方向、前轮方向、车轮轴线、履带方向、车身长宽高比例、驾驶座方向、车辆与道路/楼梯的夹角。如果车辆正在转弯，前轮转向角度必须与运动方向一致。如果车辆位于弯曲楼梯、坡道或道路上，车辆朝向必须顺应场景真实曲线，而不是简单水平摆放。
-
-### 10. 原图保护原则
-编辑完成后，原现实照片应该仍然能够清晰辨认。新增内容只是融入原场景，而不是重新生成整个环境。除明确要求修改的区域外，其余区域尽量保持像素级接近原图。
-
-## 视觉目标
-最终效果应该像：「有人在现实世界中拍摄了一张照片，而二维动漫角色真的站在这个现实环境中。」
-而不是：真人 cosplay / 全画面动漫化 / AI 重新绘制现实场景 / 简单贴图 / 插画背景 / 3D 动漫人物 / 塑料感角色。
-
-## 负面约束
-不要：realistic anime face, live-action cosplay, 3D anime character, photorealistic anime skin, realistic human skin, CG character, plastic skin, incorrect perspective, wrong scale, oversized character, undersized character, floating feet, floating vehicle, incorrect contact shadow, wrong shadow direction, wrong lighting direction, incorrect vanishing point, distorted anatomy, extra fingers, extra limbs, incorrect vehicle orientation, wrong wheel direction, warped architecture, modified building, changed background, redesigned scenery, different camera angle, different focal length, background replacement, unnecessary environmental changes, incorrect occlusion, sticker-like character, flat pasted-on appearance。
-
-## 最终检查
-生成前逐项确认：原建筑有没有被改变？相机机位有没有改变？角色是不是仍然保持二维原作画风？人物比例是否与现实场景一致？车辆尺寸是否正确？脚底/车轮是否真正接触地面？阴影方向是否与原图一致？遮挡关系是否正确？车头和车轮方向是否合理？是否存在明显「贴上去」的感觉？
-如任意一项不正确，优先修正空间关系和比例，而不是增加更多细节。
 
 ---
 
@@ -910,22 +535,6 @@ No cartoon, crayon, watercolor, 3D, glossy digital art or busy decoration.
 
 ---
 
-## 摄影图形转译海报（动物轮廓 · 上下 3:4）
-
-以上传照片为唯一内容来源，制作一张 3:4 竖版「原始摄影 × 摄影图形转译」艺术海报。画面上下严格 1:1 分区，各占 50%，自然干净地衔接；无文字、标题、Logo、水印与边框。
-
-上半部分完整保留原始摄影：主体、数量、构图、光影、色彩、材质、透视和空间关系不变，仅做轻微高级杂志调色与细腻胶片颗粒；允许自然裁切或延展环境适配横向分区，不得增删、移动、重复或扭曲元素。
-
-下半部分为暖象牙白艺术纸背景，保留大面积留白。根据原图最具辨识度的主体结构、自然纹理、情绪与空间关系，自动推导一个最贴合场景的动物，不要预设固定动物。新轮廓必须一眼可辨，具有完整清晰的结构逻辑，但不是纯色剪影、普通图标或硬边照片蒙版。
-
-让原图中的纹理、光影和局部元素在轮廓内部自然流动；主体外延伸 4—6 块半透明摄影切片，使用错位、阶梯边缘、分帧叠片、局部淡出和轻微套印偏移，使照片从轮廓中自然溢出。主体约占下半部分宽度 48%—55%、高度 55%—62%，居中或略偏中部，四周保留充分暖白空间。
-
-整体气质克制、安静、现代平面设计、摄影拼贴与视觉转译结合；保留微弱纸张纤维、胶片颗粒和印刷感；配色仅提取原图主色。
-
-避免：固定套用飞鸟或鹿等动物、与原图无关的动物图标、普通黑色剪影、写实插画、硬边照片蒙版、厚重边框、3D、渐变、卡通、杂乱拼贴、复杂背景、文字、Logo、水印和乱码。
-
----
-
 ## 日式手绘漫画风对照海报（少色印刷 · 3:4）
 
 把真实照片重新转译成日式手绘漫画风，保留原本的姿态、光影和情绪。
@@ -1023,19 +632,6 @@ Finish with fibrous gray paper, fine speckles, uneven blue ink, restrained photo
 
 ---
 
-## 画风转译母版｜二维图 → 日式 3D CG 重打光（保版式·保角色·只改光照与材质）
-
-> 模型：通用图生图 / 图像编辑模型（英文指令，**未绑定** MJ 参数；若在 Midjourney 里用，需把 `no ...` 一类否定句改写成 `--no` 段）
-> 用途：把一张已经画完的二维插画（本例是左右双联版式）当成「构图已定稿」，只做**重打光 + 材质重写**，不重绘、不重排、不加件。
-> 核心手法：先「锁」再「改」——第一段锁死版式 / 脸 / 发型 / 耳形 / 姿势 / 饰品数量 / 飘带路径 / 蝶位 / 衣褶 / 背景元素；第二段才允许改光照行为与材质物理（厚度、边缘透光、体积光、SSS、景深）。
-> 适用：动漫截图、平面插画、早期 AI 出图的二次提亮；想要「像日本 3D 动画电影的一帧」而不是「像一张画」。
-> 不适用：需要改构图、换角色、补画缺失部件时——那已经不是 pass，是重绘，用它会两边都不像。
-> 来源：2026-11-24 用户提供，正文原样保留，不翻译不改写。
-
-Treat this as a re-shading and re-lighting pass over the existing image, not a redraw. Keep the two-panel layout, the character's face, hairstyle, ear shape, pose and every ornament exactly as they are: the same number of beads, the same ribbon paths, the same butterfly placements, the same fabric folds and the same background elements, with no element added, removed or simplified. Then change only how light and materials behave: give the chiffon real physical thickness and edge translucency so light passes through each layer, turn the silver hair into fine 3D strands with individual specular breakup, replace painted highlight bands with genuine volumetric light and soft bloom, give the skin subsurface scattering with a warm inner glow, and rebuild the background as a real 3D forest with atmospheric depth layers instead of painted bokeh. Light everything with soft daylight global illumination and a low golden backlight leaving a luminous rim, shoot it with creamy Cooke lens rendering, a large aperture and gentle focal falloff, add sparkling circular bokeh only in the far distance and a soft colourful lens flare at one corner, grade with a desaturated cinematic pastel palette of pearl white, blush pink, pale blue and warm gold. The result must look like a frame from a Japanese 3D animated film, with real geometry and physically consistent light -- not a painting, not an illustration, no visible brush strokes, no flat painted highlights.
-
----
-
 ## 《女神异闻录5》总攻击胜利定格·动漫海报版式（中文结构化 · 角色替换模板）
 
 > 模型：通用文生图 / 图生图模板（中文结构化指令，未绑定具体模型；无负面段）
@@ -1075,7 +671,127 @@ Treat this as a re-shading and re-lighting pass over the existing image, not a r
 
 ---
 
-## 跨引用说明
-- ↳ `anime_poster_blackchuan_prompt.md`（日系二次元动画电影海报）也含二次元艺术风，已归入「人物」类：见 `cat_人物.md` 中「二次元动画海报 黑川茜」一节。本文件不再重复全文。
-- ↳ `yishu-43`（重打光母版）本身不产新画面，是**对已有图做二次提亮**的编辑指令，与同类「海报转译」条目的关系是：那些条目负责把照片变成某种平面风格，这一条负责把平面画变成 3D CG 电影帧，方向相反，可接在任一条转译条目之后当第二道工序。
-- ↳ `yishu-44`（P5 总攻击定格版式）与 `midjourney-29`（`--sref 2678648359`）配套：一个管版式与画法，一个管整体调子，两条一起用才是完整效果；单用版式条目也能出图，但会缺那层印刷高反差。
+## Rossi｜高级时装杂志封面·先锋编辑设计（NovelAI tag 串）
+
+> 模型：NovelAI / 通用文生图 tag 串（用户标注为 NAI，无独立 `negative prompt:` 段）
+> 用途：明日方舟 Rossi 角色 · 高级时装杂志封面 / 先锋平面设计；朱红＋深勃艮第＋象牙白的大色块、超大衬线字与印刷质感。
+> 来源：用户 2026-11-15 直接提供，正文原样保留，不翻译不改写。
+
+masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, ultra-detailed, intricate details,
+1girl, solo, rossi_(arknights), blonde hair, golden eyes, wolf ears, wolf tail, red hooded cloak, white dress, black corset, fingerless gloves,
+youthful appearance, petite, cute face, soft cheeks, delicate facial features, large expressive golden eyes, playful confident smile, lively personality,
+avant-garde fashion editorial, luxury fashion campaign, high-end magazine cover, contemporary graphic design, art direction, editorial photography, fashion advertising, experimental typography, sophisticated visual hierarchy,
+asymmetric layout, bold graphic composition, oversized typography, large serif lettering, elegant typography, modern sans-serif typography, editorial text layout, small captions, issue number, fine print, typographic grid, overlapping text and figure, cropped lettering, generous negative space, print design,
+waist-up to mid-thigh portrait, dynamic three-quarter pose, slightly tilted body, looking directly at viewer, one hand gently holding hood, other hand reaching toward foreground, elegant hand gesture, flowing red cape, sculptural fabric folds, graceful silhouette,
+slightly alluring, playful charm, fitted black corset, cinched waist, delicate collarbone, elegant neckline, natural youthful proportions,
+vivid vermilion background, deep burgundy geometric blocks, ivory white graphic elements, minimal abstract shapes, bold color blocking, restrained antique gold accents,
+dramatic studio lighting, hard directional spotlight, strong chiaroscuro, sculpted facial shadows, golden hair rim light, deep burgundy fabric shadows, crisp highlights, cinematic contrast,
+refined anime illustration, painterly anime aesthetic, impressionist oil painting influence, delicate visible brushstrokes, layered pigments, sophisticated color transitions, fine broken-color technique, expressive yet controlled brushwork,
+luxurious print texture, subtle paper grain, screen printing texture, halftone details, distressed ink, metallic gold foil accents, editorial print finish,
+beautifully structured blonde hair, layered flowing locks, individual flyaway strands, golden and pale cream highlights, detailed wolf fur, intricate fabric texture, refined facial rendering, clean lineart, polished commercial illustration
+
+---
+
+## Rossi｜万圣节幽灵装·平面图形插画（NovelAI 长文本分段）
+
+> 模型：NovelAI / 通用文生图（用户标注为 NAI；分段长文本，负面约束写在正文末尾）
+> 用途：明日方舟 Rossi 角色 · 万圣节幽灵床单装；低角度仰视、橙紫平面色块背景、半透织物透光。
+> 来源：用户 2026-11-15 直接提供；已去除消息层的 `@long-text:...` 与 `<long_text_quote>` 包装，正文原样保留。
+
+masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, ultra-detailed, sharp focus, intricate details, crisp lineart,
+
+1girl, solo, rossi_(arknights), arknights, official character design, faithful character design, bear ears, original hairstyle, original hair color, original eye color, faithful original appearance,
+
+**Costume:**
+halloween ghost costume, oversized white ghost sheet, large white fabric draped over head and entire body, lightweight sheer white fabric, semi-transparent cloth, translucent fabric, delicate gauzy material, soft flowing fabric, layered fabric folds, loose oversized silhouette, fabric naturally suspended away from the body, visible soft body silhouette through the fabric, subtle overlapping fabric layers, strategically layered opaque folds covering the chest, fully covered breasts, no visible nipples, no exposed intimate areas, irregular flowing hemline, hem reaching mid-thigh, bare legs, no additional clothing,
+
+**Pose and Action:**
+adorable lively crouching pose, playful low squat, knees bent and body leaning forward, both arms raised and spread outward while holding the two edges of the oversized ghost sheet, spreading the fabric like little ghost wings, wide flowing cloth forming a playful silhouette around her body, one hand slightly raised higher than the other, fingers playfully curled like little ghost claws, energetic open gesture, lively movement, slightly tilted head, playful welcoming posture,
+
+**Expression:**
+mischievous cheerful smile, slightly open mouth, one small visible fang, playful "awoo" expression, bright lively eyes, slightly narrowed smiling eyes, rosy cheeks, cute impish expression, looking directly at viewer,
+
+**Camera and Composition:**
+low-angle shot, upward perspective from slightly below, three-quarter view, medium-full shot, character dominates the frame, dynamic diagonal composition, expressive silhouette, flowing fabric spreading outward, clear separation between character and background,
+
+**Background and Graphic Design:**
+stylized abstract Halloween graphic background, no physical environment, no realistic scenery, large bold overlapping color blocks, irregular geometric shapes, flowing curved shapes, asymmetrical graphic composition, vivid pumpkin orange, muted violet, warm cream white and deep plum purple, contrasting flat color planes, playful decorative silhouettes of tiny bats, crescent moons, stars and miniature pumpkins, scattered small decorative shapes, subtle layered paper-cut aesthetic, generous negative space, visually rich but uncluttered,
+
+**Lighting and Fabric Rendering:**
+soft warm peach-orange illumination, delicate peach-colored rim light along the translucent fabric edges, gentle light passing through thin white cloth, subtle fabric transparency, softly visible underlying silhouette, layered folds creating natural opacity variations, intricate fabric creases, delicate overlapping shadows, soft highlights, luminous ivory fabric, gentle warm skin tones,
+
+**Art Style:**
+high-end Japanese anime illustration, popular Pixiv illustration aesthetic, refined anime cel shading, delicate clean lineart, sophisticated soft shading, polished digital painting, exquisite character rendering, luminous pastel colors, bright and airy atmosphere, clean color separation, smooth gradients, crisp details, elegant graphic design, charming Halloween illustration,
+
+No text, no watermark, no additional characters, no photorealism, no rough texture, no grain, no noise, no visible nipples, no exposed intimate areas.
+
+---
+
+## 少女策马逐羊群｜天野喜孝风环境插画（Midjourney · sref 双参考）
+
+> 模型：Midjourney v8.2（`--no text, watermark --chaos 5 --ar 9:16 --raw --sref 3976574789 4162390406 --profile 8wymxh1 h96m2o2 --stylize 500 --hd --v 8.2`）
+> 用途：少女骑马追赶羊群、发丝随风飘扬；Andreas Rocha 式环境概念艺术叠加天野喜孝式动画风格；双 `--sref` 风格参考。
+> 来源：2026-11-16 用户直接提供，正文原样保留，不翻译不改写。
+
+The girl rides a horse chasing a flock of sheep, her hair flowing in the wind. This scene employs environmental art techniques similar to those used by Andreas Rocha, evoking anime-style art. Author: Yoshitaka Amano --no text, watermark --chaos 5 --ar 9:16 --raw --sref 3976574789 4162390406 --profile 8wymxh1 h96m2o2 --stylize 500 --hd --v 8.2
+
+---
+
+## MJ349-06 半写实插画 / 家居日常（@b64140483）
+
+> 模型：Midjourney｜`--ar 3:4 --v 8.2`
+> 用途：温馨暖调洗衣房——抱着满溢洗衣篮的人、睡在衣物堆上的虎斑猫、扒腿的小狗，格子地板与圆形编织地毯。
+> 手法：全靠「把物件一件件点名」堆出生活感（猫尾垂下、睡裤卷到脚踝、笑脸拖鞋、雏菊白壶、条纹毛巾），无风格码，纯叙述型。
+> ⚠ 原文疑误（照录未改）：首句 `a tall, overflowing woven hamper of colorful folded .` 在 folded 后缺名词，应为 `colorful folded laundry`（文章中文译作「彩色衣物」）。补上名词再用，否则模型会自己猜。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+a cozy, warm toned laundry room scene featuring a person carrying a tall, overflowing woven hamper of colorful folded . a tabby cat sleeps peacefully on top of the pile, with its tail dangling down. the person wears floral pajama pants rolled up at the ankles and white smiley face slippers, balancing precariously. a small scruffy brown and white dog stands on its hind legs reaching up toward the person's leg. to the left is a wooden table with a white pitcher of daisies and striped towels. to the right is a white washing machine and wooden shelves holding potted trailing plants and glass jars. the room has a checkered floor and a woven circular rug. --ar 3:4 --v 8.2
+
+【中文对照】
+一间温馨暖调的洗衣房场景，一个人抱着一只高耸满溢的编织洗衣篮，里面是叠好的彩色衣物。一只虎斑猫安静地睡在衣物堆顶上，尾巴垂下来。这个人穿着卷到脚踝的碎花睡裤和白色笑脸拖鞋，摇摇欲坠地保持平衡。一只毛发蓬乱的小棕白狗用后腿站立，向上够向这个人的腿。左边是一张木桌，放着一只插满雏菊的白色水壶和条纹毛巾。右边是一台白色洗衣机和木质搁架，摆着垂吊绿植和玻璃罐。房间有格子地板和一块圆形编织地毯。
+
+---
+
+## MJ349-07 儿童涂鸦 / 风景想象画（@kansan）
+
+> 模型：Midjourney｜`--ar 3:4 --profile gilhwsq --hd --v 8.2`
+> 用途：中文长句，儿童简笔画涂鸦风的「画里世界」跨页全景——森林、溪流、峡谷、庄园、小桥、山丘一次铺满，黑线 + 蜡笔/马克笔随意上色。
+> 手法：反面写「不要写实、不要 3D、不要电影质感」比正面堆形容词更能守住幼稚感；元素按「左—中—远—右」方位铺，避免堆成一团。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+儿童简笔画涂鸦风格的“画里世界”大全景场景，像小朋友画出来的完整童话王国。画面中融合森林、峡谷、小溪、庄园、草地、小路、小桥、小山丘等元素，整体布局丰富有层次但依然简单可爱。左边可以是一片小森林，中间有弯曲小溪穿过草地，远处有夸张可爱的峡谷和山崖，右侧是一座温暖梦幻的小庄园，整个世界像一本儿童绘本的跨页插画。所有元素都保持黑色手绘线条、蜡笔或马克笔随意上色、比例夸张、线条不规则、富有童真和想象力。整体氛围轻松、治愈、有趣、梦幻，像角色可以在其中自由冒险的童话场景世界。不要写实，不要3D，不要复杂电影质感，重点突出儿童手绘感和画里世界的趣味性。 --ar 3:4 --profile gilhwsq --hd --v 8.2
+
+---
+
+## MJ349-10 水印木刻 / 古今叠合（@c_cc）
+
+> 模型：Midjourney｜`--ar 3:4 --sref https://s.mj.run/x1VXSF_qhsA --sw 600 --v 8.2`
+> 用途：传统水印木刻版画 × 当代城市——拱形剪影与白色建筑框架分割重叠空间，蓝绿山峦、瀑布、荷叶、亭子、扇冠高松、纸船与折纸鹤，右侧一个戴 VR 头显的紫衣男孩伸手触碰画面。
+> 手法：正文开头两条 `s.mj.run` 图片链接作参考图；`--sref` 再接一条链接、`--sw 600` 强压风格。图生图叠三层参考，是本条的关键。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+https://s.mj.run/lj8JUiQQqJ4 https://s.mj.run/RuQPwQ61D7E Surreal Chinese landscape, traditional water-based woodblock print style, vertical composition with an arched silhouette, thick white architectural frames dividing overlapping spaces. A dreamlike fusion of classical shanshui scenery and modern urban elements: layered blue-green mountains, flowing blue water lines, waterfalls, lotus leaves, pavilion, tall pine trees with fan-shaped canopies, blue-green Chinese cloud motifs, a pale gold paper boat below, and an origami crane suspended above. Add contemporary architecture and a modern bridge integrated into the mountainscape, blending ancient and modern scenery within the same framed space. On the right side stands a small boy wearing a purple hoodie and blue pants, with a VR headset on, reaching one hand forward as if trying to touch the scene. Muted greens, blue-gray, warm beige, dusty purple and pale gold, large flat color fields, subtle woodgrain and paper textures, flattened perspective, layered spatial collage, tranquil, poetic, slightly surreal --ar 3:4 --sref https://s.mj.run/x1VXSF_qhsA --sw 600 --v 8.2
+
+【中文对照】
+超现实中国山水，传统水印木刻版画风格，竖构图，拱形剪影，厚重的白色建筑框架分割出重叠的空间。古典山水与现代都市元素的梦幻融合：层叠的蓝绿色山峦，流动的蓝色水线，瀑布，荷叶，亭子，扇冠高松，蓝绿色中式云纹，下方一只淡金纸船，上方悬着一只折纸鹤。将当代建筑与一座现代桥梁融入山水之间，在同一框架内混合古今景致。右侧站着一个穿紫色连帽衫、蓝裤子的小男孩，戴着 VR 头显，一只手向前伸出，仿佛想触摸这个场景。低饱和的绿色、蓝灰、暖米、灰紫与淡金，大块平涂色域，微妙的木纹与纸纹，平面化透视，层叠的空间拼贴，宁静、诗意、略带超现实。
+
+---
+
+## MJ349-12 和柄平涂 / 讽刺漫画（@mycari）
+
+> 模型：Midjourney｜`--ar 9:16 --hd --v 8.2`
+> 用途：宽幅侧视、人物极小——水手服女生踩着底排中年男人们的头顶行走，背景是猕猴桃横切面构成的小纹和柄；墨线 + 有限配色（薄荷绿 / 骨白 / 洋红 / 深红 / 青绿）。
+> 手法：讽刺漫画靠「场景逻辑」而非特效——把荒诞关系写清楚（踩在谁头上、占画面五分之一），比堆形容词有效。
+> ⚠ 原文编者按（非提示词文本，已从正文移出）：该作品仅为讽刺式创作表达，原文作者明确反对未成年人吸烟。
+> 来源：微信公众号 AIArtWorks《MJ精选第349期》（2026-11-19），正文原样保留，不翻译不改写；【中文对照】为原文自带译文。
+
+【提示词原文】
+Hand painted anime illustration, fine ink linework, delicate hatching, painterly detail, subtle color variation, light grain texture. Wide side view shot, figures small in frame with expansive background. A Japanese high school girl in dark navy sailor uniform, pleated skirt, loafers, walks right to left mid stride, both arms spread wide for balance. Lit cigarette dangles from her lips, thin cream smoke trailing behind. Pink over ear headphones on her head. She steps along the tops of a single row of shiny bald middle aged Japanese men's heads lining the bottom fifth of the frame, each man in profile facing right, in dark business suits. Each man is distinct: fat with double chin, thin with sunken cheeks, big nose, thick eyebrows, deep wrinkles. Background is a traditional Japanese komon wagara pattern of repeating kiwi fruit cross sections with radiating lines and black seeds, same ink linework. Palette: pale mint green, bone cream, magenta, crimson, teal, orange accents. --ar 9:16 --hd --v 8.2
+
+【中文对照】
+手绘动漫插画，精细墨线，细腻排线，绘画性细节，微妙的色彩变化，轻微的颗粒质感。宽幅侧视镜头，人物在画面中很小，背景开阔。一位穿深海军蓝水手服、百褶裙、乐福鞋的日本高中女生，正从右向左大步走过，双臂张开保持平衡。唇边叼着一支点燃的香烟，细细的奶油色烟雾在身后拖曳。头上戴着粉色头戴耳机。她踩着一整排油亮秃顶的中年日本男人的头顶行走，他们排列在画面底部五分之一处，每个男人侧脸朝右，穿着深色西装。每个男人都不同：胖的双下巴，瘦的凹陷脸颊，大鼻子，浓眉，深皱纹。背景是传统日本小纹和柄图案，由重复的猕猴桃横切面构成，带放射线与黑色籽，同样的墨线风格。配色：淡薄荷绿、骨白、洋红、深红、青绿、橙色点缀。
+
+---
